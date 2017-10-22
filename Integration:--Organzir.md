@@ -5,7 +5,7 @@ Last edit: 22 OCT by @seanvree
 The Organizr REPO can be found here:  https://github.com/causefx/Organizr
 
 Example here:
-
+![](https://i.imgur.com/wpO2zzu.png)
 
 
 **Notes**:
@@ -15,12 +15,15 @@ a.  You will need to be able to access your Monitorr page publically to your WAN
 b.  If you have authentication enabled on Organizr AND monitorr (ie, you have Organizr auth in place, AND you have Moniotrr behind a webserver that requires AUTH), depending on your webserver, you MIGHT be prompted to authenticate twice.
 
 
-1.  Ensure your Monitorr installation is working properly first.  
-2.  Ensure you Organizr installation is working as well. 
-3.  Add Custom HTML to Organizr Hompage: Organizr settings -> Homepage settings -> HTML
+**1**.  Ensure your Monitorr installation is working properly first.  
+**2**.  Ensure you Organizr installation is working as well. 
+**3**.  Add Custom HTML to Organizr Hompage: Organizr settings -> Homepage settings -> HTML
+
 Screenshot:
 
-4.  Add the following Custom HTML:
+![](https://i.imgur.com/l7enBXe.png)
+
+**4**.  Add the following Custom HTML:
 
 ```
 <br>
@@ -29,5 +32,5 @@ Screenshot:
 </div>
 <br>
 ```
-5.  Adjust the "height" mesurment to the proper hight you want the frame to be displayed within Organizr.  
+**5**.  Adjust the "height" mesurment to the proper hight you want the frame to be displayed within Organizr.  
 NOTE:  This will not "zoom" the contents of your monitor page.  This setting will only display that many PX from your Monitrr page. 
