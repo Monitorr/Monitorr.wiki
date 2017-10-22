@@ -22,10 +22,6 @@ b.  If you have authentication enabled on Organizr AND monitorr (ie, you have Or
 
 **3**.  Add Custom HTML to Organizr Hompage: Organizr settings -> Homepage settings -> HTML
 
-Screenshot:
-
-![](https://i.imgur.com/l7enBXe.png)
-
 **4**.  Add the following Custom HTML:
 
 ```
@@ -35,6 +31,12 @@ Screenshot:
 </div>
 <br>
 ```
+
+Screenshot:
+
+![](https://i.imgur.com/l7enBXe.png)
+
+
 
 **5**.  Adjust the "height" mesurment to the proper hight you want the frame to be displayed within Organizr.  
 NOTE:  This will not "zoom" the contents of your monitor page.  This setting will only display that many PX from your Monitrr page. 
