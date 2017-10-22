@@ -1,6 +1,6 @@
 Last edit: 22 OCT by @seanvree
 
-**The following guide will explain how to integrate Monitorr into the homepage of Organizr. **
+**The following guide will explain how to integrate Monitorr into the homepage of Organizr**
 
 The Organizr REPO can be found here:  https://github.com/causefx/Organizr
 
@@ -17,11 +17,10 @@ b.  If you have authentication enabled on Organizr AND monitorr (ie, you have Or
 
 1.  Ensure your Monitorr installation is working properly first.  
 2.  Ensure you Organizr installation is working as well. 
-3.  Add Custom HTML to Organizr Hompage:
-a.  Organizr settings -> Homepage settings -> HTML
+3.  Add Custom HTML to Organizr Hompage: Organizr settings -> Homepage settings -> HTML
 Screenshot:
 
-b.  Add the following Custom HTML:
+4.  Add the following Custom HTML:
 
 ```
 <br>
@@ -30,5 +29,5 @@ b.  Add the following Custom HTML:
 </div>
 <br>
 ```
-c.  Adjust the "height" mesurment to the proper hight you want the frame to be displayed within Organizr.  
+5.  Adjust the "height" mesurment to the proper hight you want the frame to be displayed within Organizr.  
 NOTE:  This will not "zoom" the contents of your monitor page.  This setting will only display that many PX from your Monitrr page. 
