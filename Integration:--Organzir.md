@@ -1,3 +1,32 @@
-Editing.....
-Computing ....
-Please hold ....
+Last edit: 22 OCT by @seanvree
+
+**The following guide will explain how to integrate Monitorr into the homepage of Organizr. **
+
+The Organizr REPO can be found here:  https://github.com/causefx/Organizr
+
+Example here:
+
+
+
+**Notes**:
+a.  You will need to be able to access your Monitorr page publically to your WAN via yourdomain.com/monitorr/index.php. If you cannot / or are unwilling to do this. Stop here, this will NOT work for you. 
+b.  If you have authentication enabled on Organizr AND monitorr (ie, you have Organizr auth in place, AND you have Moniotrr behind a webserver that requires AUTH), depending on your webserver, you MIGHT be prompted to authenticate twice.
+
+
+1.  Ensure your Monitorr installation is working properly first.  
+2.  Ensure you Organizr installation is working as well. 
+3.  Add Custom HTML to Organizr Hompage:
+a.  Organizr settings -> Homepage settings -> HTML
+Screenshot:
+
+b.  Add the following Custom HTML:
+
+```
+<br>
+<div style="overflow:hidden; height:320px">    
+	<embed style="height:calc(100% + 80px)" width='100%' src='https://yourdomain.com/monitorr/index.php' 
+</div>
+<br>
+```
+c.  Adjust the "height" mesurment to the proper hight you want the frame to be displayed within Organizr.  
+NOTE:  This will not "zoom" the contents of your monitor page.  This setting will only display that many PX from your Monitrr page. 
