@@ -10,7 +10,7 @@ The Organizr REPO can be found here:  https://github.com/causefx/Organizr
 
 a.  You will need to be able to access your Monitorr page publically via yourdomain.com/monitorr/index.php. If you cannot / or are unwilling to do this. Stop here, this will NOT work for you. 
 
-b.  If you have authentication enabled on Organizr AND monitorr (ie, you have Organizr auth in place, AND you have Moniotrr behind a webserver that requires AUTH), depending on your webserver, you MIGHT be prompted to authenticate twice.
+b.  If you have authentication enabled on Organizr AND monitorr (ie, you have Organizr auth in place, AND you have Monitorr behind a webserver that requires AUTH), depending on your webserver, you MIGHT be prompted to authenticate twice.
 
 <br>
 
@@ -36,7 +36,7 @@ Screenshot:
 
 
 
-**5**.  Adjust the "height" mesurment to the proper hight you want the frame to be displayed within Organizr.  
-NOTE:  This will not "zoom" the contents of your monitor page.  This setting will only display that many PX from your Monitrr page. 
+**5**.  Adjust the "height" measurement to the proper height you want the frame to be displayed within Organizr.  
+NOTE:  This will not "zoom" the contents of your monitor page.  This setting will only display that many PX from your Monitorr page. 
 
 Let us know if you have any problems!
