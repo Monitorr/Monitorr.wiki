@@ -2,11 +2,9 @@ Last edit: 22 OCT by @seanvree
 
 **The following guide will explain how to integrate Monitorr into the homepage of Organizr**
 
-The Organizr REPO can be found here:  https://github.com/causefx/Organizr
-
 Example here:
 ![](https://i.imgur.com/wpO2zzu.png)
-
+The Organizr REPO can be found here:  https://github.com/causefx/Organizr
 
 **Notes**:
 
