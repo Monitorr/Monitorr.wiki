@@ -1,5 +1,6 @@
 Welcome to the Monitorr wiki!
 
+* [CONFIG: Initial configuration](https://github.com/Monitorr/Monitorr/wiki/Config:--Initial-configuration)
 
 * [GUIDE: NGIX & Windows](https://github.com/Monitorr/Monitorr/wiki/GUIDE:--NGIX-&-Windows)
 
