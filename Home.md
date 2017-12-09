@@ -2,6 +2,8 @@ Welcome to the Monitorr wiki!
 
 * [CONFIG: Initial configuration](https://github.com/Monitorr/Monitorr/wiki/Config:--Initial-configuration)
 
+* [CONFIG: Docker](https://github.com/Monitorr/Monitorr/wiki/CONFIG:--Docker)
+
 * [GUIDE: NGIX & Windows](https://github.com/Monitorr/Monitorr/wiki/GUIDE:--NGIX-&-Windows)
 
 * [Integration: Organizr](https://github.com/Monitorr/Monitorr/wiki/Integration:--Organizr)
