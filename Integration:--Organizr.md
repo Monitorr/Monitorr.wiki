@@ -18,7 +18,7 @@ b.  If you have authentication enabled on Organizr AND monitorr (ie, you have Or
 
 **2**.  Ensure you Organizr installation is working as well.
 
-**3**.  Add Custom HTML to Organizr Hompage: Organizr settings -> Homepage settings -> HTML
+**3**.  Add Custom HTML to Organizr Homepage: Organizr settings -> Homepage settings -> HTML
 
 **4**.  Add the following Custom HTML:
 
