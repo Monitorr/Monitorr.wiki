@@ -25,7 +25,7 @@ b.  If you have authentication enabled on Organizr AND monitorr (ie, you have Or
 ```
 <br>
 <div style="overflow:hidden; height:320px">    
-	<embed style="height:calc(100% + 80px)" width='100%' src='https://yourdomain.com/monitorr/index.php' 
+	<embed style="height:calc(100% + 80px)" width='100%' src='https://yourdomain.com/monitorr/index.php' />
 </div>
 <br>
 ```
