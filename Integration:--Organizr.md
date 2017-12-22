@@ -36,7 +36,7 @@ c. As of v.0.11.0 we have added a "minimum" version of the index.php file.  This
 
 Screenshot:
 
-![](https://i.imgur.com/l7enBXe.png)
+![](https://i.imgur.com/8OCdZTE.png)
 
 
 
