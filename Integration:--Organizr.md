@@ -16,6 +16,8 @@ c. As of v.0.11.0 we have added a "minimum" version of the index.php file.  This
 
 <br>
 
+**DIRECTIONS**:
+
 **1**.  Ensure your Monitorr installation is working properly first.
 
 **2**.  Ensure you Organizr installation is working as well.
