@@ -12,7 +12,7 @@ a.  You will need to be able to access your Monitorr page publically via yourdom
 
 b.  If you have authentication enabled on Organizr AND monitorr (ie, you have Organizr auth in place, AND you have Monitorr behind a webserver that requires AUTH), depending on your webserver, you MIGHT be prompted to authenticate twice.
 
-c. As of v.0.11.0 we have added a "minimum" version of the index.php file.  This file is in the root repo as index.min.php. Using this file instead of the main index.php requires no extra configuration.  This will enable you to display your Monitorr UI without the header title and footer information as depicted above. Either one will work, but when using it as an iframe, you might find it more helpful. 
+c. As of v.0.11.0 we have added a "minimum" version of the index.php file.  This file is in the root repo as **index.min.php**. Using this file instead of the main index.php requires no extra configuration.  This will enable you to display your Monitorr UI without the header title and footer information as depicted above. Either one will work, but when using it as an iframe, you might find it more helpful. 
 
 <br>
 
