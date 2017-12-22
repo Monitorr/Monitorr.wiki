@@ -38,7 +38,8 @@ Screenshot:
 
 
 
-**5**.  Adjust the "height" measurement to the proper height you want the frame to be displayed within Organizr.  
+**5**.  Adjust the "height" measurement to the proper height you want the frame to be displayed within Organizr. 
+ 
 NOTE:  This will not "zoom" the contents of your monitor page.  This setting will only display that many PX from your Monitorr page top to bottom, ie, "crop". 
 
 Let us know if you have any problems!
