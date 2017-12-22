@@ -1,4 +1,4 @@
-Last edit: 21 DEC 17 by @seanvree
+Last edit: 22 DEC 17 by @jonfinley
 
 **The following guide will explain how to integrate Monitorr into the homepage of Organizr**
 
