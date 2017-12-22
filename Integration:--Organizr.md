@@ -1,9 +1,9 @@
-Last edit: 19 DEC 17 by @seanvree
+Last edit: 21 DEC 17 by @seanvree
 
 **The following guide will explain how to integrate Monitorr into the homepage of Organizr**
 
 Example here:
-![](https://i.imgur.com/wpO2zzu.png)
+![](https://i.imgur.com/7vAZJbS.png)
 The Organizr REPO can be found here:  https://github.com/causefx/Organizr
 
 **Notes**:
@@ -11,6 +11,8 @@ The Organizr REPO can be found here:  https://github.com/causefx/Organizr
 a.  You will need to be able to access your Monitorr page publically via yourdomain.com/monitorr/index.php. If you cannot / or are unwilling to do this. Stop here, this will NOT work for you. 
 
 b.  If you have authentication enabled on Organizr AND monitorr (ie, you have Organizr auth in place, AND you have Monitorr behind a webserver that requires AUTH), depending on your webserver, you MIGHT be prompted to authenticate twice.
+
+c. As of v.0.11.0 we have added a "minimum" version of the index.php file.  This file is in the root repo as index.min.php. Using this file instead of the main index.php requires no extra configuration.  This will enable you to display your Monitorr UI without the header title and footer information as depicted below. Either one will work, but when using it as an iframe, you might find it more helpful. 
 
 <br>
 
@@ -23,11 +25,11 @@ b.  If you have authentication enabled on Organizr AND monitorr (ie, you have Or
 **4**.  Add the following Custom HTML:
 
 ```
-<br>
-<div style="overflow:hidden; height:320px">    
-	<embed style="height:calc(100% + 80px)" width='100%' src='https://yourdomain.com/monitorr/index.php' />
+
+<div style="overflow:hidden; height:300px">    
+	<embed style="height:calc(100% + 80px)" width='100%' src='https://yourdomain.com/monitorr/index.min.php' />
 </div>
-<br>
+
 ```
 
 Screenshot:
