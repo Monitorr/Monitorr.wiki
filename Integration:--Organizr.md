@@ -24,7 +24,7 @@ c. As of v.0.11.0 we have added a "minimum" version of the index.php file.  This
 
 **3**.  Add Custom HTML to Organizr Homepage: Organizr settings -> Homepage settings -> HTML
 
-**4**.  Add the following Custom HTML: **UPDATED - 1/05/2018**
+**4**.  Add the following Custom HTML: ( **UPDATED - 1/05/2018** )
 
 ```
 	<div style="overflow:hidden; height:270px">    
