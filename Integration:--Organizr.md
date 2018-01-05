@@ -1,4 +1,4 @@
-Last edit: 22 DEC 17 by @jonfinley
+Last edit: 04 JAN 17 by @seanvree
 
 **The following guide will explain how to integrate Monitorr into the homepage of Organizr**
 
@@ -12,7 +12,7 @@ a.  You will need to be able to access your Monitorr page publically via yourdom
 
 b.  If you have authentication enabled on Organizr AND monitorr (ie, you have Organizr auth in place, AND you have Monitorr behind a webserver that requires AUTH), depending on your webserver, you MIGHT be prompted to authenticate twice.
 
-c. As of v.0.11.0 we have added a "minimum" version of the index.php file.  This file is in the root repo as **index.min.php**. Using this file instead of the main index.php requires no extra configuration.  This will enable you to display your Monitorr UI without the header title and footer information as depicted above. Either one will work, but when using it as an iframe, you might find it more helpful. 
+c. As of v.0.11.0 we have added a "minimum" version of the index.php file.  This file is in the root repo as **index.min.php**. Using this file instead of the main index.php requires no extra configuration.  This will enable you to display your Monitorr UI within Organizr without the header title and footer information as depicted above. Either one will work as they both use the SAME config file, but when using it as an iframe, you might find it more helpful. 
 
 <br>
 
@@ -27,20 +27,18 @@ c. As of v.0.11.0 we have added a "minimum" version of the index.php file.  This
 **4**.  Add the following Custom HTML:
 
 ```
-
-<div style="overflow:hidden; height:300px">    
-	<embed style="height:calc(100% + 80px)" width='100%' src='https://yourdomain.com/monitorr/index.min.php' />
-</div>
+	<div style="overflow:hidden; height:270px">    
+		<embed style="height:100%" width='100%' src='https://yourdomain.com/monitorr/index.min.php' />
+	</div>
 
 ```
 
+**5**.  Adjust the "height" measurement to the proper height you want the frame to be displayed within Organizr. The measurement "height:270px" will display the only the top row of your Monitorr Page as you see in the above screenshot, increase that value to display more than only the top row. 
+
 Screenshot:
 
-![](https://i.imgur.com/8OCdZTE.png)
+![](https://i.imgur.com/ndNoNYY.png)
 
-
-
-**5**.  Adjust the "height" measurement to the proper height you want the frame to be displayed within Organizr. 
  
 NOTE:  This will not "zoom" the contents of your monitor page.  This setting will only display that many PX from your Monitorr page top to bottom, ie, "crop". 
 
