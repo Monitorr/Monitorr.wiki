@@ -1,7 +1,7 @@
 Last edited 05 DEC 17
 By:  @seanvree
 
-## Configuring Monitorr in Windows using the NGIX webserver platform:
+## Configuring Monitorr in Windows using the NGINX webserver platform:
 
 ### Assumptions:
 
