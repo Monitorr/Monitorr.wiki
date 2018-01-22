@@ -1,5 +1,5 @@
 
-Last updated: 07 Dec by @seanvree
+Last updated: 01 JAN 18 by @seanvree
 
 
 ## Configuration:
@@ -9,13 +9,101 @@ Last updated: 07 Dec by @seanvree
 
 3) Browse to <localhost\domain>/monitorr/index.php (config.php will be auto populated in /assets/config.php)
 
-4) Edit `assets/config.php`:
- - timezone
- - Site Title
- - Site URL
- - Ping address
- - Sys info color thresholds
- - Services you want to monitor
- - Branch you want to be on for updates (master/develop)
+4) Edit `assets/config.php with preferred values. The following is a list of editable values and their defaults:
 
-5) Enjoy! Have a Donut. Drink a Coffee.
+- **updateBranch**:  update branch you wish to use // "master" or "develop"
+```
+    'updateBranch' => 'develop'
+```
+
+- **rfsysinfo**: Service & system info refresh interval in milliseconds
+
+rfsysinfo NOTE: The auto refresh disable toggle switch does NOT pause time refresh for the analog or digital clocks
+```
+   'rfsysinfo' => '10000'
+```
+
+- **rftime**: time refresh
+```        
+    'rftime' => '5000'
+```
+
+- **title**: Site Title
+```
+'title' => 'Monitorr'
+```
+
+- **siteurl:**  URL where Monitorr is hosted (If you expose your Monitorr page to the WAN, ensure this value is accessible via WAN. i.e. yourdomain.com/monitorr (Do not use "localhost")
+```
+    'siteurl' => 'http://localhost'
+```
+
+- **pinghost:**  URL or IP to ping
+```
+    'pinghost' => '8.8.8.8'
+```
+
+- **pingport**: port to ping (defaults to 53)
+```
+    'pingport' => '53'
+```
+
+- **cpuok**: CPU% less than this will be green
+```
+   'cpuok' => '50'
+```
+
+- **cpuwarn**: CPU% less than this will be yellow
+```
+    'cpuwarn' => '90'
+```
+
+- **ramok**: RAM% below this is green
+```
+    'ramok' => '50'
+```
+
+- **ramwarn**: RAM% below this will be yellow
+```
+    'ramwarn' => '90'
+```
+
+- **timestandard**:  True for Standard Time, DEFAULT = False
+```
+  'timestandard' => 'False'
+```
+
+- **timezone**: Timezone to use for the clock on the Monitorr UI.
+
+a. Timezone note1: if on Linux, the timezone script will automatically select your timezone
+
+b. Timezone note2: For Windows, set the timezone. I.E. ($timezone = 'America/Los_Angeles',) 
+
+c.  Timezone list: https://php.net/manual/en/timezones.php
+```
+    'timezone' => 'UTC'
+```
+
+- **Services**: List of services you want to Monitorr
+
+a.  supports http, https, domain, ip, port
+
+**b.  URL MUST contain a PORT after HOST (UPDATED)**
+
+c.  URL CAN include any protocol or sub-path
+
+```
+$myServices = array(
+
+    "PLEX" => array(
+        "link" => "http://localhost:32400",
+        "image" => "plex.png"
+        ),
+
+    "Google" => array(
+        "link" => "https://google.com:443",
+        "image" => "google.gif"
+        ),
+   );
+```
+
