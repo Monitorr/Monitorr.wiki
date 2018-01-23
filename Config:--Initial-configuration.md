@@ -28,7 +28,7 @@ rfsysinfo NOTE: The auto refresh disable toggle switch does NOT pause time refre
     'rftime' => '5000'
 ```
 
-- **title**: Site Title
+- **title**: Text that will be displayed in the header of the UI.
 ```
 'title' => 'Monitorr'
 ```
