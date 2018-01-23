@@ -90,7 +90,7 @@ a.  supports http, https, domain, ip, port
 
 **b.  URL MUST contain a PORT after HOST (UPDATED)**
 
-c.  URL CAN include any protocol or sub-path
+c.  URL CAN include any protocol or sub-path i.e. https://mycomain.com:443/application
 
 ```
 $myServices = array(
