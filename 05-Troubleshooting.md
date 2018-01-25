@@ -1,0 +1,131 @@
+Last updated: 25 JAN 2018 by @seanvree
+
+
+## Troubleshooting:
+
+
+1.  **Limitations**:
+
+a.  Monitorr uses CURL to receive HTTP status codes from services in order to determine UP/DOWN status and a fallback method similar to a PING function (fsockopen).  CURL is a bit more advanced than a simple ping.  CURL actually checks to see if the webapp/site is responding whereas PING simply checks to see if there is ANY response on that port. Note that there are some services/web apps that DO NOT respond to CURL.  Please read below. 
+
+b.  Mobile display:  We are working on a bootstrap method to properly display the UI on mobile devices.  Stay tuned.
+
+c.  Webserver Authentication.  Monitorr uses CURL to check if services are accessible via anonymous requests. Depending on your webserver's configuration relating to return codes for auth...this will affect how CURL reports back to the Monitorr UI for the status. We are added an option for authentication soon.
+
+
+2.  **Common fixes:**
+
+a.  ensure you have the latest version. 
+
+b.  If you recently updated versions, clear your browser cache. 
+
+c.  Check to ensure you have a config.php in the /assets directory. 
+
+e.  Ensure you can access the exact same link you provided in your config file form the server which Monitorr is being served from. 
+
+f.  ensure ALL monitorr applications are in the following format:  <protocol>://<domain>:<port>/<baseURL(if required)>
+Example:  https://google.com:443 
+
+
+3.  **PHP issues**: 
+
+a.  If you cannot access the monitorr UI at all check to see if you can browse yourdomain.com/monitorr/assets/php/phphpinfo  .  If you cannot, this is a PHP issue. 
+
+b.  Ensure you can execute CURL commands via PHP
+
+4.  **Customizations**:
+
+a.  If you have edited the base code in any way and then update via GitHub or DockerHub, you MAY need to backup that custom file and replace with the udpated file from the remote repo, then apply your changes to the updated file.
+
+b.  You can add any custom images you want to the /assets/img DIR then reference that file in your config file. 
+```
+        "link" => "http://localhost/monitorr",
+        "image" => "monitorr.png"
+        ),
+```
+
+5.  **False up/down status**
+
+a. Webserver Authentication - disable authentication for the problematic application to test if it responds to CURL requests, or if it is your webserver rejecting due to authentication. 
+
+b. Add a public site such as https://google.com:443 to see if curl is working properly
+
+c.  Base URLs: Depending on the servcie/app, you may need to add a base path to the URL after PORT (Example: (PlexPY): 127.0.0.1:32500 will report as DOWN, 127.0.0.1:32500/PLEXPY will report as UP). 
+
+d.  Apps that are known to NOT work with Monitor (PHP-CURL)r:
+
+- DD-WRT
+- NZBGet
+- Mattermost
+
+
+You can test this by running the following command in a terminal ON THE SERVER that is hosting Monitorr. You will want to use the same exact address you use in your Monitorr/assets/config.php file.  
+
+```
+curl -I -L http://192.168.1.1
+```
+
+You'll see the response below that this particular device (in this case DDWRT) rejects the curl request.  So even tho the user can access that exact address from a browser,   Monitorr would report this service as DOWN.  
+
+Response:  
+
+```
+
+C:\WINDOWS\system32>curl -I -L http://192.168.1.1
+curl: (52) Empty reply from server
+
+```
+
+These are examples of successful CURL responses:
+(The below example is to PLEX, even tho the response is "unauth" the website IS responding, therefore Monitorr would report it as UP.)
+```
+
+C:\WINDOWS\system32>curl -I -L localhost:32400
+HTTP/1.1 401 Unauthorized
+Content-Length: 193
+Content-Type: text/html
+X-Plex-Protocol: 1.0
+Cache-Control: no-cache
+Date: Thu, 04 Jan 2018 18:55:04 GMT
+
+
+````
+And below are normal successful responses:
+
+```
+C:\WINDOWS\system32>curl -I -L localhost:80
+HTTP/1.1 301 Moved Permanently
+Content-Length: 144
+Content-Type: text/html; charset=UTF-8
+Location: http://localhost/home
+Server: Microsoft-IIS/10.0
+ Access-Control-Allow-Origin: Access-Control-Allow-Origin: http://www.yourdomain.com
+Date: Thu, 04 Jan 2018 18:55:15 GMT
+
+HTTP/1.1 301 Moved Permanently
+Content-Length: 145
+Content-Type: text/html; charset=UTF-8
+Location: http://localhost/home/
+Server: Microsoft-IIS/10.0
+ Access-Control-Allow-Origin: Access-Control-Allow-Origin: http://www.yourdomain.com
+Date: Thu, 04 Jan 2018 18:55:15 GMT
+
+HTTP/1.1 200 OK
+Content-Length: 8118
+Content-Type: text/html
+Last-Modified: Wed, 27 Dec 2017 02:26:49 GMT
+Accept-Ranges: bytes
+ETag: "aea44b26ba7ed31:0"
+Server: Microsoft-IIS/10.0
+ Access-Control-Allow-Origin: Access-Control-Allow-Origin: http://www.yourdomain.com
+Date: Thu, 04 Jan 2018 18:55:15 GMT
+````
+
+
+
+
+
+
+**If you need help, please -Join us here on DISCORD**:  [![Discord](https://img.shields.io/discord/102860784329052160.svg)](https://discord.gg/YKbRXtt)
+
+  
