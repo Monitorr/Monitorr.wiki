@@ -1,6 +1,6 @@
 Welcome to the Monitorr wiki!
 
-* [CONFIG: Initial configuration](https://github.com/Monitorr/Monitorr/wiki/Config:--Initial-configuration)
+* [01 CONFIG: Initial configuration](https://github.com/Monitorr/Monitorr/wiki/01-Config:--Initial-configuration)
 
 * [CONFIG: Docker](https://github.com/Monitorr/Monitorr/wiki/CONFIG:--Docker)
 
