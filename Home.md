@@ -2,11 +2,13 @@ Welcome to the Monitorr wiki!
 
 * [01 CONFIG: Initial configuration](https://github.com/Monitorr/Monitorr/wiki/01-Config:--Initial-configuration)
 
-* [CONFIG: Docker](https://github.com/Monitorr/Monitorr/wiki/CONFIG:--Docker)
+* [02 CONFIG: Docker](https://github.com/Monitorr/Monitorr/wiki/02-Config:--Docker)
 
-* [GUIDE: NGIX & Windows](https://github.com/Monitorr/Monitorr/wiki/GUIDE:--NGIX-&-Windows)
+* [03 GUIDE: NGIX & Windows](https://github.com/Monitorr/Monitorr/wiki/03-Guide:--NGINX-&-Windows)
 
-* [Integration: Organizr](https://github.com/Monitorr/Monitorr/wiki/Integration:--Organizr)
+* [04 Integration: Organizr](https://github.com/Monitorr/Monitorr/wiki/04-Integration:--Organizr)
+
+* [05 Troubleshooting](https://github.com/Monitorr/Monitorr/wiki/05-Troubleshooting)
 
 
 Join us here if you have issues, or you wanna chill with us:  https://discord.gg/YKbRXtt
