@@ -4,7 +4,7 @@ Welcome to the Monitorr wiki!
 
 * [02 CONFIG: Docker](https://github.com/Monitorr/Monitorr/wiki/02-Config:--Docker)
 
-* [03 GUIDE: NGIX & Windows](https://github.com/Monitorr/Monitorr/wiki/03-Guide:--NGINX-&-Windows)
+* [03 GUIDE: NGINX & Windows](https://github.com/Monitorr/Monitorr/wiki/03-Guide:--NGINX-&-Windows)
 
 * [04 Integration: Organizr](https://github.com/Monitorr/Monitorr/wiki/04-Integration:--Organizr)
 
