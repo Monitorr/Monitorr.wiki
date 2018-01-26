@@ -59,7 +59,7 @@ d.  Apps that are known to NOT work with Monitor (PHP-CURL)r:
 - Mattermost
 
 
-You can test this by running the following command in a terminal ON THE SERVER that is hosting Monitorr. You will want to use the same exact address you use in your Monitorr/assets/config.php file.  
+You can test this by running the following command in a terminal ON THE SERVER that is hosting Monitorr. You will want to use the same exact address you use in your Monitorr/assets/config.php file.  You will need to add CURL to your enviroment varibables PATH.  Or you can download the CURL binary from here:  https://curl.haxx.se/dlwiz/?type=bin&os=Win64&flav=-&ver=*&cpu=x86_64
 
 ```
 curl -I -L http://192.168.1.1
