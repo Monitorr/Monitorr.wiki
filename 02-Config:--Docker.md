@@ -19,7 +19,7 @@ docker create \
 
   -p 80:80 \
 
-  tronyx/docker-monitorr
+  monitorr/docker-monitorr
 
 
 **Parameters**:
