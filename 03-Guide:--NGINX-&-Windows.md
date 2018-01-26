@@ -12,7 +12,7 @@ By:  @seanvree
 
 ### CONFIG:
 
-Your NGIX Block will look like this:
+Your NGINX Block will look like this:
 
 ```
         location /monitorr { 
