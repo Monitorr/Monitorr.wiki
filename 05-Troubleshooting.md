@@ -15,23 +15,24 @@ c.  Webserver Authentication.  Monitorr uses CURL to check if services are acces
 
 2.  **Common fixes:**
 
-a.  ensure you have the latest version. 
+a.  Ensure you have the latest version. The version number installed is at the bottom of the UI in the footer area, or in the file at /assets/js/version/version.txt
 
 b.  If you recently updated versions, clear your browser cache. 
 
-c.  Check to ensure you have a config.php in the /assets directory. 
+c.  Check to ensure you have a config.php file in the /assets directory. 
 
 e.  Ensure you can access the exact same link you provided in your config file form the server which Monitorr is being served from. 
 
 f.  ensure ALL monitorr applications are in the following format:  <protocol>://<domain>:<port>/<baseURL(if required)>
 Example:  https://google.com:443 
 
+g.  If you see the error below in the UI, this means that an improperly formatted URL exists in the config.php file.  
+
 
 3.  **PHP issues**: 
 
-a.  If you cannot access the monitorr UI at all check to see if you can browse yourdomain.com/monitorr/assets/php/phphpinfo  .  If you cannot, this is a PHP issue. 
+If you cannot access the monitorr UI at all, check to see if your webserver is running PHP correctly.  To do this, browse to yourdomain.com/monitorr/assets/php/phphpinfo.php  .  If this page fails to load, it is likely there are underlying PHP issues, which will prevent Monitorr from loading.
 
-b.  Ensure you can execute CURL commands via PHP
 
 4.  **Customizations**:
 
@@ -44,22 +45,35 @@ b.  You can add any custom images you want to the /assets/img DIR then reference
         ),
 ```
 
-5.  **False up/down status**
+5.  **False up/down status and/or slow loading times**
 
 a. Webserver Authentication - disable authentication for the problematic application to test if it responds to CURL requests, or if it is your webserver rejecting due to authentication. 
 
-b. Add a public site such as https://google.com:443 to see if curl is working properly
+b. Add a public site to your config.php file such as https://google.com:443 to see if curl is working properly
 
-c.  Base URLs: Depending on the servcie/app, you may need to add a base path to the URL after PORT (Example: (PlexPY): 127.0.0.1:32500 will report as DOWN, 127.0.0.1:32500/PLEXPY will report as UP). 
+c.  Base URLs: Depending on the service/app, you may need to add a base path to the URL after PORT (Example: (PlexPY): 127.0.0.1:32500 will report as DOWN, 127.0.0.1:32500/PLEXPY will report as UP). 
 
-d.  Apps that are known to NOT work with Monitor (PHP-CURL)r:
+d.  Remove ALL services except for google, then add your services back to your config.php file individually to isolate the problematic service. 
+
+e.  Apps that are known to NOT work with Monitor (PHP-CURL):
 
 - DD-WRT
 - NZBGet
 - Mattermost
 
+**Manual Testing (Updated 27 JAN 18):**
 
-You can test this by running the following command in a terminal ON THE SERVER that is hosting Monitorr. You will want to use the same exact address you use in your Monitorr/assets/config.php file.  You will need to add CURL to your enviroment varibables PATH.  Or you can download the CURL binary from here:  https://curl.haxx.se/dlwiz/?type=bin&os=Win64&flav=-&ver=*&cpu=x86_64
+To test a single service without using the Monitorr UI, edit the file in /assets/php/manualcheck.php and add the EXACT same URL you used in the config.php file and insert it in the manualcheck.php file where indicated near line 30:
+```
+    // INSERT URL TO CHECK BELOW: //
+
+     $url = 'https://google.com:443';
+
+     // INSERT URL TO CHECK ABOVE: //
+```
+After you have edited the manualcheck.php file, browse to that file in your browser, eg:  http://yourdomain/monitorr/assets/php/manualcheck.php.  The browser output will provide further details why a particular service may be failing.  
+
+If the above method does not work, you can conduct further testing via CLI.  This is accomplished by running the following command in a terminal ON THE SERVER that is hosting Monitorr. You will want to use the same exact address used in your Monitorr/assets/config.php file.  You MAY need to add CURL to your environment variable PATH in order to execute the CURL command.  Or you can download the CURL binary from here (Windows):  https://curl.haxx.se/dlwiz/?type=bin&os=Win64&flav=-&ver=*&cpu=x86_64 and execute the curl.exe using the examples below:
 
 ```
 curl -I -L http://192.168.1.1
