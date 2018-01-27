@@ -1,4 +1,4 @@
-Last updated: 25 JAN 2018 by @seanvree
+Last updated: 27 JAN 2018 by @seanvree
 
 
 ## Troubleshooting:
@@ -27,6 +27,8 @@ f.  ensure ALL monitorr applications are in the following format:  <protocol>://
 Example:  https://google.com:443 
 
 g.  If you see the error below in the UI, this means that an improperly formatted URL exists in the config.php file.  
+
+![error](https://i.imgur.com/21BRqOA.png)
 
 
 3.  **PHP issues**: 
