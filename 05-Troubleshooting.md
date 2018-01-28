@@ -80,7 +80,7 @@ b. After you have edited the checkmanual.php file, browse to that file in your b
 
 note1:  **Checking a service using this method CAN take up to 180 seconds.**  Let the script finish and/or time-out, there will be an error either in the browser, in the browser console, or the script will return an error.
 
-note2:  Once you browse to the checkmanual.php page in your browser, it is advised to launch your browser in "developer mode / console view" (F12) and watch for errors in the console output. 
+note2:  Before you browse to the checkmanual.php page in your browser, it is advised to launch your browser in "developer mode / console view" (F12) and watch for errors in the console output as the script runs. 
 
 note3: You MAY want to first test a known service like google to see how the output SHOULD appear.
 
