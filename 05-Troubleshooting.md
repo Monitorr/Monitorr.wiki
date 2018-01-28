@@ -56,9 +56,9 @@ a. Webserver Authentication - disable authentication for the problematic applica
 
 b. Add a public site to your config.php file such as https://google.com:443 to see if curl is working properly.
 
-c.  Base URLs: Depending on the service/app, you may need to add a base path to the URL after PORT (Example: (PlexPY): 127.0.0.1:32500 will report as DOWN, 127.0.0.1:32500/PLEXPY will report as UP). In addition, a trailing slash MAY have an effect on CURL depending on redirection, URL rewrite, etc. 
+c.  Remove ALL services except for google, then add your services back to your config.php file individually to isolate the problematic service.
 
-d.  Remove ALL services except for google, then add your services back to your config.php file individually to isolate the problematic service. 
+d.  Base URLs: Depending on the service/app, you may need to add a base path to the URL after PORT (Example: (PlexPY): 127.0.0.1:32500 will report as DOWN, 127.0.0.1:32500/PLEXPY will report as UP). In addition, a trailing slash MAY have an effect on CURL depending on redirection, URL rewrite, etc. 
 
 e.  Apps that are known to NOT work with Monitorr (PHP-CURL):
 
@@ -84,7 +84,7 @@ c. If the above method does not work, you can conduct further testing via CLI.  
 curl -I -L http://192.168.1.1:80
 ```
 
-You'll see the response below that this particular device (in this case DDWRT) rejects the curl request.  So even tho the user can access that exact address from a browser,   Monitorr would report this service as DOWN or Unresponsive.  
+You'll see the response below this particular service (in this case DDWRT) rejects the curl request.  So despite the user can access that exact address from a browser,   Monitorr would report this service as DOWN or Unresponsive.  
 
 Response:  
 
