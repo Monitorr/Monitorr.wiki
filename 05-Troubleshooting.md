@@ -21,9 +21,12 @@ b.  If you recently updated versions, clear your browser cache.
 
 c.  Check to ensure you have a config.php file in the /assets directory. 
 
-e.  Ensure you can access the exact same link you provided in your config file form the server which Monitorr is being served from. 
+e.  Ensure you can access the exact same link you provided in your config file from the server which Monitorr is being served from. 
 
-f.  ensure ALL monitorr applications are in the following format:  <protocol>://<domain>:<port>/<baseURL(if required)>
+f.  ensure ALL monitorr applications are in the following format:  
+```
+<protocol>://<domain>:<port>/<baseURL(if required)>
+```
 Example:  https://google.com:443 
 
 g.  If you see the error below in the UI, this means that an improperly formatted URL exists in the config.php file.  
