@@ -1,9 +1,9 @@
 
-Last updated: 22 JAN 18 by @seanvree
+Last updated: 27 JAN 18 by @seanvree
 
 
 ## Configuration:
-1) Clone/download repository to your webserver (Suggested Sub DIR)
+1) Clone/download repository to your webserver (Suggested Sub DIR, ie - root\www\monitorr)
 
 2) Make sure the user account that runs your webserver has RW access to the monitorr folder (eg. for linux it's usually www-data:www-data) - this is for updates to work properly.
 
@@ -13,7 +13,7 @@ Last updated: 22 JAN 18 by @seanvree
 
 - **updateBranch**:  update branch you wish to use // "master" or "develop"
 ```
-    'updateBranch' => 'develop'
+    'updateBranch' => 'master'
 ```
 
 - **rfsysinfo**: Service & system info refresh interval in milliseconds
@@ -25,7 +25,7 @@ rfsysinfo NOTE: The auto refresh disable toggle switch does NOT pause time refre
 
 - **rftime**: time refresh
 ```        
-    'rftime' => '5000'
+    'rftime' => '5000' (currently NOT implemented)
 ```
 
 - **title**: Text that will be displayed in the header of the UI.
@@ -35,10 +35,10 @@ rfsysinfo NOTE: The auto refresh disable toggle switch does NOT pause time refre
 
 - **siteurl:**  URL where Monitorr is hosted (If you expose your Monitorr page to the WAN, ensure this value is accessible via WAN. i.e. yourdomain.com/monitorr (Do not use "localhost")
 ```
-    'siteurl' => 'http://localhost'
+    'siteurl' => 'http://localhost/'
 ```
 
-- **pinghost:**  URL or IP to ping
+- **pinghost:**  URL or IP to ping for RT checks - It is suggested to use whatever IP you are using for your WAN DNS. 
 ```
     'pinghost' => '8.8.8.8'
 ```
@@ -68,7 +68,7 @@ rfsysinfo NOTE: The auto refresh disable toggle switch does NOT pause time refre
     'ramwarn' => '90'
 ```
 
-- **timestandard**:  True for Standard Time, DEFAULT = False
+- **timestandard**:  True for Standard Time (24/12 hour format)
 ```
   'timestandard' => 'False'
 ```
@@ -86,11 +86,18 @@ c.  Timezone list: https://php.net/manual/en/timezones.php
 
 - **Services**: List of services you want to Monitorr
 
-a.  supports http, https, domain, ip, port
+a.  supports ftp, http, https, domain, ip, port, sub-path
 
-**b.  URL MUST contain a PORT after HOST (UPDATED)**
+**b.  URLs MUST contain a PORT after HOST (_UPDATED_)**.  
+```
+<protocol>://<domain>:<port>/<baseURL(if required)>
+```
+c.  URLs CAN include any protocol (FTP, HTTP, HTTPs) and/or sub-path i.e. https://mydomain.com:443/application
 
-c.  URL CAN include any protocol or sub-path i.e. https://mycomain.com:443/application
+d.  If you have a public URL that is being served via reverse proxy, ie, yourdomain.com/PLEX  you would ADD your webserver's port, ie yourcomain.com:80/plex .  If you are monitorring an application which you do not host and do not know the port, you can use this website to check:
+https://www.shodan.io/host/8.8.8.8
+
+e. 
 
 ```
 $myServices = array(
@@ -107,3 +114,6 @@ $myServices = array(
    );
 ```
 
+- If you have issues, please see the T-shooting wiki: https://github.com/Monitorr/Monitorr/wiki/05-Troubleshooting
+
+- **If you need help, please join us here on DISCORD**:  [![Discord](https://img.shields.io/discord/102860784329052160.svg)](https://discord.gg/YKbRXtt)
