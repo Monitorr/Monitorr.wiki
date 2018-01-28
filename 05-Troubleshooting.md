@@ -84,7 +84,7 @@ c. If the above method does not work, you can conduct further testing via CLI.  
 curl -I -L http://192.168.1.1:80
 ```
 
-You'll see the response below this particular service (in this case DDWRT) rejects the curl request.  So despite the user can access that exact address from a browser,   Monitorr would report this service as DOWN or Unresponsive.  
+You'll see the response below for particular service (in this case DDWRT) rejects the curl request.  So despite the user being able access that exact address from a browser,   Monitorr would report this service as DOWN or Unresponsive.  In this case you should contact that application developer and ask why their application does not respond to CURL, there MAY be a perfectly good explanation. 
 
 Response:  
 
@@ -96,7 +96,7 @@ curl: (52) Empty reply from server
 ```
 
 These are examples of successful CURL responses:
-(The below example is to PLEX, despite the response being "401 - unauth" the website IS responding, therefore Monitorr would report it as UP.)
+(The below example is a response from PLEX, despite the response being "401 - unauth" the website IS responding, therefore Monitorr would report it as ONLINE.)
 
 ```
 
