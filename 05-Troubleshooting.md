@@ -76,7 +76,14 @@ a. To test a single service without using the Monitorr UI, edit the file in /ass
 
      // INSERT URL TO CHECK ABOVE: //
 ```
-b. After you have edited the checkmanual.php file, browse to that file in your browser, eg:  http://yourdomain/monitorr/assets/php/checkmanual.php.  The browser output will provide further details why a particular service may be failing.  (You MAY want to first test a known service like google to see how the output SHOULD appear)
+b. After you have edited the checkmanual.php file, browse to that file in your browser, eg:  http://yourdomain/monitorr/assets/php/checkmanual.php.  The browser output will provide further details why a particular service may be failing.
+
+note1:  **Checking a service using this method CAN take up to 180 seconds.**  Let the script finish and/or time-out, there will be an error either in the browser, in the browser console, or the script will return an error.
+
+note2:  Once you browse to the checkmanual.php page in your browser, it is advised to launch your browser in "developer mode / console view" (F12) and watch for errors in the console output. 
+
+note3: You MAY want to first test a known service like google to see how the output SHOULD appear.
+
 
 c. If the above method does not work, you can conduct further testing via CLI.  This is accomplished by running the following commands in a terminal ON THE SERVER that is hosting Monitorr. You will want to use the same exact address used in your Monitorr/assets/config.php file.  You MAY need to add CURL to your environment variable PATH in order to execute the CURL command.  Or you can download the CURL binary from here (Windows):  https://curl.haxx.se/dlwiz/?type=bin&os=Win64&flav=-&ver=*&cpu=x86_64 and execute the curl.exe using the examples below:
 
