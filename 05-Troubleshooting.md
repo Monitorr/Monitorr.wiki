@@ -21,27 +21,27 @@ b.  If you recently updated versions, clear your browser cache.
 
 c.  Check to ensure you have a config.php file in the /assets directory. 
 
-e.  Ensure you can access the exact same link you provided in your config file from the server which Monitorr is being served from. 
+d.  Ensure you can access the exact same link you provided in your config file from the server which Monitorr is being served from. 
 
-f.  ensure ALL monitorr applications are in the following format:  
+e.  ensure ALL monitorr applications are in the following format:  
 ```
 <protocol>://<domain>:<port>/<baseURL(if required)>
 ```
 Example:  https://google.com:443 
 
-g.  If you see the error below in the UI, this means that an improperly formatted URL exists in the config.php file.  
+f.  If you see the error below in the UI, this means that an improperly formatted URL exists in the config.php file.  
 
 ![error](https://i.imgur.com/21BRqOA.png)
 
 
 3.  **PHP issues**: 
 
-If you cannot access the monitorr UI at all, check to see if your webserver is running PHP correctly.  To do this, browse to yourdomain.com/monitorr/assets/php/phphpinfo.php  .  If this page fails to load, it is likely there are underlying PHP issues, which will prevent Monitorr from loading.
+If you cannot access the monitorr UI at all (which are _normally_ 500 errors), check to see if your webserver is running PHP correctly.  To do this, browse to yourdomain.com/monitorr/assets/php/phphpinfo.php  .  If this page fails to load, it is likely there are underlying PHP issues, which will prevent Monitorr from loading.
 
 
 4.  **Customizations**:
 
-a.  If you have edited the base code in any way and then update via GitHub or DockerHub, you MAY need to backup that custom file and replace with the udpated file from the remote repo, then apply your changes to the updated file.
+a.  If you have edited the base code in any way and then update via the UI, GitHub or DockerHub, you MAY need to backup that custom file and replace with the udpated file from the remote repo, then apply your changes to the updated file.
 
 b.  You can add any custom images you want to the /assets/img DIR then reference that file in your config file. 
 ```
@@ -52,23 +52,23 @@ b.  You can add any custom images you want to the /assets/img DIR then reference
 
 5.  **False up/down status and/or slow loading times**
 
-a. Webserver Authentication - disable authentication for the problematic application to test if it responds to CURL requests, or if it is your webserver rejecting due to authentication. 
+a. Webserver Authentication - disable authentication for the problematic application to test if it responds to CURL requests, to rule out webserver rejections due to authentication. Monitorr is coded to report an ONLINE status (HTTP ~400) even if there is authentication enabled at the given URL. However, depending on how the webserver is configured, CURL may fail due to custom HTTP codes. 
 
-b. Add a public site to your config.php file such as https://google.com:443 to see if curl is working properly
+b. Add a public site to your config.php file such as https://google.com:443 to see if curl is working properly.
 
-c.  Base URLs: Depending on the service/app, you may need to add a base path to the URL after PORT (Example: (PlexPY): 127.0.0.1:32500 will report as DOWN, 127.0.0.1:32500/PLEXPY will report as UP). 
+c.  Base URLs: Depending on the service/app, you may need to add a base path to the URL after PORT (Example: (PlexPY): 127.0.0.1:32500 will report as DOWN, 127.0.0.1:32500/PLEXPY will report as UP). In addition, a trailing slash MAY have an effect on CURL depending on redirection, URL rewrite, etc. 
 
 d.  Remove ALL services except for google, then add your services back to your config.php file individually to isolate the problematic service. 
 
-e.  Apps that are known to NOT work with Monitor (PHP-CURL):
+e.  Apps that are known to NOT work with Monitorr (PHP-CURL):
 
 - DD-WRT
 - NZBGet
 - Mattermost
 
-**Manual Testing (Updated 27 JAN 18):**
+6.  **Manual Testing** _(Updated 27 JAN 18)_:
 
-To test a single service without using the Monitorr UI, edit the file in /assets/php/manualcheck.php and add the EXACT same URL you used in the config.php file and insert it in the manualcheck.php file where indicated near line 30:
+a. To test a single service without using the Monitorr UI, edit the file in /assets/php/checkmanual.php and add the EXACT same URL you used in the config.php file and insert it in the checkmanual.php file where indicated near line 30:
 ```
     // INSERT URL TO CHECK BELOW: //
 
@@ -76,15 +76,15 @@ To test a single service without using the Monitorr UI, edit the file in /assets
 
      // INSERT URL TO CHECK ABOVE: //
 ```
-After you have edited the manualcheck.php file, browse to that file in your browser, eg:  http://yourdomain/monitorr/assets/php/manualcheck.php.  The browser output will provide further details why a particular service may be failing.  
+b. After you have edited the checkmanual.php file, browse to that file in your browser, eg:  http://yourdomain/monitorr/assets/php/checkmanual.php.  The browser output will provide further details why a particular service may be failing.  (You MAY want to first test a known service like google to see how the output SHOULD appear)
 
-If the above method does not work, you can conduct further testing via CLI.  This is accomplished by running the following command in a terminal ON THE SERVER that is hosting Monitorr. You will want to use the same exact address used in your Monitorr/assets/config.php file.  You MAY need to add CURL to your environment variable PATH in order to execute the CURL command.  Or you can download the CURL binary from here (Windows):  https://curl.haxx.se/dlwiz/?type=bin&os=Win64&flav=-&ver=*&cpu=x86_64 and execute the curl.exe using the examples below:
+c. If the above method does not work, you can conduct further testing via CLI.  This is accomplished by running the following commands in a terminal ON THE SERVER that is hosting Monitorr. You will want to use the same exact address used in your Monitorr/assets/config.php file.  You MAY need to add CURL to your environment variable PATH in order to execute the CURL command.  Or you can download the CURL binary from here (Windows):  https://curl.haxx.se/dlwiz/?type=bin&os=Win64&flav=-&ver=*&cpu=x86_64 and execute the curl.exe using the examples below:
 
 ```
-curl -I -L http://192.168.1.1
+curl -I -L http://192.168.1.1:80
 ```
 
-You'll see the response below that this particular device (in this case DDWRT) rejects the curl request.  So even tho the user can access that exact address from a browser,   Monitorr would report this service as DOWN.  
+You'll see the response below that this particular device (in this case DDWRT) rejects the curl request.  So even tho the user can access that exact address from a browser,   Monitorr would report this service as DOWN or Unresponsive.  
 
 Response:  
 
@@ -96,7 +96,8 @@ curl: (52) Empty reply from server
 ```
 
 These are examples of successful CURL responses:
-(The below example is to PLEX, even tho the response is "unauth" the website IS responding, therefore Monitorr would report it as UP.)
+(The below example is to PLEX, despite the response being "401 - unauth" the website IS responding, therefore Monitorr would report it as UP.)
+
 ```
 
 C:\WINDOWS\system32>curl -I -L localhost:32400
@@ -142,9 +143,6 @@ Date: Thu, 04 Jan 2018 18:55:15 GMT
 
 
 
-
-
-
-**If you need help, please -Join us here on DISCORD**:  [![Discord](https://img.shields.io/discord/102860784329052160.svg)](https://discord.gg/YKbRXtt)
+**If you need help, please join us here on DISCORD**:  [![Discord](https://img.shields.io/discord/102860784329052160.svg)](https://discord.gg/YKbRXtt)
 
   
