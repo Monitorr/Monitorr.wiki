@@ -10,7 +10,7 @@ a.  Monitorr uses CURL to receive HTTP status codes from services in order to de
 
 b.  Mobile display:  We are working on a bootstrap method to properly display the UI on mobile devices.  Stay tuned.
 
-c.  Webserver Authentication.  Monitorr uses CURL to check if services are accessible via anonymous requests. Depending on your webserver's configuration relating to return codes for auth...this will affect how CURL reports back to the Monitorr UI for the status. We are added an option for authentication soon.
+c.  Webserver Authentication.  Monitorr uses CURL to check if services are accessible via anonymous requests. Depending on your webserver's configuration relating to return codes for auth...this will affect how CURL reports back to the Monitorr UI for the status. We are adding an option for authentication soon.
 
 
 2.  **Common fixes:**
