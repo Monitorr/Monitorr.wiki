@@ -71,11 +71,11 @@ f.  Apps that are known to NOT work with Monitorr (PHP-CURL):
 
 g.  If you have a service that is reporting as UNRESPONSIVE due to CURL incompatiblity, you can change the Monitorr code to show it as ONLINE. This will simply make all the "unresponsive" results appear ONLINE.  This work-around will still show when a service is OFFLINE. 
 
-change /assets/php/check.php line 134 to this:
+change /assets/php/check.php around line 134 to this:
 
 ```
-                                // echo '<p class="btunknown">Unresponsive</p>';
-                                echo '<p class="btnonline">Online</p>';
+        // echo '<p class="btunknown">Unresponsive</p>';
+        echo '<p class="btnonline">Online</p>';
 ```
 
 ![capture](https://user-images.githubusercontent.com/8906637/35520888-319b08ce-04cd-11e8-81be-3a619a6bf14f.PNG)
