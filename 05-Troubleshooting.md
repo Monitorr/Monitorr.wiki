@@ -1,4 +1,4 @@
-Last updated: 27 JAN 2018 by @seanvree
+Last updated: 29 JAN 2018 by @seanvree
 
 
 ## Troubleshooting:
@@ -52,21 +52,23 @@ b.  You can add any custom images you want to the /assets/img DIR then reference
 
 5.  **False up/down status and/or slow loading times**
 
-a. Webserver Authentication - disable authentication for the problematic application to test if it responds to CURL requests, to rule out webserver rejections due to authentication. Monitorr is coded to report an ONLINE status (HTTP ~400) even if there is authentication enabled at the given URL. However, depending on how the web-server is configured, CURL may fail due to custom HTTP codes. 
+a. Monitorr checks timeout at a MAX of 10 seconds.  So, if you have a DOWN service, this will slow loading time of the Monitorr UI.  Knowing that,  if you have a service that you expect to be down for a length of time, it's advisable to remove that service from your config file. 
 
-b. Add a public site to your config.php file such as https://google.com:443 to see if curl is working properly.
+b. Webserver Authentication - disable authentication for the problematic application to test if it responds to CURL requests, to rule out webserver rejections due to authentication. Monitorr is coded to report an ONLINE status (HTTP ~400) even if there is authentication enabled at the given URL. However, depending on how the web-server is configured, CURL may fail due to custom HTTP codes. 
 
-c.  Remove ALL services except for google from your config.php file, and test to see if your web-server is executing CURL properly.  If it is, re-add your services back to your config.php file individually to isolate the problematic service. If you are able to access the Monitorr UI, but ALL services you add show OFFLINE, this is usually an indication that you DO NOT have CURL installed, and/or PHP is not configured properly.  In rare cases A/V and firewall software can cause complications.  
+c. Add a public site to your config.php file such as https://google.com:443 to see if curl is working properly.
 
-d.  Base URLs: Depending on the service/app, you may need to add a base path to the URL after PORT (Example: (PlexPY): 127.0.0.1:32500 will report as DOWN, 127.0.0.1:32500/PLEXPY will report as UP). In addition, a trailing slash MAY have an effect on CURL depending on redirection, URL rewrite, etc. 
+d.  Remove ALL services except for google from your config.php file, and test to see if your web-server is executing CURL properly.  If it is, re-add your services back to your config.php file individually to isolate the problematic service. If you are able to access the Monitorr UI, but ALL services you add show OFFLINE, this is usually an indication that you DO NOT have CURL installed, and/or PHP is not configured properly.  In rare cases A/V and firewall software can cause complications.  
 
-e.  Apps that are known to NOT work with Monitorr (PHP-CURL):
+e.  Base URLs: Depending on the service/app, you may need to add a base path to the URL after PORT (Example: (PlexPY): 127.0.0.1:32500 will report as DOWN, 127.0.0.1:32500/PLEXPY will report as UP). In addition, a trailing slash MAY have an effect on CURL depending on redirection, URL rewrite, etc. 
+
+f.  Apps that are known to NOT work with Monitorr (PHP-CURL):
 
 - DD-WRT
 - NZBGet
 - Mattermost
 
-6.  **Manual Testing** _(Updated 27 JAN 18)_:
+7.  **Manual Testing** _(Updated 27 JAN 18)_:
 
 a. To test a single service without using the Monitorr UI, edit the file in /assets/php/checkmanual.php and add the EXACT same URL you used in the config.php file and insert it in the checkmanual.php file where indicated near line 30:
 ```
