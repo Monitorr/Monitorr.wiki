@@ -1,8 +1,24 @@
 
-Last updated: 27 JAN 18 by @seanvree
+Last updated: 30 JAN 18 by @seanvree
 
 
 ## Configuration:
+
+**NOTE**: If running Monitorr on a Windows host, it is highly recommended to install GIT **(Updated 20 JAN 2018)**
+
+You can download GIT for Windows at the following location:
+https://git-scm.com/download/win
+
+When installing, on the ~third step ensure to select the bottom option. It appears like this: 
+
+![picture1](https://user-images.githubusercontent.com/8906637/35505893-5e74ce7e-049c-11e8-9dc7-017bd30ca632.png)
+
+All other default values are up to your discretion. However, you MAY have to reboot after installing GIT.
+
+<br>
+
+**Cloning/configuring Monitorr:**
+
 1) Clone/download repository to your webserver (Suggested Sub DIR, ie - root\www\monitorr)
 
 2) Make sure the user account that runs your webserver has RW access to the monitorr folder (eg. for linux it's usually www-data:www-data) - this is for updates to work properly.
