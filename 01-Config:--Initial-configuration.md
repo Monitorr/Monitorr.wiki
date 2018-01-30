@@ -21,7 +21,7 @@ All other default values are up to your discretion. However, you MAY have to reb
 
 1) Clone/download repository to your webserver (Suggested Sub DIR, ie - root\www\monitorr)
 
-2) Make sure the user account that runs your webserver has RW access to the monitorr folder (eg. for linux it's usually www-data:www-data) - this is for updates to work properly.
+2) Make sure the user account that runs your webserver has RW access to the monitorr folder (eg. for Linux it's usually www-data:www-data) - this is for updates to work properly.
 
 3) Browse to <localhost\domain>/monitorr/index.php (config.php will be auto populated in /assets/config.php)
 
