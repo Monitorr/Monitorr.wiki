@@ -36,7 +36,7 @@ f.  If you see the error below in the UI, this means that an improperly formatte
 
 3.  **PHP issues**: 
 
-If you cannot access the monitorr UI at all (which are _normally_ 500 errors), check to see if your webserver is running PHP correctly.  To do this, browse to yourdomain.com/monitorr/assets/php/phphpinfo.php  .  If this page fails to load, it is likely there are underlying PHP issues, which will prevent Monitorr from loading.
+If you cannot access the monitorr UI at all (which are _normally_ 500 errors), check to see if your webserver is running PHP correctly.  To do this, browse to yourdomain.com/monitorr/assets/php/phpinfo.php  .  If this page fails to load, it is likely there are underlying PHP issues, which will prevent Monitorr from loading.
 
 
 4.  **Customizations**:
