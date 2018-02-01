@@ -4,16 +4,29 @@ Last updated: 30 JAN 18 by @seanvree
 
 ## Configuration:
 
-**NOTE**: If running Monitorr on a Windows host, it is highly recommended to install GIT **(Updated 20 JAN 2018)**
+**NOTE**: **If running Monitorr on a Windows host, it is highly recommended to install GIT** (_Updated 01 FEB 2018_)
 
-You can download GIT for Windows at the following location:
+- Although not required for a majority of Monitorr features, installing GIT allows for proper propagation of system stats (GIT allows windows users to run UNIX type commands from a native Windows shell).  
+
+- You can download GIT for Windows at the following location:
 https://git-scm.com/download/win
 
-When installing, on the ~third step ensure to select the bottom option. It appears like this: 
+- When installing, on the ~third step ensure to select the bottom option. It appears like this: 
 
 ![picture1](https://user-images.githubusercontent.com/8906637/35505893-5e74ce7e-049c-11e8-9dc7-017bd30ca632.png)
 
-All other default values are up to your discretion. However, you MAY have to reboot after installing GIT.
+- All other default values are up to your discretion. However, you MAY have to reboot after installing GIT.
+
+- To test if you installed GIT properly open a Windows CMD prompt and type " cut -d. -f1 /proc/uptime "  If this CMD is not recognized, REBOOT!  Output should return a number value like so (which is the number of minutes since last boot):
+
+```
+Microsoft Windows [Version 10.0.17074.1002]
+(c) 2017 Microsoft Corporation. All rights reserved.
+
+C:\Users\user>cut -d. -f1 /proc/uptime
+102988
+
+```
 
 <br>
 
