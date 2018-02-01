@@ -1,4 +1,4 @@
-Last updated: 29 JAN 2018 by @seanvree
+Last updated: 01 FEB 2018 by @seanvree
 
 
 ## Troubleshooting:
@@ -23,7 +23,9 @@ c.  Check to ensure you have a config.php file in the /assets directory.
 
 d.  Ensure you can access the exact same link you provided in your config file from the server which Monitorr is being served from. 
 
-e.  ensure ALL monitorr applications are in the following format:  
+e.  System stats show a NULL/or improper values on Windows hosts:  **Install GIT**.  See https://github.com/Monitorr/Monitorr/wiki/01-Config:--Initial-configuration
+
+f.  Ensure ALL Monitorr services are in the following format in your config.php:  
 ```
 <protocol>://<domain>:<port>/<baseURL(if required)>
 ```
@@ -32,6 +34,8 @@ Example:  https://google.com:443
 f.  If you see the error below in the UI, this means that an improperly formatted URL exists in the config.php file.  
 
 ![error](https://i.imgur.com/21BRqOA.png)
+
+NOTE: if you are monitorring a service which is reverse proxied via your webserver, the PORT would be your EXTERNAL webserver port ie, yourdomain.com:80/PLEX
 
 
 3.  **PHP issues**: 
