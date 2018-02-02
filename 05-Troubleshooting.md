@@ -35,7 +35,7 @@ _NOTE1_:  If you see the error below in the UI, this means that an improperly fo
 
 ![error](https://i.imgur.com/21BRqOA.png)
 
-_NOTE2_: If you are monitorring a service which is reverse proxied via your webserver, the PORT would be your EXTERNAL webserver port ie, yourdomain.com:80/PLEX
+_NOTE2_: If you are monitorring a service which is reverse proxied via your webserver, the PORT would be your EXTERNAL webserver port ie, http://yourdomain.com:80/PLEX
 
 
 3.  **PHP issues**: 
