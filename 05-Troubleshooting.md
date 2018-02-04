@@ -1,4 +1,4 @@
-Last updated: 01 FEB 2018 by @seanvree
+Last updated: 05 FEB 2018 by @seanvree
 
 
 ## Troubleshooting:
@@ -8,9 +8,14 @@ Last updated: 01 FEB 2018 by @seanvree
 
 a.  Monitorr uses CURL to receive HTTP status codes from services in order to determine UP/DOWN status and a fallback method similar to a PING function (fsockopen).  CURL is a bit more advanced than a simple ping.  CURL actually checks to see if the webapp/site is serving a valid webpage whereas PING simply checks to see if there is ANY response on that port. Note that there are some services/web apps that DO NOT respond to CURL.  Please read below. 
 
-b.  Mobile display:  We are working on a bootstrap method to properly display the UI on mobile devices.  Stay tuned.
+b.  Mobile display:  We are working on a bootstrap method to properly display the UI on mobile devices.  Projected fix: Mid-Feb 18. 
 
-c.  Webserver Authentication.  Monitorr uses CURL to check if services are accessible via anonymous requests. Depending on your webserver's configuration relating to return codes for auth...this will affect how CURL reports back to the Monitorr UI for the status. We are adding an option for authentication soon.
+c.  Webserver Authentication.  Monitorr uses CURL to check if services are accessible via anonymous requests. Depending on your webserver's configuration relating to return codes for auth...this will affect how CURL reports back to the Monitorr UI for the status. We are adding an option for authentication soon. Projected roll-out: March 2018.
+
+d.  Windows & system stats.  There are few options to parse system stats on windows via PHP.  Some work natively, some do not.  We use several UNIX based commands to retrieve system sytem stats.  Because of this, it is highly recommended to install GIT.  Please see the Initial COnfiguration section for further instructions.  In addition, despite having GIT installed, you might see the following "warnings" in your PHP logs.  They are just that, a "warning"  
+```
+Notice: A non well formed numeric value encountered in C:\inetpub\wwwroot\dev\monitorr-develop\assets\php\functions.php on line 219 Notice:
+```
 
 
 2.  **Common fixes:**
