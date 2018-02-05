@@ -12,7 +12,7 @@ b.  Mobile display:  We are working on a bootstrap method to properly display th
 
 c.  Webserver Authentication.  Monitorr uses CURL to check if services are accessible via anonymous requests. Depending on your webserver's configuration relating to return codes for auth...this will affect how CURL reports back to the Monitorr UI for the status. We are adding an option for authentication soon. Projected roll-out: March 2018.
 
-d.  Windows & system stats.  There are few options to parse system stats on windows via PHP.  Some work natively, some do not.  We use several UNIX based commands to retrieve system sytem stats.  Because of this, it is highly recommended to install GIT.  Please see the Initial COnfiguration section for further instructions.  In addition, despite having GIT installed, you might see the following "warnings" in your PHP logs.  They are just that, a "warning"  
+d.  Windows & system stats.  There are few options to parse system stats on windows via PHP.  Some work natively, some do not.  We use several UNIX based commands to retrieve system sytem stats.  Because of this, it is highly recommended to install GIT.  Please see the Initial Configuration section for further instructions.  In addition, despite having GIT installed, you might see the following "warnings" in your PHP logs.  They are just that, a "warning"  
 ```
 Notice: A non well formed numeric value encountered in C:\inetpub\wwwroot\dev\monitorr-develop\assets\php\functions.php on line 219 Notice:
 ```
