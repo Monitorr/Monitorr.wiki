@@ -47,12 +47,14 @@ C:\Users\user>cut -d. -f1 /proc/uptime
 
 - **rfsysinfo**: Service & system info refresh interval in milliseconds
 
-rfsysinfo NOTE: The auto refresh disable toggle switch does NOT pause time refresh for the analog or digital clocks
+_rfsysinfo NOTE1_: The more services enabled in config.php file, the higher this value should be. General rule is 3s per service, ie 10 services = 30000ms (30 seconds).
+
+_rfsysinfo NOTE2_: The auto refresh disable toggle switch does NOT pause time refresh for the analog or digital clocks
 ```
    'rfsysinfo' => '10000'
 ```
 
-- **rftime**: time refresh
+- **rftime**: time refresh:
 ```        
     'rftime' => '5000' (currently NOT implemented)
 ```
