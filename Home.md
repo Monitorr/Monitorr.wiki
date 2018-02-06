@@ -11,4 +11,4 @@ Welcome to the Monitorr wiki!
 * [05 Troubleshooting](https://github.com/Monitorr/Monitorr/wiki/05-Troubleshooting)
 
 
-Join us here if you have issues, or you wanna chill with us:  https://discord.gg/YKbRXtt
+Join us on DISCORD if you have issues, or you wanna chill with us:  https://discord.gg/YKbRXtt
