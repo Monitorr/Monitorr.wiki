@@ -1,4 +1,4 @@
-Last updated: 05 FEB 2018 by @seanvree
+Last updated: 08 FEB 2018 by @seanvree
 
 
 ## Troubleshooting:
@@ -6,7 +6,7 @@ Last updated: 05 FEB 2018 by @seanvree
 
 1.  **Limitations**:
 
-a.  Monitorr uses CURL to receive HTTP status codes from services in order to determine UP/DOWN status and a fallback method similar to a PING function (fsockopen).  CURL is a bit more advanced than a simple ping.  CURL actually checks to see if the webapp/site is serving a valid webpage whereas PING simply checks to see if there is ANY response on that port. Note that there are some services/web apps that DO NOT respond to CURL.  Please read below. 
+a.  Monitorr uses CURL to receive HTTP status codes from services in order to determine UP/DOWN status and a fallback method similar to a PING function (fsockopen).  CURL is a bit more advanced than a simple ping.  CURL actually checks to see if the webapp/site is serving a valid webpage whereas PING simply checks to see if there is ANY response on that port. Note that there are some services/web apps that DO NOT respond to CURL.  These apps will show UNRESPONSIVE and show OFFLINE when offline, however will NOT show ONLINE due to their inability to respond to PHP Curl.  Please read below. 
 
 b.  Mobile display:  We are working on a bootstrap method to properly display the UI on mobile devices.  _Projected fix: Mid-Feb 18._
 
@@ -73,12 +73,13 @@ d.  Remove ALL services except for google from your config.php file, and test to
 
 e.  Base URLs: Depending on the service/app, you may need to add a base path to the URL after PORT (Example: (PlexPY): 127.0.0.1:32500 will report as DOWN, 127.0.0.1:32500/PLEXPY will report as UP). In addition, a trailing slash MAY have an effect on CURL depending on redirection, URL rewrite, etc. 
 
-f.  Apps that are known to NOT work with Monitorr (PHP-CURL):
+f.  Apps that are known to return an UNRESPONSIVE status in Monitorr:
 
-- DD-WRT
+- NETDATA (added 07 FEB 18) (see: https://github.com/Monitorr/Monitorr/issues/121)
+- DD-WRT 
 - NZBGet
-- Mattermost
-- Docker containers running on a windows host
+- Mattermost (Fixed if running Mattermost 4.6.0 or later) 
+- Docker containers running on a windows host (see https://github.com/Monitorr/Monitorr/issues/111)
 
 g.  If you have a service that is reporting as UNRESPONSIVE due to CURL incompatibility, you can change the Monitorr code to show it as ONLINE. This will simply make all the "unresponsive" results appear ONLINE.  This work-around will still show when a service is OFFLINE. 
 
