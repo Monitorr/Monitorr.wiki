@@ -6,7 +6,7 @@ Last updated: 08 FEB 2018 by @seanvree
 
 1.  **Limitations**:
 
-a.  Monitorr uses CURL to receive HTTP status codes from services in order to determine UP/DOWN status and a fallback method similar to a PING function (fsockopen).  CURL is a bit more advanced than a simple ping.  CURL actually checks to see if the webapp/site is serving a valid webpage whereas PING simply checks to see if there is ANY response on that port. Note that there are some services/web apps that DO NOT respond to CURL.  These apps will show UNRESPONSIVE and show OFFLINE when offline, however will NOT show ONLINE due to their inability to respond to PHP Curl.  Please read below. 
+a.  Monitorr uses CURL to receive HTTP status codes from services in order to determine UP/DOWN status and a fallback method similar to a PING function (fsockopen).  CURL is a bit more advanced than a simple ping.  CURL actually checks to see if the webapp/site is serving a valid webpage whereas PING simply checks to see if there is ANY response on the specified address:port. Note that there are some services/web apps that DO NOT respond to CURL.  These apps will show UNRESPONSIVE and show OFFLINE when offline, however will NOT show ONLINE due to their inability to respond to PHP Curl.  Please read below. 
 
 b.  Mobile display:  We are working on a bootstrap method to properly display the UI on mobile devices.  _Projected fix: Mid-Feb 18._
 
