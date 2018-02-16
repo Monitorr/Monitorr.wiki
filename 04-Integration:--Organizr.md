@@ -1,4 +1,4 @@
-Last edit: 04 JAN 17 by @seanvree
+Last edit: 15 FEB 17 by @seanvree
 
 **The following guide will explain how to integrate Monitorr into the homepage of Organizr**
 
@@ -24,16 +24,16 @@ c. As of v.0.11.0 we have added a "minimum" version of the index.php file.  This
 
 **3**.  Add Custom HTML to Organizr Homepage: Organizr settings -> Homepage settings -> HTML
 
-**4**.  Add the following Custom HTML: ( **UPDATED - 1/05/2018** )
+**4**.  Add the following Custom HTML: ( **UPDATED - 15 FEB 2018 / version 0.14.0 and later** )
 
 ```
-	<div style="overflow:hidden; height:270px">    
-		<embed style="height:100%" width='100%' src='https://yourdomain.com/monitorr/index.min.php' />
-	</div>
+<div style="overflow:hidden;  height:255px">    
+        <embed style="height:100%" width='100%' src='https://yourdomain.com/monitorr/index.min.php'/>
+</div>
 
 ```
 
-**5**.  Adjust the "height" measurement to the proper height you want the frame to be displayed within Organizr. The measurement "height:270px" will display the only the top row of your Monitorr Page as you see in the above screenshot, increase that value to display more than only the top row. 
+**5**.  Adjust the "height" measurement to the proper height you want the frame to be displayed within Organizr. The measurement "height:255px" will display the only the top row of your Monitorr Page as you see in the above screenshot, increase that value to display more than only the top row. 
 
 Screenshot:
 
