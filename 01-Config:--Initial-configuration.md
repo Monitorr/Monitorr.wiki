@@ -7,7 +7,7 @@ Last updated: 13 MAR 18 by @seanvree
 2) [PHP PDO](http://php.net/manual/en/book.pdo.php)
 3) [PHP cURL](https://secure.php.net/manual/en/book.curl.php)
 4) [SQLite](https://www.sqlite.org/index.html)
-5) [GIT](https://git-scm.com/download/win) (Recommended for Windows hosts (see wiki)
+5) [GIT](https://git-scm.com/download/win) (Recommended for Windows hosts (see below))
 
 **NOTE**: **If running Monitorr on a Windows host, it is highly recommended to install GIT** (_Updated 01 FEB 2018_)
 
