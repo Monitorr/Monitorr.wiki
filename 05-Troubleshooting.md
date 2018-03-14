@@ -3,7 +3,7 @@ Last updated: 04 MAR 2018 by @seanvree
 
 ## Troubleshooting:
 
-**Please read the Methodology wiki before proceeding**
+**Please read the [Methodology Wiki](https://github.com/Monitorr/Monitorr/wiki/00-Methodology) before proceeding**
 
 1.  **Limitations**:
 
