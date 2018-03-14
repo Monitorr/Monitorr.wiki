@@ -19,5 +19,5 @@ Last updated: 13 MAR 2018 by @seanvree
  OFFLINE: PING response NOT received.
 
 
-- Note that there are some services/web apps that DO NOT respond to CURL. These apps will show UNRESPONSIVE and show OFFLINE when offline, however will NOT show ONLINE due to their inability to respond to PHP Curl. Please see the troubleshooting page for more information.
+**Note** _There are some services/web apps that DO NOT respond to CURL. These apps will show UNRESPONSIVE and show OFFLINE when offline, however will NOT show ONLINE due to their inability to respond to PHP Curl. Please see the troubleshooting page for more information._
 
