@@ -2,7 +2,7 @@ Last updated: 13 MAR 2018 by @seanvree
 
 ## Methodology:
 
-- Monitorr uses CURL to receive HTTP status codes from a specified service in order to determine UP/DOWN status.  Monitorr also uses a fallback method similar to a PING function (fsockopen) to check if any response is received on the given port. CURL is a bit more advanced than a simple ping as Curl actually checks to see if the service is serving a valid webpage whereas fsockopen simply checks to see if there is ANY response on the specified at the given address.  However, Monitorr can be configured to monitor a service which does not serve a webpage, but only listens on a given port.  
+- Monitorr uses CURL to receive HTTP status codes from a specified service in order to determine UP/DOWN status.  Monitorr also uses a fallback method similar to a PING function (fsockopen) to check if any response is received on the given port. CURL is a bit more advanced than a simple ping as Curl actually checks to see if the service is serving a valid webpage whereas fsockopen simply checks to see if there is ANY response on at the given address.  However, Monitorr can be configured to monitor a service which does not serve a webpage, but only listens on a given port.  
 
 - If a service is configured with the default settings of “standard” Montiorr will use Curl as the primary check and automatically fallback to fsockopen. Below are the Montiorr status responses if the given service is configured for “standard”:
 
