@@ -13,7 +13,7 @@ Last edited by @seanvree on 14 MAR 18
 ## Data directory requirements:
 
 + The directory that is chosen must NOT already exist. 
-+ **Path value must include a trailing slash. **
++ **Path value must include a trailing slash.**
 + For security purposes, this directory should NOT be within the webserver's filesystem hierarchy. However, if a path is chosen outside the webserver's filesystem, the PHP process must have read/write privileges to whatever location is chosen to create the data directory. 
 + Value must be an absolute path on the server's filesystem with the exception of Docker - use a relative path with trailing slash. 
 Good: c:\datadir\, /var/datadir/ 
