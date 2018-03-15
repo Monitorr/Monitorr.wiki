@@ -1,4 +1,4 @@
-# Registration process:
+Last edited by @seanvree on 14 MAR 18
 
 ## Registration methodology:
 - The data directory stores your Monitorr settings, and user database which provides authentication for changing settings via the UI.  
