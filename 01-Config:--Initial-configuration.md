@@ -20,7 +20,11 @@ https://git-scm.com/download/win
 
 - All other default values are up to your discretion. However, you MAY have to reboot after installing GIT.
 
-- To test if you installed GIT properly open a Windows CMD prompt and type " cut -d. -f1 /proc/uptime "  If this CMD is not recognized, REBOOT!  Output should return a number value like so (which is the number of minutes since last boot):
+- To test if you installed GIT properly open a Windows CMD prompt and type 
+```
+cut -d. -f1 /proc/uptime 
+```
+If this CMD is not recognized, REBOOT!  Output should return a number value like so (which is the number of minutes since last boot):
 
 ```
 Microsoft Windows [Version 10.0.17074.1002]
