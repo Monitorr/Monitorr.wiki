@@ -20,7 +20,7 @@ Good: c:\datadir\, /var/datadir/
 Bad: wwwroot\datadir, ../datadir
 
 
-## Data directory/ user db troubleshooting:
+## Data directory / user db troubleshooting:
 
 - In case of corruption, these files can be regenerated using the Monitorr settings page which is located in the local monitorr repo at /settings.php
 - If the settings page is not accessible, you can also attempt to browse to /<monitorr repo location>/assets/config/_installation/_register.php
