@@ -6,7 +6,7 @@ Last updated: 13 MAR 2018 by @seanvree
 
 - If a service is configured with the default settings of “standard” Montiorr will use Curl as the primary check and automatically fallback to fsockopen. Below are the Montiorr status responses if the given service is configured for “standard”:
 
- ONLINE:  Curl valid response code received
+ ONLINE:  Curl valid response code received.
 
  UNRESPONSIVE: Curl Invalid/absent http code received, PING response received.
 
@@ -19,5 +19,5 @@ Last updated: 13 MAR 2018 by @seanvree
  OFFLINE: PING response NOT received.
 
 
-**Note** _There are some services/web apps that DO NOT respond to CURL. These apps will show UNRESPONSIVE and show OFFLINE when offline, however will NOT show ONLINE due to their inability to respond to PHP Curl. Please see the troubleshooting page for more information._
+**Note** _There are some services/web apps that DO NOT respond to CURL despite serving a valid webpage. These apps will show UNRESPONSIVE and show OFFLINE when offline, however will NOT show ONLINE due to their inability to respond to PHP Curl. Please see the troubleshooting page for more information._
 
