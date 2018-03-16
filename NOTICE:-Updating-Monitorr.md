@@ -1,3 +1,5 @@
+last edited 16 MAR 18 by @seanvree
+
 ## ALERT:
 
 **Monitorr 1.0 will be released ~18 March 2018.  When this release is published, updating via the UI by clicking on “check for update” in the footer MAY FAIL.**  
