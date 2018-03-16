@@ -1,9 +1,11 @@
 ## ALERT:
 
-**Monitorr 1.0 will be released ~17 March 2018.  When this release is published, updating via the UI by clicking on “check for update” in the footer MAY FAIL.**  
+**Monitorr 1.0 will be released ~18 March 2018.  When this release is published, updating via the UI by clicking on “check for update” in the footer MAY FAIL.**  
 
-**Issue**:  several core functions have changed with respect to how monitor stores the user’s personalized settings.  Prior to 1.0 settings were stored in the config.php file. We have migrated to individual .json files and a secure db file which supplies the authentication method to access the new settings UI.  Given this, it is NOT possible to “migrate” or convert your current settings to the new Monitorr 1.0.  
+**Issue**:  Beginning with version 1.0 several core functions have changed with respect to how monitor stores and manages the user’s personalized settings.  Prior to 1.0 settings were stored in the config.php file. We have migrated to individual .json files and a secure db file which supplies the authentication method to access the new settings UI.  Given this, it is NOT possible to “migrate” or convert your current settings to the new Monitorr 1.0.  
 
 **Resolution**:  It is highly recommended to remove your local repository, and re-clone from GitHub or Dockerhub to ensure you have a fully functional local repository moving beyond v1.0. 
 
 Please understand until v1.0 this software has been in beta, and we expected this to occur. Furthermore, we thank you for helping us develop this software.   
+
+**If you need help, please join us here on DISCORD**:  [![Discord](https://img.shields.io/discord/102860784329052160.svg)](https://discord.gg/YKbRXtt)
