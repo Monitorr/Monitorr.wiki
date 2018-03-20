@@ -1,11 +1,11 @@
-Last updated: 04 MAR 2018 by @seanvree
+Last updated:204 MAR 2018 by @seanvree
 
 
 ## Troubleshooting:
 
 **Please read the [Methodology Wiki](https://github.com/Monitorr/Monitorr/wiki/00-Methodology) before proceeding**
 
-1.  **Limitations**:
+### 1.  **Limitations**:
 
 a.  Webserver Authentication.  Monitorr uses CURL to check if services are accessible via anonymous requests. Depending on your webserver's configuration relating to return codes for auth...this will affect how CURL reports back to the Monitorr UI for the status. We are adding an option for authentication soon. Projected roll-out: _March 2018._
 
@@ -16,7 +16,7 @@ Notice: A non well formed numeric value encountered in C:\inetpub\wwwroot\monito
 ```
 
 
-2.  **Common fixes:**
+### 2.  **Common fixes:**
 
 a.  Ensure you have the latest version. The version number installed is at the bottom of the UI in the footer area, or in the file at /assets/js/version/version.txt
 
@@ -41,14 +41,14 @@ _NOTE1_:  If you see the error below in the UI, this means that an improperly fo
 _NOTE2_: If you are monitorring a service which is reverse proxied via your webserver, the PORT would be your EXTERNAL webserver port ie, http://yourdomain.com:80/PLEX
 
 
-3.  **PHP issues**: 
+### 3.  **PHP issues**: 
 
 a.  PHP 7.1+ is highly recommended, although Monitorr should work on PHP 5x (excluding macOS). 
 
 b.  If you cannot access the monitorr UI at all (which are _normally_ 500 errors), check to see if your webserver is running PHP correctly.  To do this, browse to yourdomain.com/monitorr/assets/php/phpinfo.php  .  If this page fails to load, it is likely there are underlying PHP issues, which will prevent Monitorr from loading.
 
 
-4.  **Customizations**:
+### 4.  **Customizations**:
 
 a.  If you have edited the base code in any way and then update via the UI, GitHub or DockerHub, you MAY need to backup that custom file and replace with the udpated file from the remote repo, then apply your changes to the updated file.
 
@@ -59,7 +59,22 @@ b.  You can add any custom images you want to the /assets/img DIR then reference
         ),
 ```
 
-5.  **False up/down status and/or slow loading times**
+### 5.  **Alert offline banner is persistent:**
+
+- If a service status is OFFLINE, Monitorr will display an alert banner like so:
+
+![alert](https://i.imgur.com/EDSKR6H.png)
+
+- This function is triggered by the creation of a *.json file with the service name in the /assets/logs/ directory as "_servicename_.json" when the service is OFFLINE. 
+
+- When the service returns to an ONLINE or UNRESPONSIVE status, the .json file is renamed to “offline.json.old”. This will then trigger the UI to remove the alert banner. Note that this is not "real-time", as the alert banner update is added/removed according to your settings under Sservice & System refresh interval" in addition to several seconds to allow for the log file to be updated. For example: if the refresh interval is set to 10000 (10 seconds), it MAY take up to ~15 seconds to actually remove the alert banner once the service is back ONLINE.
+
+- If the alert banner is erroneously persistent in the UI, and the service is ONLINE, manually remove the .json file from the /assets/logs/ directory. If there are ANY *.json files in this directory, the alert banner will be visible.
+
+_NOTE:  If more than one service is OFFLINE, the alert banner will ONLY display the service which has changed to an OFFLINE status most recently, however, a *.json file will be present for each service that is currently OFFLINE in the /assets/logs/ directory._
+
+
+### 6.  **False up/down status and/or slow loading times**
 
 a. Monitorr checks timeout at a MAX of 10 seconds.  So, if you have a DOWN service, this will slow loading time of the Monitorr UI.  Knowing that,  if you have a service that you expect to be down for a length of time, it's advisable to remove that service from your config file. 
 
@@ -90,7 +105,7 @@ change /assets/php/check.php around line 134 to this:
 
 ![capture](https://user-images.githubusercontent.com/8906637/35520888-319b08ce-04cd-11e8-81be-3a619a6bf14f.PNG)
 
-7.  **Manual Testing** _(Updated 27 JAN 18)_:
+### 7.  **Manual Testing** _(Updated 27 JAN 18)_:
 
 a. To test a single service without using the Monitorr UI, edit the file in /assets/php/checkmanual.php and add the EXACT same URL you used in the config.php file and insert it in the checkmanual.php file where indicated near line 30:
 ```
