@@ -1,0 +1,115 @@
+Last updated: 13 MAR 18 by @seanvree
+
+
+## Monitorr Settings:
+
+ The following is a list of editable values and their defaults:
+
+- **updateBranch**:  update branch you wish to use // "master" or "develop"
+```
+    'updateBranch' => 'master'
+```
+
+- **rfsysinfo**: Service & system info refresh interval in milliseconds
+
+_rfsysinfo NOTE1_: The more services enabled in config.php file, the higher this value should be. General rule is 3s per service, ie 10 services = 30000ms (30 seconds).
+
+_rfsysinfo NOTE2_: The auto refresh disable toggle switch does NOT pause time refresh for the analog or digital clocks
+```
+   'rfsysinfo' => '10000'
+```
+
+- **rftime**: time refresh:
+```        
+    'rftime' => '5000' (currently NOT implemented)
+```
+
+- **title**: Text that will be displayed in the header of the UI.
+```
+'title' => 'Monitorr'
+```
+
+- **siteurl:**  URL where Monitorr is hosted (If you expose your Monitorr page to the WAN, ensure this value is accessible via WAN. i.e. yourdomain.com/monitorr (Do not use "localhost")
+```
+    'siteurl' => 'http://localhost/'
+```
+
+- **pinghost:**  URL or IP to ping for RT checks - It is suggested to use whatever IP you are using for your WAN DNS. 
+```
+    'pinghost' => '8.8.8.8'
+```
+
+- **pingport**: port to ping (defaults to 53)
+```
+    'pingport' => '53'
+```
+
+- **cpuok**: CPU% less than this will be green
+```
+   'cpuok' => '50'
+```
+
+- **cpuwarn**: CPU% less than this will be yellow
+```
+    'cpuwarn' => '90'
+```
+
+- **ramok**: RAM% below this is green
+```
+    'ramok' => '50'
+```
+
+- **ramwarn**: RAM% below this will be yellow
+```
+    'ramwarn' => '90'
+```
+
+- **timestandard**:  True for Standard Time (24/12 hour format)
+```
+  'timestandard' => 'False'
+```
+
+- **timezone**: Timezone to use for the clock on the Monitorr UI.
+
+a. Timezone note1: if on Linux, the timezone script will automatically select your timezone
+
+b. Timezone note2: For Windows, set the timezone. I.E. ($timezone = 'America/Los_Angeles',) 
+
+c.  Timezone list: https://php.net/manual/en/timezones.php
+```
+    'timezone' => 'UTC'
+```
+
+- **Services**: List of services you want to Monitorr
+
+a.  supports ftp, http, https, domain, ip, port, sub-path
+
+**b.  URLs MUST contain a PORT after HOST (_UPDATED_)**.  
+```
+<protocol>://<domain>:<port>/<baseURL(if required)>
+```
+c.  URLs CAN include any protocol (FTP, HTTP, HTTPs) and/or sub-path i.e. https://mydomain.com:443/application
+
+d.  If you have a public URL that is being served via reverse proxy, ie, yourdomain.com/PLEX  you would ADD your webserver's port, ie yourcomain.com:80/plex .  If you are monitorring an application which you do not host and do not know the port, you can use this website to check:
+https://www.shodan.io/host/8.8.8.8
+
+e. 
+
+```
+$myServices = array(
+
+    "PLEX" => array(
+        "link" => "http://localhost:32400",
+        "image" => "plex.png"
+        ),
+
+    "Google" => array(
+        "link" => "https://google.com:443",
+        "image" => "google.gif"
+        ),
+   );
+```
+
+- If you have issues, please see the T-shooting wiki: https://github.com/Monitorr/Monitorr/wiki/05-Troubleshooting
+
+- **If you need help, please join us here on DISCORD**:  [![Discord](https://img.shields.io/discord/102860784329052160.svg)](https://discord.gg/YKbRXtt)
