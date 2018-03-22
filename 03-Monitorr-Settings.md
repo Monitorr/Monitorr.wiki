@@ -151,9 +151,7 @@ $myServices = array(
 
 
 
-
-
-
+### HELP!
 
 - If you have issues, please see the T-shooting wiki: https://github.com/Monitorr/Monitorr/wiki/05-Troubleshooting
 
