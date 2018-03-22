@@ -3,7 +3,6 @@ Last updated: 13 MAR 18 by @seanvree
 
 ## Monitorr Settings:
 
-- All Monitorr settings are stored in three .json files located in the user data directory. This data directory is defined by the file in the local monitorr installation directory at "/assets/config/datadir.json"
 
 - Monitorr settings are divided into three main categories in addition to an "Info" page:
 
@@ -12,11 +11,19 @@ Last updated: 13 MAR 18 by @seanvree
 3. Monitorr Settings: (site_settings-data.json)
 4. Services Configuration: (services_settings-data.json)
 
+- All Monitorr settings are stored in three .json files located in the user data directory. This data directory is defined by the file in the local monitorr installation directory at "/assets/config/datadir.json"
+
 
 ### 1. Info:
+<img src="https://i.imgur.com/8efXHL2.png" width="50%">
+
 
 
 ### 2. User Preferences:
+
+<img src="https://i.imgur.com/0uy8VZI.png" width="50%">
+
+
 
 - **title**: Text that will be displayed in the header of the UI.
 ```
@@ -53,6 +60,10 @@ c.  Timezone list: https://php.net/manual/en/timezones.php
 
 
 ### 3. Monitorr Settings:
+
+<img src="https://i.imgur.com/iAdyE5J.png" width="50%">
+
+
 
 - **rfsysinfo**: Service & system info refresh interval in milliseconds
 
@@ -102,6 +113,9 @@ _rfsysinfo NOTE2_: The auto refresh disable toggle switch does NOT pause time re
 
 
 ### 4. Services Configuration: 
+
+<img src="https://i.imgur.com/xT1acvD.png" width="50%">
+
 
 
 - **Services**: List of services you want to Monitorr
