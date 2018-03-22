@@ -49,38 +49,21 @@ Last updated: 13 MAR 18 by @seanvree
 
 
 
-- **title**: Text that will be displayed in the header of the UI.
-```
-'title' => 'Monitorr'
-```
+- **Site Title**: Text that will be displayed in the header of the UI.
+
+- **Site URL:**  URL where Monitorr is hosted (If you expose your Monitorr page to the WAN, ensure this value is accessible via WAN. i.e. yourdomain.com/monitorr (Do not use "localhost")
+
+- **Update Branch**:  Branch to use when updating Monitorr //  "master" or "develop"
+
+- **Timezone**: Timezone to use for the UI Clock
+
+- **Time Standard**:  12 or 24 hour format.  // True (12hr), False (24hr)
+
+- **Language**:  Not in use (beta)
 
 
-- **siteurl:**  URL where Monitorr is hosted (If you expose your Monitorr page to the WAN, ensure this value is accessible via WAN. i.e. yourdomain.com/monitorr (Do not use "localhost")
-```
-    'siteurl' => 'http://localhost/'
-```
 
 
-- **updateBranch**:  update branch you wish to use // "master" or "develop"
-```
-    'updateBranch' => 'master'
-```
-
-- **timestandard**:  True for Standard Time (24/12 hour format)
-```
-  'timestandard' => 'False'
-```
-
-- **timezone**: Timezone to use for the clock on the Monitorr UI.
-
-a. Timezone note1: if on Linux, the timezone script will automatically select your timezone
-
-b. Timezone note2: For Windows, set the timezone. I.E. ($timezone = 'America/Los_Angeles',) 
-
-c.  Timezone list: https://php.net/manual/en/timezones.php
-```
-    'timezone' => 'UTC'
-```
 
 
 ### 3. Monitorr Settings:
