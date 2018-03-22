@@ -1,5 +1,5 @@
 
-Last updated: 13 MAR 18 by @seanvree
+Last updated: 21 MAR 18 by @seanvree
 
 
 ## Prerequisites:
@@ -53,7 +53,7 @@ a.  Browse to <localhost\domain>/monitorr/index.php. You will see a warning stat
 <img src="https://i.imgur.com/27FlV3U.png" width="50%">
 
 
-b.  Click on "Monitorr Settings" which will direct you to the NEW Monitorr settings page. This page can also be accessed via the root installation <localhost\domain>/monitorr/index.php
+b.  Click on "Monitorr Settings" which will direct you to the NEW Monitorr settings page. This page can also be accessed via the root installation <localhost\domain>/monitorr/settings.php
 
 
 <img src="https://i.imgur.com/KCPMppU.png" width="50%">
