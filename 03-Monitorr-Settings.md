@@ -56,7 +56,7 @@ Last updated: 21 MAR 18 by @seanvree
 
 
 
-- **Service & system refresh interval:**: Service & system info refresh interval in milliseconds
+- **Service & system refresh interval:** Service & system info refresh interval in milliseconds.
 
 _NOTE1_: The more services that are enabled, the higher this value should be. General rule is 3 seconds per service, ie 10 services = 30000ms (30 seconds).
 
@@ -73,13 +73,13 @@ _NOTE_: The clock display is the server's time as defined in the "User Preferenc
 
 **Color values for system info tile:**
 
-- **CPU OK color value:** CPU% less than this will be green
+- **CPU OK color value:** CPU% less than this will be green.
 
-- **CPU warning color value:** CPU% less than this will be yellow
+- **CPU warning color value:** CPU% less than this will be yellow.
 
-- **RAM OK color value:** RAM% below this is green
+- **RAM OK color value:** RAM% below this is green.
 
-- **RAM warning color value:** RAM% below this will be yellow
+- **RAM warning color value:** RAM% below this will be yellow.
 
 - **HD OK color value:** HD free % less than this will be green.
 
