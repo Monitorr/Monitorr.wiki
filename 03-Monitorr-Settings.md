@@ -95,37 +95,47 @@ _Example:  If CPU OK value is "75" and warning is "90" the CPU badge will show R
 
 <img src="https://i.imgur.com/xT1acvD.png" width="50%">
 
+- **Service Title:** Title of service that will be displayed in the UI. 
+
+- **Enabled:** If disabled, service will NOT be checked or displayed in the UI.
+
+- **Service Image:** Icon/image that will be displayed in the UI. 
+_NOTE: Location of image must be present in the /assets/img directory._
 
 
-- **Services**: List of services you want to Monitorr
+- **Check Type:** Method to use when checking service.
 
-a.  supports ftp, http, https, domain, ip, port, sub-path
+**-Standard**: cURL as primary check, fsockopen as secondary check. Select this when monitorring a service that serves a webpage.
 
-**b.  URLs MUST contain a PORT after HOST (_UPDATED_)**.  
+**-Ping Only**: Use fsockopen only when checking service. Select this method when monitorring a service that does NOT serve a webpage. 
+
+_Please see the wiki "Methodology" for further explanation: https://github.com/Monitorr/Monitorr/wiki/00-Methodology_
+
+
+- **Check URL:** Address of service to check for status.
+
+_NOTE1: URLs CAN include any protocol (FTP, HTTP, HTTPs) and sub-path._
+
+_NOTE2: **URLs MUST contain a PORT after HOST.**_
+
+Format:
 ```
-<protocol>://<domain>:<port>/<baseURL(if required)>
+<protocol>://<domain>:<port>/<baseURL>(if required)
 ```
-c.  URLs CAN include any protocol (FTP, HTTP, HTTPs) and/or sub-path i.e. https://mydomain.com:443/application
+Example:
+https://mydomain.com:443/application
 
-d.  If you have a public URL that is being served via reverse proxy, ie, yourdomain.com/PLEX  you would ADD your webserver's port, ie yourcomain.com:80/plex .  If you are monitorring an application which you do not host and do not know the port, you can use this website to check:
+_NOTE3: It is recommended to use the internal server address as the check URL "localhost" and use the reverse proxy address as the "link URL". If you use your reverse proxy URL as the check URL, in most cases your webserver is actually being monitorred, NOT the actual service._
+
+_NOTE4: If you are monitorring an application which you do not host and do not know the port, you can use this website to determine the port:_
 https://www.shodan.io/host/8.8.8.8
 
-e. 
 
-```
-$myServices = array(
+- **Link URL** Address of service that will exposed via link in the UI. 
+Can be any format
+Reverse proxy addresses are suggested. 
+Link URL is used only when "standard" Check Type is selected.
 
-    "PLEX" => array(
-        "link" => "http://localhost:32400",
-        "image" => "plex.png"
-        ),
-
-    "Google" => array(
-        "link" => "https://google.com:443",
-        "image" => "google.gif"
-        ),
-   );
-```
 
 
 
