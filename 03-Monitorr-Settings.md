@@ -65,7 +65,7 @@ _NOTE2_: The auto refresh disable toggle switch pauses service checking and syst
 
 - **Time refresh interval**: UI clock display refresh interval in milliseconds. 
 
-_NOTE1_: The clock display is the server's time as defined in the "User Preferences" section. This time is NOT browser time. 
+_NOTE_: The clock display is the server's time as defined in the "User Preferences" section. This time is NOT browser time. 
 
 - **Ping Host:**  URL or IP to ping for RT latency check. It is suggested to use whatever IP you are using for your WAN DNS. 
 
