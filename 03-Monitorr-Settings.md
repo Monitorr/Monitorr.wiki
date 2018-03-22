@@ -141,6 +141,6 @@ _NOTE: Link URL is used only when "standard" Check Type is selected._
 
 ## HELP!
 
-- If you have issues, please see the T-shooting wiki: https://github.com/Monitorr/Monitorr/wiki/05-Troubleshooting
+- If you have issues, please see the T-shooting wiki: https://github.com/Monitorr/Monitorr/wiki/06-Troubleshooting
 
 - **If you need help, please join us here on DISCORD**:  [![Discord](https://img.shields.io/discord/102860784329052160.svg)](https://discord.gg/YKbRXtt)
