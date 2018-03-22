@@ -133,10 +133,9 @@ https://www.shodan.io/host/8.8.8.8
 
 
 - **Link URL** Address of service that will exposed via link in the UI. 
-Can be any format
-Reverse proxy addresses are suggested. 
-Link URL is used only when "standard" Check Type is selected.
+Can be any format however, reverse proxy addresses are suggested. 
 
+_NOTE: Link URL is used only when "standard" Check Type is selected._
 
 
 
