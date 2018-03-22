@@ -98,7 +98,7 @@ _Good: c:\datadir\, /var/datadir/_
 _Bad: wwwroot\datadir, ../datadir_
 
 
-f.  If the data directory is esablihed successfully, the browser output will be like so:
+f.  If the data directory is established successfully, the browser output will be like so:
 
 
 <img src="https://i.imgur.com/4uIhSd7.png" width="50%">
