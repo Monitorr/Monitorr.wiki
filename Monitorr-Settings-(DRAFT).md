@@ -3,12 +3,56 @@ Last updated: 13 MAR 18 by @seanvree
 
 ## Monitorr Settings:
 
- The following is a list of editable values and their defaults:
+- All Monitorr settings are stored in three .json files located in the user data directory. This data directory is defined by the file in the local monitorr installation directory at "/assets/config/datadir.json"
+
+- Monitorr settings are divided into three main categories in addition to an "Info" page:
+
+1. Info (no json file)
+2. User Preferences (user_preferences-data.json)
+3. Monitorr Settings: (site_settings-data.json)
+4. Services Configuration: (services_settings-data.json)
+
+
+### 1. Info:
+
+
+### 2. User Preferences:
+
+- **title**: Text that will be displayed in the header of the UI.
+```
+'title' => 'Monitorr'
+```
+
+
+- **siteurl:**  URL where Monitorr is hosted (If you expose your Monitorr page to the WAN, ensure this value is accessible via WAN. i.e. yourdomain.com/monitorr (Do not use "localhost")
+```
+    'siteurl' => 'http://localhost/'
+```
+
 
 - **updateBranch**:  update branch you wish to use // "master" or "develop"
 ```
     'updateBranch' => 'master'
 ```
+
+- **timestandard**:  True for Standard Time (24/12 hour format)
+```
+  'timestandard' => 'False'
+```
+
+- **timezone**: Timezone to use for the clock on the Monitorr UI.
+
+a. Timezone note1: if on Linux, the timezone script will automatically select your timezone
+
+b. Timezone note2: For Windows, set the timezone. I.E. ($timezone = 'America/Los_Angeles',) 
+
+c.  Timezone list: https://php.net/manual/en/timezones.php
+```
+    'timezone' => 'UTC'
+```
+
+
+### 3. Monitorr Settings:
 
 - **rfsysinfo**: Service & system info refresh interval in milliseconds
 
@@ -22,16 +66,6 @@ _rfsysinfo NOTE2_: The auto refresh disable toggle switch does NOT pause time re
 - **rftime**: time refresh:
 ```        
     'rftime' => '5000' (currently NOT implemented)
-```
-
-- **title**: Text that will be displayed in the header of the UI.
-```
-'title' => 'Monitorr'
-```
-
-- **siteurl:**  URL where Monitorr is hosted (If you expose your Monitorr page to the WAN, ensure this value is accessible via WAN. i.e. yourdomain.com/monitorr (Do not use "localhost")
-```
-    'siteurl' => 'http://localhost/'
 ```
 
 - **pinghost:**  URL or IP to ping for RT checks - It is suggested to use whatever IP you are using for your WAN DNS. 
@@ -64,21 +98,11 @@ _rfsysinfo NOTE2_: The auto refresh disable toggle switch does NOT pause time re
     'ramwarn' => '90'
 ```
 
-- **timestandard**:  True for Standard Time (24/12 hour format)
-```
-  'timestandard' => 'False'
-```
 
-- **timezone**: Timezone to use for the clock on the Monitorr UI.
 
-a. Timezone note1: if on Linux, the timezone script will automatically select your timezone
 
-b. Timezone note2: For Windows, set the timezone. I.E. ($timezone = 'America/Los_Angeles',) 
+### 4. Services Configuration: 
 
-c.  Timezone list: https://php.net/manual/en/timezones.php
-```
-    'timezone' => 'UTC'
-```
 
 - **Services**: List of services you want to Monitorr
 
@@ -109,6 +133,14 @@ $myServices = array(
         ),
    );
 ```
+
+
+
+
+
+
+
+
 
 - If you have issues, please see the T-shooting wiki: https://github.com/Monitorr/Monitorr/wiki/05-Troubleshooting
 
