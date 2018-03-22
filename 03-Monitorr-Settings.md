@@ -4,6 +4,7 @@ Last updated: 21 MAR 18 by @seanvree
 ## Monitorr Settings:
 
 
+- The Monitorr settings page can be accessed by clicking on the "Monitorr Settings" link in the footer of the main UI, or by browsing directly to "/monitorr install path/settings.php"
 - Monitorr settings are divided into three main categories in addition to an "Info" page.
 - All Monitorr settings are stored in three .json files located in the user data directory which is established during the registration process. 
 - The data directory is defined by the file in the local Monitorr installation directory at "/assets/config/datadir.json"
@@ -11,8 +12,7 @@ Last updated: 21 MAR 18 by @seanvree
 
 
 
-
-### 1. Info:
+## 1. Info:
 
 (no json file)
 
@@ -23,14 +23,13 @@ Last updated: 21 MAR 18 by @seanvree
 - The info page shows information about the local server environment, tools, resources, and the update utility. 
 - Note that this is the only location within in the Monitorr UI to update Monitorr. 
 
-### 2. User Preferences:
+## 2. User Preferences:
 
 (user_preferences-data.json)
 
 <localhost\domain>/monitorr/assets/php/monitorr-user_preferences.php
 
 <img src="https://i.imgur.com/0uy8VZI.png" width="50%">
-
 
 
 - **Site Title**: Text that will be displayed in the header of the UI.
@@ -47,10 +46,7 @@ Last updated: 21 MAR 18 by @seanvree
 
 
 
-
-
-
-### 3. Monitorr Settings:
+## 3. Monitorr Settings:
 
 (site_settings-data.json)
 
@@ -60,54 +56,38 @@ Last updated: 21 MAR 18 by @seanvree
 
 
 
-- **rfsysinfo**: Service & system info refresh interval in milliseconds
+- **Service & system refresh interval:**: Service & system info refresh interval in milliseconds
 
-_rfsysinfo NOTE1_: The more services enabled in config.php file, the higher this value should be. General rule is 3s per service, ie 10 services = 30000ms (30 seconds).
+_NOTE1_: The more services that are enabled, the higher this value should be. General rule is 3 seconds per service, ie 10 services = 30000ms (30 seconds).
 
-_rfsysinfo NOTE2_: The auto refresh disable toggle switch does NOT pause time refresh for the analog or digital clocks
-```
-   'rfsysinfo' => '10000'
-```
-
-- **rftime**: time refresh:
-```        
-    'rftime' => '5000' (currently NOT implemented)
-```
-
-- **pinghost:**  URL or IP to ping for RT checks - It is suggested to use whatever IP you are using for your WAN DNS. 
-```
-    'pinghost' => '8.8.8.8'
-```
-
-- **pingport**: port to ping (defaults to 53)
-```
-    'pingport' => '53'
-```
-
-- **cpuok**: CPU% less than this will be green
-```
-   'cpuok' => '50'
-```
-
-- **cpuwarn**: CPU% less than this will be yellow
-```
-    'cpuwarn' => '90'
-```
-
-- **ramok**: RAM% below this is green
-```
-    'ramok' => '50'
-```
-
-- **ramwarn**: RAM% below this will be yellow
-```
-    'ramwarn' => '90'
-```
+_NOTE2_: The auto refresh disable toggle switch pauses service checking and system info updating. However, the toggle switch does NOT pause time refresh for the analog or digital clocks.
 
 
+- **Time refresh interval**: UI clock display refresh interval in milliseconds. 
 
+_NOTE1_: The clock display is the server's time as defined in the "User Preferences" section. This time is NOT browser time. 
 
-### 4. Services Configuration: 
+- **Ping Host:**  URL or IP to ping for RT latency check. It is suggested to use whatever IP you are using for your WAN DNS. 
+
+- **Ping host port:** Ping host port to use for latency check. (If using 8.8.8.8, value should be '53')
+
+**Color values for system info tile:**
+
+- **CPU OK color value:** CPU% less than this will be green
+
+- **CPU warning color value:** CPU% less than this will be yellow
+
+- **RAM OK color value:** RAM% below this is green
+
+- **RAM warning color value:** RAM% below this will be yellow
+
+- **HD OK color value:** HD free % less than this will be green.
+
+- **HD warning color value:** HD free % less than this will be yellow.
+
+_Example:  If CPU OK value is "75" and warning is "90" the CPU badge will show RED when above 90% utilization, YELLOW when 76%-89%, and GREEN when below 75%._
+
+## 4. Services Configuration: 
 
 (services_settings-data.json)
 
@@ -149,9 +129,7 @@ $myServices = array(
 
 
 
-
-
-### HELP!
+## HELP!
 
 - If you have issues, please see the T-shooting wiki: https://github.com/Monitorr/Monitorr/wiki/05-Troubleshooting
 
