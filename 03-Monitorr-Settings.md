@@ -100,6 +100,7 @@ _Example:  If CPU OK value is "75" and warning is "90" the CPU badge will show R
 - **Enabled:** If disabled, service will NOT be checked or displayed in the UI.
 
 - **Service Image:** Icon/image that will be displayed in the UI. 
+
 _NOTE: Location of image must be present in the /assets/img directory._
 
 
