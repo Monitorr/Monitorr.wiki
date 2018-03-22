@@ -39,120 +39,81 @@ C:\Users\user>cut -d. -f1 /proc/uptime
 
 ## Configuration:
 
-**Cloning/configuring Monitorr:**
+**1. Clone/download repository to your webserver** (Suggested Sub DIR, ie - root\www\monitorr)
 
-1) Clone/download repository to your webserver (Suggested Sub DIR, ie - root\www\monitorr)
+_NOTE: Make sure the user account that runs your webserver and the PHP process has R/W access to the monitorr folder (eg. for Linux it's usually www-data:www-data) - this is for updates to work properly._
 
-2) Make sure the user account that runs your webserver has RW access to the monitorr folder (eg. for Linux it's usually www-data:www-data) - this is for updates to work properly.
 
-3) Browse to <localhost\domain>/monitorr/index.php (config.php will be auto populated in /assets/config.php)
+**2. Establish Data Directory and User Database:**
 
-4) Edit `assets/config.php with preferred values. The following is a list of editable values and their defaults:
+a.  Browse to <localhost\domain>/monitorr/index.php. You will see a warning stating "Data directory NOT detected. Proceed to Monitorr Settings and establish it." 
 
-- **updateBranch**:  update branch you wish to use // "master" or "develop"
-```
-    'updateBranch' => 'master'
-```
+<ss01>
 
-- **rfsysinfo**: Service & system info refresh interval in milliseconds
+b.  Click on "Monitorr Settings" which will direct you to the NEW Monitorr settings page. This page can also be accessed via the root installation <localhost\domain>/monitorr/index.php
 
-_rfsysinfo NOTE1_: The more services enabled in config.php file, the higher this value should be. General rule is 3s per service, ie 10 services = 30000ms (30 seconds).
+<SS 02>
 
-_rfsysinfo NOTE2_: The auto refresh disable toggle switch does NOT pause time refresh for the analog or digital clocks
-```
-   'rfsysinfo' => '10000'
-```
+c.  Click on "Monitorr Registration" which will direct you to the registration page. This page can also be accessed at <localhost\domain>/monitorr/assets/config/_installation/_register.php
 
-- **rftime**: time refresh:
-```        
-    'rftime' => '5000' (currently NOT implemented)
-```
+<ss 03>
 
-- **title**: Text that will be displayed in the header of the UI.
-```
-'title' => 'Monitorr'
-```
+d.  The registration process will perform the following actions: 
 
-- **siteurl:**  URL where Monitorr is hosted (If you expose your Monitorr page to the WAN, ensure this value is accessible via WAN. i.e. yourdomain.com/monitorr (Do not use "localhost")
-```
-    'siteurl' => 'http://localhost/'
-```
+- Establish a data directory which will contain three json files with your custom settings, and a user database file.
 
-- **pinghost:**  URL or IP to ping for RT checks - It is suggested to use whatever IP you are using for your WAN DNS. 
-```
-    'pinghost' => '8.8.8.8'
-```
+- Create a data directory definition file in the Monitorr installation directory which defines where your data directory is established on the webserver. 
 
-- **pingport**: port to ping (defaults to 53)
-```
-    'pingport' => '53'
-```
+- Copy the three default json settings files from the local Monitorr repository to the established data directory. 
 
-- **cpuok**: CPU% less than this will be green
-```
-   'cpuok' => '50'
-```
+- Create a sqlite user database file in the established data directory. 
 
-- **cpuwarn**: CPU% less than this will be yellow
-```
-    'cpuwarn' => '90'
-```
+- Create a user. 
+_NOTE: The above actions must complete successfully and in succession in order for Monitorr to function properly._
 
-- **ramok**: RAM% below this is green
-```
-    'ramok' => '50'
-```
 
-- **ramwarn**: RAM% below this will be yellow
-```
-    'ramwarn' => '90'
-```
+e.  Establish the data directory by selecting a ABSOLUTE path on the server and click "create". 
 
-- **timestandard**:  True for Standard Time (24/12 hour format)
-```
-  'timestandard' => 'False'
-```
+_NOTES:_
 
-- **timezone**: Timezone to use for the clock on the Monitorr UI.
+_- The directory that is chosen must NOT already exist._
 
-a. Timezone note1: if on Linux, the timezone script will automatically select your timezone
+_- **Path value must include a trailing slash.**_
 
-b. Timezone note2: For Windows, set the timezone. I.E. ($timezone = 'America/Los_Angeles',) 
+_- For security purposes, this directory should NOT be within the webserver's filesystem hierarchy. However, if a path is chosen outside the webserver's filesystem, the PHP process must have read/write privileges to whatever location is chosen to create the data directory._
 
-c.  Timezone list: https://php.net/manual/en/timezones.php
-```
-    'timezone' => 'UTC'
-```
+_- Value must be an absolute path on the server's filesystem with the exception of Docker - use a relative path with trailing slash._
 
-- **Services**: List of services you want to Monitorr
+_Examples:_
 
-a.  supports ftp, http, https, domain, ip, port, sub-path
+_Good: c:\datadir\, /var/datadir/_
 
-**b.  URLs MUST contain a PORT after HOST (_UPDATED_)**.  
-```
-<protocol>://<domain>:<port>/<baseURL(if required)>
-```
-c.  URLs CAN include any protocol (FTP, HTTP, HTTPs) and/or sub-path i.e. https://mydomain.com:443/application
+_Bad: wwwroot\datadir, ../datadir_
 
-d.  If you have a public URL that is being served via reverse proxy, ie, yourdomain.com/PLEX  you would ADD your webserver's port, ie yourcomain.com:80/plex .  If you are monitorring an application which you do not host and do not know the port, you can use this website to check:
-https://www.shodan.io/host/8.8.8.8
 
-e. 
+f.  If the data directory is esablihed successfully, the browser output will be like so:
 
-```
-$myServices = array(
+<ss 04>
 
-    "PLEX" => array(
-        "link" => "http://localhost:32400",
-        "image" => "plex.png"
-        ),
 
-    "Google" => array(
-        "link" => "https://google.com:443",
-        "image" => "google.gif"
-        ),
-   );
-```
+**3.  Create a user:**  
+
+a.  After the data directory is successfully established, create a user.
+
+b.  The credentials for any user created is stored and hashed in the datadirectory\users.db
+
+c.  Once the user is successfully created, you will get a notification like so:
+
+<ss 05 >
+
+d.  You can then proceed to the settings page and log in.  
+
+_NOTE: It is NOT possible to change a user's credentials after creation. If credentials need to be changed or reset, rename the file in your data directory users.db to 'users.old'. Once that file is renamed, browse to this page again to recreate desired credentials._
+
+
+**4. Configure Monitorr with preferred values.**
+
+Please see the WIKI page INSERT HERE for an explanation of Monitorr settings. 
 
 - If you have issues, please see the T-shooting wiki: https://github.com/Monitorr/Monitorr/wiki/05-Troubleshooting
 
