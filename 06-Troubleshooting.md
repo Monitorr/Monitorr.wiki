@@ -49,7 +49,7 @@ b.  If you cannot access the monitorr UI at all (which are _normally_ 500 errors
 
 ### 4.  **Data directory / user db troubleshooting:**
 
-- If the Monitorr settings files in your data directory have been corrupted or lost, rename the file "datadir.json in your local Monitorr installation directory at: /monitorr repo location/assets/config/datadir.php.  Once this file has been renamed, you can then browse to the settings page and perform the registration process again.  This will regenerate the three json files which contain your settings.
+- If the Monitorr settings files in your data directory have been corrupted or lost, rename the file "datadir.json" in your local Monitorr installation directory at: /monitorr repo location/assets/config/datadir.php.  Once this file has been renamed, you can then browse to the settings page and perform the registration process again.  This will regenerate the three json files which contain your settings.
 
 - If the settings page is not accessible, you can also attempt to browse to: "/monitorr repo location/assets/config/_installation/_register.php"
 
