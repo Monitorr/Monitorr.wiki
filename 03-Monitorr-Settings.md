@@ -9,41 +9,25 @@ Last updated: 13 MAR 18 by @seanvree
 - The data directory is defined by the file in the local Monitorr installation directory at "/assets/config/datadir.json"
 - In order to access the main settings page OR the settings pages directly, authentication is enforced.  
 
-**1. Info**
+
+
+
+### 1. Info:
 
 (no json file)
 
 <localhost\domain>/monitorr/assets/php/monitorr-info.php
 
-**2. User Preferences**
-
-(user_preferences-data.json)
-
-<localhost\domain>/monitorr/assets/php/monitorr-user_preferences.php
-
-
-**3. Monitorr Settings:**
-
-(site_settings-data.json)
-
-<localhost\domain>/monitorr/assets/php/monitorr-site_settings.php
-
-
-**4. Services Configuration:** 
-
-(services_settings-data.json)
-
-<localhost\domain>/monitorr/assets/php/monitorr-services_settings.php
-
-
-
-### 1. Info:
 <img src="https://i.imgur.com/8efXHL2.png" width="50%">
 
 - The info page shows information about the local server environment, tools, resources, and the update utility. 
 - Note that this is the only location within in the Monitorr UI to update Monitorr. 
 
 ### 2. User Preferences:
+
+(user_preferences-data.json)
+
+<localhost\domain>/monitorr/assets/php/monitorr-user_preferences.php
 
 <img src="https://i.imgur.com/0uy8VZI.png" width="50%">
 
@@ -67,6 +51,10 @@ Last updated: 13 MAR 18 by @seanvree
 
 
 ### 3. Monitorr Settings:
+
+(site_settings-data.json)
+
+<localhost\domain>/monitorr/assets/php/monitorr-site_settings.php
 
 <img src="https://i.imgur.com/iAdyE5J.png" width="50%">
 
@@ -120,6 +108,10 @@ _rfsysinfo NOTE2_: The auto refresh disable toggle switch does NOT pause time re
 
 
 ### 4. Services Configuration: 
+
+(services_settings-data.json)
+
+<localhost\domain>/monitorr/assets/php/monitorr-services_settings.php
 
 <img src="https://i.imgur.com/xT1acvD.png" width="50%">
 
