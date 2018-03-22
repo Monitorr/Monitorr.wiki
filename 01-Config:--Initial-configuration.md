@@ -39,30 +39,37 @@ C:\Users\user>cut -d. -f1 /proc/uptime
 
 ## Configuration:
 
-**1. Clone/download repository to your webserver** (Suggested Sub DIR, ie - root\www\monitorr)
+### **1. Clone/download repository to your webserver** 
+(Suggested Sub DIR, ie - root\www\monitorr)
 
 _NOTE: Make sure the user account that runs your webserver and the PHP process has R/W access to the monitorr folder (eg. for Linux it's usually www-data:www-data) - this is for updates to work properly._
 
 
-**2. Establish Data Directory and User Database:**
+### **2. Establish Data Directory and User Database:**
 
 a.  Browse to <localhost\domain>/monitorr/index.php. You will see a warning stating "Data directory NOT detected. Proceed to Monitorr Settings and establish it." 
 
-<ss01>
+
+<img src="https://i.imgur.com/27FlV3U.png" width="50%">
+
 
 b.  Click on "Monitorr Settings" which will direct you to the NEW Monitorr settings page. This page can also be accessed via the root installation <localhost\domain>/monitorr/index.php
 
-<SS 02>
+
+<img src="https://i.imgur.com/KCPMppU.png" width="50%">
+
 
 c.  Click on "Monitorr Registration" which will direct you to the registration page. This page can also be accessed at <localhost\domain>/monitorr/assets/config/_installation/_register.php
 
-<ss 03>
+
+<img src="https://i.imgur.com/CvCV5Nj.png" width="50%">
+
 
 d.  The registration process will perform the following actions: 
 
-- Establish a data directory which will contain three json files with your custom settings, and a user database file.
+- Establish a data directory which will contain three json files with your custom settings, and a user database file  which provides authentication for changing settings via the UI.
 
-- Create a data directory definition file in the Monitorr installation directory which defines where your data directory is established on the webserver. 
+- Create a data directory definition file in the Monitorr installation directory which defines where your data directory is established on the webserver (<monitorrinstallpath>\assets\config\datadir.json). 
 
 - Copy the three default json settings files from the local Monitorr repository to the established data directory. 
 
@@ -93,10 +100,11 @@ _Bad: wwwroot\datadir, ../datadir_
 
 f.  If the data directory is esablihed successfully, the browser output will be like so:
 
-<ss 04>
+
+<img src="https://i.imgur.com/4uIhSd7.png" width="50%">
 
 
-**3.  Create a user:**  
+### **3.  Create a user:**  
 
 a.  After the data directory is successfully established, create a user.
 
@@ -104,14 +112,14 @@ b.  The credentials for any user created is stored and hashed in the datadirecto
 
 c.  Once the user is successfully created, you will get a notification like so:
 
-<ss 05 >
+<img src="https://i.imgur.com/wpI9uoK.png" width="50%">
 
 d.  You can then proceed to the settings page and log in.  
 
 _NOTE: It is NOT possible to change a user's credentials after creation. If credentials need to be changed or reset, rename the file in your data directory users.db to 'users.old'. Once that file is renamed, browse to this page again to recreate desired credentials._
 
 
-**4. Configure Monitorr with preferred values.**
+### **4. Configure Monitorr with preferred values.**
 
 Please see the WIKI page INSERT HERE for an explanation of Monitorr settings. 
 
