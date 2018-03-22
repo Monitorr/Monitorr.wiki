@@ -4,20 +4,44 @@ Last updated: 13 MAR 18 by @seanvree
 ## Monitorr Settings:
 
 
-- Monitorr settings are divided into three main categories in addition to an "Info" page:
+- Monitorr settings are divided into three main categories in addition to an "Info" page.
+- All Monitorr settings are stored in three .json files located in the user data directory which is established during the registration process. 
+- The data directory is defined by the file in the local Monitorr installation directory at "/assets/config/datadir.json"
+- In order to access the main settings page OR the settings pages directly, authentication is enforced.  
 
-1. Info (no json file)
-2. User Preferences (user_preferences-data.json)
-3. Monitorr Settings: (site_settings-data.json)
-4. Services Configuration: (services_settings-data.json)
+**1. Info**
 
-- All Monitorr settings are stored in three .json files located in the user data directory. This data directory is defined by the file in the local monitorr installation directory at "/assets/config/datadir.json"
+(no json file)
+
+<localhost\domain>/monitorr/assets/php/monitorr-info.php
+
+**2. User Preferences**
+
+(user_preferences-data.json)
+
+<localhost\domain>/monitorr/assets/php/monitorr-user_preferences.php
+
+
+**3. Monitorr Settings:**
+
+(site_settings-data.json)
+
+<localhost\domain>/monitorr/assets/php/monitorr-site_settings.php
+
+
+**4. Services Configuration:** 
+
+(services_settings-data.json)
+
+<localhost\domain>/monitorr/assets/php/monitorr-services_settings.php
+
 
 
 ### 1. Info:
 <img src="https://i.imgur.com/8efXHL2.png" width="50%">
 
-
+- The info page shows information about the local server environment, tools, resources, and the update utility. 
+- Note that this is the only location within in the Monitorr UI to update Monitorr. 
 
 ### 2. User Preferences:
 
