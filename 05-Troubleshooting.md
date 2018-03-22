@@ -47,8 +47,21 @@ a.  PHP 7.1+ is highly recommended, although Monitorr should work on PHP 5x (exc
 
 b.  If you cannot access the monitorr UI at all (which are _normally_ 500 errors), check to see if your webserver is running PHP correctly.  To do this, browse to yourdomain.com/monitorr/assets/php/phpinfo.php  .  If this page fails to load, it is likely there are underlying PHP issues, which will prevent Monitorr from loading.
 
+### 4.  **Data directory / user db troubleshooting:**
 
-### 4.  **Customizations**:
+- If the Monitorr settings files in your data directory have been corrupted or lost, rename the file "datadir.json in your local Monitorr installation directory at: /monitorr repo location/assets/config/datadir.php.  Once this file has been renamed, you can then browse to the settings page and perform the registration process again.  This will regenerate the three json files which contain your settings.
+
+- If the settings page is not accessible, you can also attempt to browse to: "/monitorr repo location/assets/config/_installation/_register.php"
+
+- If the credentials to the settings page need to be changed or reset do the following:
+
+1.  Rename the file in your data directory users.db to 'users.old'.
+2.  Rename the file in the local monitorr installation at "/monitorr repo location/assets/config/datadir.json". 
+3.  Once both of those files are renamed, browse to the Monitorr settings page again to establish a new data directory and user database. 
+
+_NOTE: this process will NOT overwrite your current settings, however will create an additional data directory with the default values.  If you want to establish a new user database but keep your old settings, simply create a new data directory, establish user credentials, then copy the 3 .json files from the OLD data directory to the new data directory.  Once this is completed, you can remove the old data directory._
+
+### 5.  **Customizations**:
 
 a.  If you have edited the base code in any way and then update via the UI, GitHub or DockerHub, you MAY need to backup that custom file and replace with the udpated file from the remote repo, then apply your changes to the updated file.
 
@@ -59,7 +72,7 @@ b.  You can add any custom images you want to the /assets/img DIR then reference
         ),
 ```
 
-### 5.  **Alert offline banner is persistent:**
+### 6.  **Alert offline banner is persistent:**
 
 - If a service status is OFFLINE, Monitorr will display an alert banner like so:
 
@@ -74,7 +87,7 @@ b.  You can add any custom images you want to the /assets/img DIR then reference
 _NOTE:  If more than one service is OFFLINE, the alert banner will ONLY display the service which has changed to an OFFLINE status most recently, however, a *.json file will be present for each service that is currently OFFLINE in the /assets/logs/ directory._
 
 
-### 6.  **False up/down status and/or slow loading times**
+### 7.  **False up/down status and/or slow loading times**
 
 a. Monitorr checks timeout at a MAX of 10 seconds.  So, if you have a DOWN service, this will slow loading time of the Monitorr UI.  Knowing that,  if you have a service that you expect to be down for a length of time, it's advisable to remove that service from your config file. 
 
@@ -105,7 +118,7 @@ change /assets/php/check.php around line 134 to this:
 
 ![capture](https://user-images.githubusercontent.com/8906637/35520888-319b08ce-04cd-11e8-81be-3a619a6bf14f.PNG)
 
-### 7.  **Manual Testing** _(Updated 27 JAN 18)_:
+### 8.  **Manual Testing** _(Updated 27 JAN 18)_:
 
 a. To test a single service without using the Monitorr UI, edit the file in /assets/php/checkmanual.php and add the EXACT same URL you used in the config.php file and insert it in the checkmanual.php file where indicated near line 30:
 ```
