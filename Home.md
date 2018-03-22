@@ -10,11 +10,11 @@ Welcome to the Monitorr wiki!
 
 * [03 Monitorr Settings](https://github.com/Monitorr/Monitorr/wiki/03-Monitorr-Settings)
 
-* [03 GUIDE: NGINX & Windows](https://github.com/Monitorr/Monitorr/wiki/03-Guide:--NGINX-&-Windows)
+* [04 GUIDE: NGINX & Windows](https://github.com/Monitorr/Monitorr/wiki/04-Guide:--NGINX-&-Windows)
 
-* [04 Integration: Organizr](https://github.com/Monitorr/Monitorr/wiki/04-Integration:--Organizr)
+* [05 Integration: Organizr](https://github.com/Monitorr/Monitorr/wiki/05-Integration:--Organizr)
 
-* [05 Troubleshooting](https://github.com/Monitorr/Monitorr/wiki/05-Troubleshooting)
+* [06 Troubleshooting](https://github.com/Monitorr/Monitorr/wiki/06-Troubleshooting)
 
 
 
