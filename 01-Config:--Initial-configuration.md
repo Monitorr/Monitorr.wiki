@@ -121,7 +121,11 @@ _NOTE: It is NOT possible to change a user's credentials after creation. If cred
 
 ### **4. Configure Monitorr with preferred values.**
 
-Please see the WIKI page INSERT HERE for an explanation of Monitorr settings. 
+Please see the WIKI page https://github.com/Monitorr/Monitorr/wiki/03-Monitorr-Settings for an explanation of Monitorr settings. 
+
+
+
+### HELP!
 
 - If you have issues, please see the T-shooting wiki: https://github.com/Monitorr/Monitorr/wiki/05-Troubleshooting
 
