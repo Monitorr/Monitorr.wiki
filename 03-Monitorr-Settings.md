@@ -97,7 +97,7 @@ _Example:  If CPU OK value is "75" and warning is "90" the CPU badge will show R
 
 - **Service Title:** Title of service that will be displayed in the UI. 
 
-- **Enabled:** If disabled, service will NOT be checked or displayed in the UI.
+- **Enabled:** Enable or disable checking of the service. If disabled, service will NOT be checked or displayed in the UI.
 
 - **Service Image:** Icon/image that will be displayed in the UI. 
 
