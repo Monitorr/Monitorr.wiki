@@ -7,6 +7,11 @@ Last updated:204 MAR 2018 by @seanvree
 
 ### 1.  **Limitations**:
 
+Current bugs:
+
+1.  When re-ordering services in the settings page the "check type" radio button will unselect: https://github.com/Monitorr/Monitorr/issues/133
+
+
 a.  Webserver Authentication.  Monitorr uses CURL to check if services are accessible via anonymous requests. Depending on your webserver's configuration relating to return codes for auth...this will affect how CURL reports back to the Monitorr UI for the status. We are adding an option for authentication soon. Projected roll-out: _March 2018._
 
 b.  Windows & system stats.  There are few options to parse system stats on windows via PHP.  Some work natively, some do not.  We use several UNIX based commands to retrieve system sytem stats.  Because of this, it is highly recommended to install GIT.  Please see the Initial Configuration section for further instructions.  In addition, despite having GIT installed, you might see the following "warnings" in your PHP logs.  They are just that, a "warning" and can be safely ignored. 
