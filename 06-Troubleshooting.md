@@ -1,4 +1,4 @@
-Last updated:204 MAR 2018 by @seanvree
+Last updated: 23 MAR 2018 by @seanvree
 
 
 ## Troubleshooting:
@@ -9,7 +9,7 @@ Last updated:204 MAR 2018 by @seanvree
 
 Current bugs:
 
-1.  When re-ordering services in the settings page the "check type" radio button will unselect: https://github.com/Monitorr/Monitorr/issues/133
+1.  When re-ordering services in Services Configuration the "check type" radio button will unselect: https://github.com/Monitorr/Monitorr/issues/133
 
 
 a.  Webserver Authentication.  Monitorr uses CURL to check if services are accessible via anonymous requests. Depending on your webserver's configuration relating to return codes for auth...this will affect how CURL reports back to the Monitorr UI for the status. We are adding an option for authentication soon. Projected roll-out: _March 2018._
@@ -25,15 +25,15 @@ Notice: A non well formed numeric value encountered in C:\inetpub\wwwroot\monito
 
 a.  Ensure you have the latest version. The version number installed is at the bottom of the UI in the footer area, or in the file at /assets/js/version/version.txt
 
-b.  If you recently updated versions, clear your browser cache. 
+b. **If you recently updated versions, clear your browser cache.**
 
-c.  Check to ensure you have a config.php file in the /assets directory. 
+c.  If you have manually edited the Monitorr code in any way, this can prevent the update process from pushing changes to your local repo.  
 
 d.  Ensure you can access the exact same link you provided in your config file from the server which Monitorr is being served from. 
 
 e.  System stats show a NULL/or improper values on Windows hosts:  **Install GIT**.  See https://github.com/Monitorr/Monitorr/wiki/01-Config:--Initial-configuration
 
-f.  Ensure ALL Monitorr services are in the following format in your config.php:  
+f.  Ensure ALL Monitorr services are in the following format:  
 ```
 <protocol>://<domain>:<port>/<baseURL(if required)>
 ```
@@ -94,17 +94,19 @@ _NOTE:  If more than one service is OFFLINE, the alert banner will ONLY display 
 
 ### 7.  **False up/down status and/or slow loading times**
 
-a. Monitorr checks timeout at a MAX of 10 seconds.  So, if you have a DOWN service, this will slow loading time of the Monitorr UI.  Knowing that,  if you have a service that you expect to be down for a length of time, it's advisable to remove that service from your config file. 
+a. If a service you have enabled does not serve a webpage, ensure it is configured for "Ping Only" in the Check Type area of Services Configuration. This will drastically improve loading times. 
 
-b. Webserver Authentication - disable authentication for the problematic application to test if it responds to CURL requests, to rule out webserver rejections due to authentication. Monitorr is coded to report an ONLINE status (HTTP ~400) even if there is authentication enabled at the given URL. However, depending on how the web-server is configured, CURL may fail due to custom HTTP codes. 
+b. Monitorr checks timeout at a MAX of 10 seconds per service.  So, if you have a service that is OFFLINE, this will slow loading time of the Monitorr UI.  Knowing that, if you have a service that you expect to be down for a length of time, it's advisable to disable that service in the "Services Configuration". 
 
-c. Add a public site to your config.php file such as https://google.com:443 to see if curl is working properly.
+c. Webserver Authentication - disable authentication for the problematic application to test if it responds to CURL requests, to rule out webserver rejections due to authentication. Monitorr is coded to report an ONLINE status (HTTP ~400) even if there is authentication enabled at the given URL. However, depending on how the web-server is configured, CURL may fail due to custom HTTP codes. 
 
-d.  Remove ALL services except for google from your config.php file, and test to see if your web-server is executing CURL properly.  If it is, re-add your services back to your config.php file individually to isolate the problematic service. If you are able to access the Monitorr UI, but ALL services you add show OFFLINE, this is usually an indication that you DO NOT have CURL installed, and/or PHP is not configured properly.  In rare cases A/V and firewall software can cause complications.  
+d. Add a public site to your config.php file such as https://google.com:443 to see if curl is working properly.
 
-e.  Base URLs: Depending on the service/app, you may need to add a base path to the URL after PORT (Example: (PlexPY): 127.0.0.1:32500 will report as DOWN, 127.0.0.1:32500/PLEXPY will report as UP). In addition, a trailing slash MAY have an effect on CURL depending on redirection, URL rewrite, etc. 
+e.  Disable all services except for google, and test to see if your web-server is executing CURL properly.  If it is, re-enable your services individually to isolate the problematic service. If you are able to access the Monitorr UI, but ALL services you add show OFFLINE, this is usually an indication that you DO NOT have CURL installed, and/or PHP is not configured properly.  In rare cases A/V and firewall software can cause complications.  
 
-f.  Apps that are known to return an UNRESPONSIVE status in Monitorr:
+f.  Base URLs: Depending on the service/app, you may need to add a base path to the URL after PORT (Example: (PlexPY): 127.0.0.1:32500 will report as DOWN, 127.0.0.1:32500/PLEXPY will report as UP). In addition, a trailing slash MAY have an effect on CURL depending on redirection, URL rewrite, etc. 
+
+g.  Apps that are known to return an UNRESPONSIVE status in Monitorr:
 
 - NETDATA (added 07 FEB 18) (see: https://github.com/Monitorr/Monitorr/issues/121)
 - DD-WRT 
@@ -112,7 +114,7 @@ f.  Apps that are known to return an UNRESPONSIVE status in Monitorr:
 - Mattermost (Fixed if running Mattermost 4.6.0 or later) 
 - Docker containers running on a windows host (see https://github.com/Monitorr/Monitorr/issues/111)
 
-g.  If you have a service that is reporting as UNRESPONSIVE due to CURL incompatibility, you can change the Monitorr code to show it as ONLINE. This will simply make all the "unresponsive" results appear ONLINE.  This work-around will still show when a service is OFFLINE. 
+h.  If you have a service that is reporting as UNRESPONSIVE due to CURL incompatibility, you can change the "Check Type" to "Ping Only" or a less advisable route is to change the Monitorr code to show it as ONLINE. This will simply make all the "unresponsive" results appear ONLINE.  This work-around will still show when a service is OFFLINE. 
 
 change /assets/php/check.php around line 134 to this:
 
