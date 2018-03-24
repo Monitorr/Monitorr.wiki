@@ -85,7 +85,7 @@ b.  You can add any custom images you want to the /assets/img DIR then reference
 
 - This function is triggered by the creation of a *.json file with the service name in the /assets/logs/ directory as "_servicename_.json" when the service is OFFLINE. 
 
-- When the service returns to an ONLINE or UNRESPONSIVE status, the .json file is renamed to “offline.json.old”. This will then trigger the UI to remove the alert banner. Note that this is not "real-time", as the alert banner update is added/removed according to your settings under Sservice & System refresh interval" in addition to several seconds to allow for the log file to be updated. For example: if the refresh interval is set to 10000 (10 seconds), it MAY take up to ~15 seconds to actually remove the alert banner once the service is back ONLINE.
+- When the service returns to an ONLINE or UNRESPONSIVE status, the .json file is renamed to “offline.json.old”. This will then trigger the UI to remove the alert banner. Note that this is not "real-time", as the alert banner update is added/removed according to your settings under "Service & System refresh interval" in addition to several seconds to allow for the log file to be updated. For example: if the refresh interval is set to 10000 (10 seconds), it MAY take up to ~15 seconds to actually remove the alert banner once the service is back ONLINE.
 
 - If the alert banner is erroneously persistent in the UI, and the service is ONLINE, manually remove the .json file from the /assets/logs/ directory. If there are ANY *.json files in this directory, the alert banner will be visible.
 
@@ -94,11 +94,11 @@ _NOTE:  If more than one service is OFFLINE, the alert banner will ONLY display 
 
 ### 7.  **False up/down status and/or slow loading times**
 
-a. If a service you have enabled does not serve a webpage, ensure it is configured for "Ping Only" in the Check Type area of Services Configuration. This will drastically improve loading times. 
+a. If a service you have enabled does not serve a webpage, ensure it is configured for "Ping Only" in the "Check Type" area of Services Configuration. This will drastically improve loading times. 
 
-b. Monitorr checks timeout at a MAX of 10 seconds per service.  So, if you have a service that is OFFLINE, this will slow loading time of the Monitorr UI.  Knowing that, if you have a service that you expect to be down for a length of time, it's advisable to disable that service in the "Services Configuration". 
+b. Monitorr checks timeout at a MAX of 10 seconds **per service**.  So, if you have a service that is OFFLINE, this will slow loading time of the Monitorr UI.  Knowing that, if you have a service that you expect to be down for a length of time, it's advisable to disable that service in the "Services Configuration". 
 
-c. Webserver Authentication - disable authentication for the problematic application to test if it responds to CURL requests, to rule out webserver rejections due to authentication. Monitorr is coded to report an ONLINE status (HTTP ~400) even if there is authentication enabled at the given URL. However, depending on how the web-server is configured, CURL may fail due to custom HTTP codes. 
+c. Webserver Authentication - disable authentication for the problematic application to test if it responds to CURL requests, to rule out webserver rejections due to authentication. Monitorr is designed to report an ONLINE status (HTTP ~400) even if there is authentication enabled at the given URL. However, depending on how the web-server is configured, CURL may fail due to custom HTTP codes. 
 
 d. Add a public site to your config.php file such as https://google.com:443 to see if curl is working properly.
 
