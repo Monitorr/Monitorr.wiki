@@ -110,7 +110,7 @@ _NOTE: Location of image must be present in the /assets/img directory._
 
 **-Ping Only**: Use fsockopen only when checking service. Select this method when monitorring a service that does NOT serve a webpage. 
 
-_Please see the wiki "Methodology" for further explanation: https://github.com/Monitorr/Monitorr/wiki/00-Methodology_
+_NOTE: **Services which serve a webpage (NGINX, IIS, PLEX, Netdata, etc) should be configured for "Standard" and all others (Db applications, IoT devices, PCs, etc) should be set to "Ping Only".** Please see the wiki "Methodology" for further explanation: https://github.com/Monitorr/Monitorr/wiki/00-Methodology_
 
 
 - **Check URL:** Address of service to check for status.
