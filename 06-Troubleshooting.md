@@ -9,7 +9,7 @@ Last updated: 23 MAR 2018 by @seanvree
 
 Current bugs:
 
-1.  When re-ordering services in Services Configuration the "check type" radio button will unselect: https://github.com/Monitorr/Monitorr/issues/133
+1.  When re-ordering services in Services Configuration the "check type" radio button will unselect. If this occurs, simply re-order the services to you liking then select the "check type" _after_ re-ordering: https://github.com/Monitorr/Monitorr/issues/133
 
 
 a.  Webserver Authentication.  Monitorr uses CURL to check if services are accessible via anonymous requests. Depending on your webserver's configuration relating to return codes for auth...this will affect how CURL reports back to the Monitorr UI for the status. We are adding an option for authentication soon. Projected roll-out: _March 2018._
