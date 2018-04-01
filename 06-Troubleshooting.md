@@ -61,8 +61,7 @@ b.  If you cannot access the monitorr UI at all (which are _normally_ 500 errors
 - If the credentials to the settings page need to be changed or reset do the following:
 
 1.  Rename the file in your data directory users.db to 'users.old'.
-2.  Rename the file in the local monitorr installation at "/monitorr repo location/assets/config/datadir.json". 
-3.  Once both of those files are renamed, browse to the Monitorr settings page again to establish a new data directory and user database. 
+2.  Browse to the Monitorr settings page again to establish a new user database.  This will NOT overwrite your settings UNLESS you choose to establish a new "data directory".  
 
 _NOTE: this process will NOT overwrite your current settings, however will create an additional data directory with the default values.  If you want to establish a new user database but keep your old settings, simply create a new data directory, establish user credentials, then copy the 3 .json files from the OLD data directory to the new data directory.  Once this is completed, you can remove the old data directory._
 
