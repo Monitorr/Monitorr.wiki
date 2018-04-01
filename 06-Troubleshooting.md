@@ -35,7 +35,7 @@ e.  System stats show a NULL/or improper values on Windows hosts:  **Install GIT
 
 f.  Ensure ALL Monitorr services are in the following format:  
 ```
-<protocol>://<domain>:<port>/<baseURL(if required)>
+<protocol>://<domain/IP>:<port>/<baseURL(if required)>
 ```
 Example:  https://google.com:443 
 
