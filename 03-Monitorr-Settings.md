@@ -121,7 +121,7 @@ _NOTE2: **URLs MUST contain a PORT after HOST.**_
 
 Format:
 ```
-<protocol>://<domain>:<port>/<baseURL>(if required)
+<protocol>://<domain/IP>:<port>/<baseURL>(if required)
 ```
 Example:
 https://mydomain.com:443/application
