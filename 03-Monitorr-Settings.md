@@ -101,7 +101,10 @@ _Example:  If CPU OK value is "75" and warning is "90" the CPU badge will show R
 
 - **Service Image:** Icon/image that will be displayed in the UI. 
 
-_NOTE: Location of image must be present in the /assets/img directory._
+
+_NOTE1:  Click on the "images" button at the top to display all images in the /img/ directory. You can then double-click on the image to copy it's path, then paste in to the "Service Image" field._
+
+_NOTE2: Location of image must be present in the /assets/img directory._
 
 
 - **Check Type:** Method to use when checking service.
