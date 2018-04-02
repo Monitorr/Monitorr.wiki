@@ -38,7 +38,7 @@ Last updated: 21 MAR 18 by @seanvree
 
 - **Update Branch**:  Branch to use when updating Monitorr //  "master" or "develop"
 
-- **Timezone**: Timezone to use for the UI Clock
+- **Timezone**: Timezone to use for the UI Clock (This is designed to display the server's time, NOT the browser's time)
 
 - **Time Standard**:  12 or 24 hour format.  // True (12hr), False (24hr)
 
