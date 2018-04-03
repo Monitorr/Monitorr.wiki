@@ -5,23 +5,15 @@ Lasted edited: 03 APR 18 by @jonfinley
 
 **Usage**:
 
-docker create \
-
-  --name=monitorr \
-
-  --restart=on-failure \
-
-  -v <host path for app data>:/app \
-
-  -e TZ=<timezone> \
-
-  -e PGID=<groupid> \
-
-  -e PUID=<userid> \
-
-  -p 80:80 \
-
-  monitorr/docker-monitorr
+    docker create \
+        --name=monitorr \
+        --restart=on-failure \
+        -v <host path for app data>:/app \
+        -e TZ=<timezone> \
+        -e PGID=<groupid> \
+        -e PUID=<userid> \
+        -p 80:80 \
+        monitorr/docker-monitorr
 
 
 **Parameters**:
