@@ -29,3 +29,5 @@ Lasted edited: 03 APR 18 by @jonfinley
 -e PGID=1001 - Your User group ID
 
 -e PUID=1001 - Your User ID
+
+**Please refer to the "Initial Configuration" wiki page for further configuration instructions** after the Docker container is installed.  https://github.com/Monitorr/Monitorr/wiki/01-Config:--Initial-configuration
