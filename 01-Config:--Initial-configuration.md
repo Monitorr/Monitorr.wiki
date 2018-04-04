@@ -1,5 +1,5 @@
 
-Last updated: 21 MAR 18 by @seanvree
+Last updated: 04 APR 18 by @seanvree
 
 
 ## Prerequisites:
@@ -79,7 +79,7 @@ d.  The registration process will perform the following actions:
 _NOTE: The above actions must complete successfully and in succession in order for Monitorr to function properly._
 
 
-e.  Establish the data directory by selecting a ABSOLUTE path on the server and click "create". 
+e.  Establish the data directory by inserting an ABSOLUTE path on the server and click "create". 
 
 _NOTES:_
 
