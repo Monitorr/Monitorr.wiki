@@ -4,7 +4,7 @@ last edited 04 APR 18 by @seanvree
 
 **Monitorr 1.0 was released on 04 APR 2018.  If you are updating from any version prior to 1.0, updating via the UI by clicking on “check for update” in the footer MAY FAIL.**  
 
-**Issue**:  Beginning with version 1.0 several core functions have changed with respect to how monitor stores and manages the user’s personalized settings.  Prior to 1.0 settings were stored in the config.php file. We have migrated to individual .json files and a secure db file which supplies the authentication method to access the new settings UI.  Given this, it is NOT possible to “migrate” or convert your current settings to the new Monitorr 1.0.  
+**Issue**:  Beginning with version 1.0 several core functions have changed with respect to how monitor stores and manages the user’s personalized settings.  Prior to 1.0 settings were stored in the config.php file. We have migrated to individual .json files and a secure db file which supplies the authentication method to access the new settings UI.  Given this, **it is NOT possible to “migrate” or convert your current settings to the new Monitorr 1.0**.  
 
 **Resolution**:  If you are upgrading to 1.0 from ANY previous version, it is highly recommended to remove your local repository, and re-clone from GitHub or Dockerhub to ensure you have a fully functional local repository moving beyond v1.0. 
 
