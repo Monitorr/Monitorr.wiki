@@ -1,4 +1,4 @@
-Last updated: 23 MAR 2018 by @seanvree
+Last updated: 04 APR 2018 by @seanvree
 
 
 ## Troubleshooting:
@@ -14,7 +14,7 @@ Current bugs:
 
 a.  Webserver Authentication.  Monitorr uses CURL to check if services are accessible via anonymous requests. Depending on your webserver's configuration relating to return codes for auth...this will affect how CURL reports back to the Monitorr UI for the status. We are adding an option for authentication soon. Projected roll-out: _March 2018._
 
-b.  Windows & system stats.  There are few options to parse system stats on windows via PHP.  Some work natively, some do not.  We use several UNIX based commands to retrieve system sytem stats.  Because of this, it is highly recommended to install GIT.  Please see the Initial Configuration section for further instructions.  In addition, despite having GIT installed, you might see the following "warnings" in your PHP logs.  They are just that, a "warning" and can be safely ignored. 
+b.  Windows & system stats.  There are few options to parse system stats on windows via PHP.  Some work natively, some do not.  We use several UNIX based commands to retrieve system system stats.  Because of this, it is highly recommended to install GIT.  Please see the Initial Configuration section for further instructions.  In addition, despite having GIT installed, you might see the following "warnings" in your PHP logs.  They are just that, a "warning" and can be safely ignored. 
 
 ```
 Notice: A non well formed numeric value encountered in C:\inetpub\wwwroot\monitorr\assets\php\functions.php on line 219 Notice:
@@ -39,7 +39,7 @@ f.  Ensure ALL Monitorr services are in the following format:
 ```
 Example:  https://google.com:443 
 
-_NOTE1_:  If you see the error below in the UI, this means that an improperly formatted URL exists in the config.php file.  
+_NOTE1_:  If you see the error below in the UI, this means that an improperly formatted URL exists in the "Services Configuration" page.  
 
 ![error](https://i.imgur.com/21BRqOA.png)
 
@@ -50,11 +50,11 @@ _NOTE2_: If you are monitorring a service which is reverse proxied via your webs
 
 a.  PHP 7.1+ is highly recommended, although Monitorr should work on PHP 5x (excluding macOS). 
 
-b.  If you cannot access the monitorr UI at all (which are _normally_ 500 errors), check to see if your webserver is running PHP correctly.  To do this, browse to yourdomain.com/monitorr/assets/php/phpinfo.php  .  If this page fails to load, it is likely there are underlying PHP issues, which will prevent Monitorr from loading.
+b.  If you cannot access the Monitorr UI at all (which are _normally_ 500 errors), check to see if your webserver is running PHP correctly.  To do this, browse to yourdomain.com/monitorr/assets/php/phpinfo.php  .  If this page fails to load, it is likely there are underlying PHP issues, which will prevent Monitorr from loading.
 
 ### 4.  **Data directory / user db troubleshooting:**
 
-- If the Monitorr settings files in your data directory have been corrupted or lost, rename the file "datadir.json" in your local Monitorr installation directory at: /monitorr repo location/assets/config/datadir.php.  Once this file has been renamed, you can then browse to the settings page and perform the registration process again.  This will regenerate the three json files which contain your settings.
+- If the Monitorr settings files in your data directory have been corrupted or lost, rename the file "datadir.json" in your local Monitorr installation directory at: /monitorr repo location/assets/data/datadir.json.  Once this file has been renamed, you can then browse to the settings page and perform the registration process again.  This will regenerate the three JSON files which contain your settings.
 
 - If the settings page is not accessible, you can also attempt to browse to: "/monitorr repo location/assets/config/_installation/_register.php"
 
@@ -67,14 +67,9 @@ _NOTE: this process will NOT overwrite your current settings, however will creat
 
 ### 5.  **Customizations**:
 
-a.  If you have edited the base code in any way and then update via the UI, GitHub or DockerHub, you MAY need to backup that custom file and replace with the udpated file from the remote repo, then apply your changes to the updated file.
+a.  If you have edited the base code in any way and then update via the UI, GitHub or DockerHub, you MAY need to backup that custom file and replace with the updated file from the remote repo, then apply your changes to the updated file.
 
-b.  You can add any custom images you want to the /assets/img DIR then reference that file in your config file. 
-```
-        "link" => "http://localhost/monitorr",
-        "image" => "monitorr.png"
-        ),
-```
+b.  You can add any custom images you want to the /assets/img directory and refresh the settings page to add the path of that image to any service via the "Service Image" input field. After editing the Service Image input field, a preview will automatically appear to confirm the image appearance.  
 
 ### 6.  **Alert offline banner is persistent:**
 
@@ -88,7 +83,7 @@ b.  You can add any custom images you want to the /assets/img DIR then reference
 
 - If the alert banner is erroneously persistent in the UI, and the service is ONLINE, manually remove the .json file from the /assets/logs/ directory. If there are ANY *.json files in this directory, the alert banner will be visible.
 
-_NOTE:  If more than one service is OFFLINE, the alert banner will ONLY display the service which has changed to an OFFLINE status most recently, however, a *.json file will be present for each service that is currently OFFLINE in the /assets/logs/ directory._
+_NOTE:  If more than one service is OFFLINE, the alert banner will display each service that is offline in the banner area via scrolling "marquee" method.  The interval at which the marquee displays the services currently offline is defined by the "Service & system refresh interval" in the "Monitorr Settings" page._
 
 
 ### 7.  **False up/down status and/or slow loading times**
@@ -99,7 +94,7 @@ b. Monitorr checks timeout at a MAX of 10 seconds **per service**.  So, if you h
 
 c. Webserver Authentication - disable authentication for the problematic application to test if it responds to CURL requests, to rule out webserver rejections due to authentication. Monitorr is designed to report an ONLINE status (HTTP ~400) even if there is authentication enabled at the given URL. However, depending on how the web-server is configured, CURL may fail due to custom HTTP codes. 
 
-d. Add a public site to your config.php file such as https://google.com:443 to see if curl is working properly.
+d. Add a public site as a service such as https://google.com:443 to see if curl is working properly.
 
 e.  Disable all services except for google, and test to see if your web-server is executing CURL properly.  If it is, re-enable your services individually to isolate the problematic service. If you are able to access the Monitorr UI, but ALL services you add show OFFLINE, this is usually an indication that you DO NOT have CURL installed, and/or PHP is not configured properly.  In rare cases A/V and firewall software can cause complications.  
 
@@ -126,7 +121,7 @@ change /assets/php/check.php around line 134 to this:
 
 ### 8.  **Manual Testing** _(Updated 27 JAN 18)_:
 
-a. To test a single service without using the Monitorr UI, edit the file in /assets/php/checkmanual.php and add the EXACT same URL you used in the config.php file and insert it in the checkmanual.php file where indicated near line 30:
+a. To test a single service without using the Monitorr UI, edit the file in /assets/php/checkmanual.php and add the EXACT same URL you used in the "Check URL" field of the "Services Configuration" page and insert it in the checkmanual.php file where indicated near line 30:
 ```
     // INSERT URL TO CHECK BELOW: //
 
@@ -143,13 +138,13 @@ _note2_:  Before you browse to the checkmanual.php page in your browser, it is a
 _note3_: You MAY want to first test a known service like google to see how the output SHOULD appear.
 
 
-c. If the above method does not work, you can conduct further testing via CLI.  This is accomplished by running the following commands in a terminal ON THE SERVER that is hosting Monitorr. You will want to use the same exact address used in your Monitorr/assets/config.php file.  You MAY need to add CURL to your environment variable PATH in order to execute the CURL command.  Or you can download the CURL binary from here (Windows):  https://curl.haxx.se/dlwiz/?type=bin&os=Win64&flav=-&ver=*&cpu=x86_64 and execute the curl.exe using the examples below:
+c. If the above method does not work, you can conduct further testing via CLI.  This is accomplished by running the following commands in a terminal ON THE SERVER that is hosting Monitorr. You will want to use the same exact address used in the "Services Configuration" settings page.  You MAY need to add CURL to your environment variable PATH in order to execute the CURL command.  Or you can download the CURL binary from here (Windows):  https://curl.haxx.se/dlwiz/?type=bin&os=Win64&flav=-&ver=*&cpu=x86_64 and execute the curl.exe using the examples below:
 
 ```
 curl -I -L http://192.168.1.1:80
 ```
 
-You'll see the response below for particular service (in this case DDWRT) rejects the curl request.  So despite the user being able access that exact address from a browser,   Monitorr would report this service as DOWN or Unresponsive.  In this case you should contact that application developer and ask why their application does not respond to CURL, there MAY be a perfectly good explanation. 
+You'll see the response below for particular service (in this case DDWRT) rejects the curl request.  So despite the user being able to access that exact address from a browser,   Monitorr would report this service as DOWN or Unresponsive.  In this case, you should contact that application developer and ask why their application does not respond to CURL, there MAY be a perfectly good explanation. 
 
 Response:  
 
