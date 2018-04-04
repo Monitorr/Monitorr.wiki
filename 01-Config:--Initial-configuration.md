@@ -83,6 +83,8 @@ e.  Establish the data directory by inserting an ABSOLUTE path on the server and
 
 _NOTES:_
 
+_- Docker: Due to Docker containers having insufficient R/W privileges to the host filesystem, the data directory is automatically established when the image is built in the “/app/userdata/” directory. Therefore when you first browse to the settings page, you will see the same warning in the browser as pictured above, however, when you proceed to the registration page, you will only be prompted to establish a user database which will be created in the data directory.  There are no other differences in the configuration process._ 
+
 _- The directory that is chosen must NOT already exist._
 
 _- **Path value must include a trailing slash.**_
