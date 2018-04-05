@@ -103,6 +103,7 @@ f.  Base URLs: Depending on the service/app, you may need to add a base path to 
 g.  Apps that are known to return an UNRESPONSIVE status in Monitorr:
 
 - NETDATA (added 07 FEB 18) (see: https://github.com/Monitorr/Monitorr/issues/121)
+- EMBY (added 04 APR 18) https://emby.media/community/index.php?/topic/41218-curl-api-http11-400-bad-request/
 - DD-WRT 
 - NZBGet
 - Mattermost (Fixed if running Mattermost 4.6.0 or later) 
