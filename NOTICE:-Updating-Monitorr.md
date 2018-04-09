@@ -1,6 +1,20 @@
 last edited 09 APR 18 by @seanvree
 
-## ALERT:
+## Update ALERT 1 (09 APR 2018):
+
+**Configuration change:** 
+
+Starting with version 1.5.2 we added the feature to enable hot-links on the main Monitorr page for both "Standard" and "Ping only" check types:
+
+<img src="https://i.imgur.com/sZzL95G.png" width="50%">
+
+
+**If you are updating from any version prior to version 1.5.2, you will need to make a small change in your Monitorr settings.** After updating proceed to the Montiorr Settings page "Services Configuration", you will notice that the new "Link Enabled" drop-down menu will be enabled for all your services.  However, there will be no input field for your link to the right.  Simply change the "Link Enabled" option to "No", then immediately to "Yes" again.  If you previously had a link associated with that services it will appear in the input field. **Do this with ALL your services FIRST before clicking "submit".** IF you do NOT want a link associated with that service, change the option to NO.  
+
+<img src="https://i.imgur.com/zySxVbe.gif" width="50%">
+
+
+## Update ALERT 2 (04 APR 2018):
 
 **Monitorr 1.0 was released on 04 APR 2018.  If you are updating from any version prior to 1.0, updating via the UI by clicking on “check for update” in the footer MAY FAIL.**  
 
