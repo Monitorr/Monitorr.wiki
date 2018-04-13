@@ -6,8 +6,9 @@ Last updated: 04 APR 18 by @seanvree
 1) [PHP](https://secure.php.net/downloads.php) (7.1+ recommended)
 2) [PHP PDO](http://php.net/manual/en/book.pdo.php)
 3) [PHP cURL](https://secure.php.net/manual/en/book.curl.php)
-4) [SQLite](https://www.sqlite.org/index.html)
-5) [GIT](https://git-scm.com/download/win) (**NOTE**: **If running Monitorr on a Windows host, it is highly recommended to install GIT** )
+4) [PHP ZipArchive](http://www.php.net/manual/en/zip.installation.php)
+5) [SQLite](https://www.sqlite.org/index.html)
+6) [GIT](https://git-scm.com/download/win) (**NOTE**: **If running Monitorr on a Windows host, it is highly recommended to install GIT** )
 
 - Although not required for a majority of Monitorr features, installing GIT allows for proper propagation of system stats (GIT allows windows users to run UNIX type commands from a native Windows shell).  
 
