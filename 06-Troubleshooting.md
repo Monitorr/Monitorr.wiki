@@ -1,4 +1,4 @@
-Last updated: 04 APR 2018 by @seanvree
+Last updated: 13 APR 2018 by @seanvree
 
 
 ## Troubleshooting:
@@ -23,17 +23,31 @@ Notice: A non well formed numeric value encountered in C:\inetpub\wwwroot\monito
 
 ### 2.  **Common fixes:**
 
-a.  Ensure you have the latest version. The version number installed is at the bottom of the UI in the footer area, or in the file at /assets/js/version/version.txt
+a.  PHP errors.  Ensure you have all the prerequisites listed in the "Config: Initial configuration" wiki.  A common issue is not having [PHP ZipArchive](http://www.php.net/manual/en/zip.installation.php) installed.  This will cause errors when attempting to update via the UI, as you might see errors such as this:
 
-b. **If you recently updated versions, clear your browser cache.**
+```
+PHP message: PHP Fatal error:  Uncaught Error: Class 'ZipArchive' not found in /var/www/monitorr/assets/php/update-functions.php:22
+```
+PHP ZipArchive is included on all Windows PHP version, however, on Linux platforms you must install it with the below commands:
 
-c.  If you have manually edited the Monitorr code in any way, this can prevent the update process from pushing changes to your local repo.  
+```
+sudo apt-get install php7.0-zip
+sudo phpenmod zip
+sudo systemctl restart nginx
+```
 
-d.  Ensure you can access the exact same link you provided in your config file from the server which Monitorr is being served from. 
 
-e.  System stats show a NULL/or improper values on Windows hosts:  **Install GIT**.  See https://github.com/Monitorr/Monitorr/wiki/01-Config:--Initial-configuration
+b.  Ensure you have the latest version. The version number installed is at the bottom of the UI in the footer area, or in the file at /assets/js/version/version.txt
 
-f.  Ensure ALL Monitorr services are in the following format:  
+c. **If you recently updated versions, clear your browser cache.**
+
+d.  If you have manually edited the Monitorr code in any way, this can prevent the update process from pushing changes to your local repo.  
+
+e.  Ensure you can access the exact same link you provided in your config file from the server which Monitorr is being served from. 
+
+f.  System stats show a NULL/or improper values on Windows hosts:  **Install GIT**.  See https://github.com/Monitorr/Monitorr/wiki/01-Config:--Initial-configuration
+
+g.  Ensure ALL Monitorr services are in the following format:  
 ```
 <protocol>://<domain/IP>:<port>/<baseURL(if required)>
 ```
