@@ -23,7 +23,11 @@ Notice: A non well formed numeric value encountered in C:\inetpub\wwwroot\monito
 
 ### 2.  **Common fixes:**
 
-a.  PHP errors:  Ensure you have all the prerequisites listed in the  [CONFIG: Initial configuration](https://github.com/Monitorr/Monitorr/wiki/01-Config:--Initial-configuration) wiki.  A common issue is not having [PHP ZipArchive](http://www.php.net/manual/en/zip.installation.php) installed.  This will cause errors when attempting to update via the UI, as you might see errors such as this:
+a.  PHP errors:  Ensure you have all the prerequisites listed in the  [CONFIG: Initial configuration](https://github.com/Monitorr/Monitorr/wiki/01-Config:--Initial-configuration) wiki.  To check if your webserver has all required PHP prerequisites, clone/download the repo to your webserver and browse to "_[monitorr repo]/assets/php/phpinfo.php_". If all prerequisites are enabled, you will see a page similar to what is pictured below.  If a required extension is NOT enabled/installed, the badge will appear RED:
+
+<img src="https://i.imgur.com/4uhvw0W.png" width="75%">
+
+- A common issue is not having [PHP ZipArchive](http://www.php.net/manual/en/zip.installation.php) installed.  This will cause errors when attempting to update via the UI, as you might see errors such as this:
 
 ```
 PHP message: PHP Fatal error:  Uncaught Error: Class 'ZipArchive' not found in /var/www/monitorr/assets/php/update-functions.php:22
