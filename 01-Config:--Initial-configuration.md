@@ -76,15 +76,15 @@ c.  Click on "Monitorr Registration" which will direct you to the registration p
 
 d.  The registration process will perform the following actions: 
 
-- Establish a data directory which will contain three json files with your custom settings, and a user database file  which provides authentication for changing settings via the UI.
+- **Establish a data directory** which will contain three json files with your custom settings, and a user database file  which provides authentication for changing settings via the UI.
 
-- Create a data directory definition file in the Monitorr installation directory which defines where your data directory is established on the webserver (<monitorrinstallpath>\assets\data\datadir.json). 
+- **Create a data directory definition file** in the Monitorr installation directory which defines where your data directory is established on the webserver (<monitorrinstallpath>\assets\data\datadir.json). 
 
-- Copy the three default json settings files from the local Monitorr repository to the established data directory. 
+- **Copy the three default json settings files** from the local Monitorr repository to the established data directory. 
 
-- Create a sqlite user database file in the established data directory. 
+- **Create a sqlite user database file** in the established data directory. 
 
-- Create a user.
+- **Create a user**.
 
 _NOTE: The above actions must complete successfully and in succession in order for Monitorr to function properly._
 
