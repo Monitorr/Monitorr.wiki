@@ -101,10 +101,9 @@ _Example:  If CPU OK value is "75" and warning is "90" the CPU badge will show R
 
 - **Service Image:** Icon/image that will be displayed in the UI. 
 
-
 _NOTE1:  Click on the "images" button at the top to display all images in the /img/ directory. You can then double-click on the image to copy it's path, then paste in to the "Service Image" field._
 
-_NOTE2: Location of image must be present in the /assets/img directory._
+_NOTE2: Users can/should place their custom images in the _/assets/data/usrimg_ directory. If using docker: _/app/images_. This is especially important for Docker users as that directory will NOT be erased when re-building the container._
 
 
 - **Check Type:** Method to use when checking service.
@@ -115,6 +114,7 @@ _NOTE2: Location of image must be present in the /assets/img directory._
 
 _NOTE: **Services which serve a webpage (NGINX, IIS, PLEX, Netdata, etc) should be configured for "Standard" and all others (Db applications, IoT devices, PCs, etc) should be set to "Ping Only".** Please see the wiki "Methodology" for further explanation: https://github.com/Monitorr/Monitorr/wiki/00-Methodology_
 
+- **Link Enabled:** Attaches 'Link URL' to service tile in the UI. If you do NOT want the service to be accessible via the UI, select "NO". This will still show the servcie status, but will NOT provide a hotlink to the browser.
 
 - **Check URL:** Address of service to check for status.
 
@@ -136,11 +136,7 @@ https://www.shodan.io/host/8.8.8.8
 
 
 - **Link URL** Address of service that will exposed via link in the UI. 
-Can be any format however, reverse proxy addresses are suggested. 
-
-_NOTE: Link URL is used only when "standard" Check Type is selected._
-
-
+Can be any format however, reverse proxy addresses are suggested. "Link Enabled" option to the left must be set to "YES" in order for the "Link URL" field to appear. 
 
 ## HELP!
 
