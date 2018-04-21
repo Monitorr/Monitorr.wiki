@@ -10,7 +10,7 @@ Last updated: 20 APR 18 by @seanvree
 4) [PHP ZipArchive](http://www.php.net/manual/en/zip.installation.php)
 5) [SQLite](https://www.sqlite.org/index.html)
 
-- To check if your webserver has all required PHP prerequisites, clone/download the repo to your webserver and browse to /assets/php/phpinfo.php. If all prerequisites are enabled, you will see a page similar to what is pictured below.  If a required extension is NOT enabled/installed, the badge will appear RED:
+- To check if your webserver has all required PHP prerequisites, clone/download the repo to your webserver and browse to "_[monitorr repo]/assets/php/phpinfo.php_". If all prerequisites are enabled, you will see a page similar to what is pictured below.  If a required extension is NOT enabled/installed, the badge will appear RED:
 
 <img src="https://i.imgur.com/4uhvw0W.png" width="75%">
 
