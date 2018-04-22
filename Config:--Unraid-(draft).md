@@ -10,6 +10,8 @@ Go to the Docker tab and scroll down to the bottom of the page.
 
 Add The template below in the `Template repositories box`
 
+https://github.com/Monitorr/Monitorr/tree/unraid/template
+
 Click `Save`
 
 ![](https://github.com/gilbN/Nostromo/blob/master/Server/Docker/monitorr/template%20repo.png)
@@ -44,12 +46,11 @@ Click `Apply`
 	<BindTime>true</BindTime>
 	<Privileged>false</Privileged>
 	<Support>https://github.com/Monitorr/Monitorr/issues/new</Support>
-	<Description>Webfront to live display the status of any webapp or service [br] [br] &#xD; &#xD; See full configuration instructions in the WiKi: https://github.com/Monitorr/Monitorr/wiki [br]&#xD; [br][br][b][u][span style='color:
-		#E80000;']Configuration[/span][/u][/b][br]&#xD; [b]80/b] Port for Monitorr's webui [br]&#xD; [b]/app[/b] Location for storing configuration files[br]
+	<Description>Monitorr is a webfront to live display the status of any webapp or service[br][br]&#xD; &#xD; See full configuration instructions in the WiKi: https://github.com/Monitorr/Monitorr/wiki[br]&#xD; [br][br][b][u][span style='color: #E80000;']Configuration[/span][/u][/b][br]&#xD;
+		[b]8700[/b] Port for Monitorr's webui [br]&#xD; [b]/app[/b] Location for storing configuration files[br]
 	</Description>
-	<Overview>Webfront to live display the status of any webapp or service [br] [br] &#xD; &#xD; See full configuration instructions in the WiKi: https://github.com/Monitorr/Monitorr/wiki [br]&#xD; [br][br][b][u][span style='color:
-		#E80000;']Configuration[/span][/u][/b][br]&#xD; [b]80/b] Port for Monitorr's webui [br]&#xD; [b]/app[/b] Location for storing configuration files[br]
-	</Overview>
+	<Overview>Monitorr is a webfront to live display the status of any webapp or service[br][br]&#xD; &#xD; See full configuration instructions in the WiKi: https://github.com/Monitorr/Monitorr/wiki[br]&#xD; [br][br][b][u][span style='color: #E80000;']Configuration[/span][/u][/b][br]&#xD;
+		[b]8700[/b] Port for Monitorr's webui [br]&#xD; [b]/app[/b] Location for storing configuration files[br] </Overview>
 	<Category>Tools:</Category>
 	<WebUI>http://[IP]:[PORT:80]</WebUI>
 	<Icon>https://github.com/Monitorr/Monitorr/raw/master/assets/img/monitorr.png</Icon>
