@@ -1,4 +1,4 @@
-Last updated: 20 APR 2018 by @seanvree
+Last updated: 27 APR 2018 by @seanvree
 
 ## Methodology:
 
@@ -14,12 +14,12 @@ Last updated: 20 APR 2018 by @seanvree
 
  OFFLINE: Curl Invalid/absent http code received, PING response NOT received.
 
-- If a service is configured for “PING ONLY”, Monitorr will NOT use Curl to check status and revert to the fallback fsockopen method automatically.  Below are the Montiorr status responses if the given service is configured for “PING ONLY”:
+- If a service is configured for “PING ONLY”, Monitorr will NOT use Curl to check status and revert to the fallback fsockopen method automatically.  Below are the Monitorr status responses if the given service is configured for “PING ONLY”:
 
  ONLINE:  Valid PING response received.
 
  OFFLINE: PING response NOT received.
 
 
-**Note** _There are some services/web apps that DO NOT respond to CURL despite serving a valid webpage. These apps will show UNRESPONSIVE and show OFFLINE when offline, however will NOT show ONLINE due to their inability to respond to PHP Curl. Please see the troubleshooting page for more information._
+**Note** _There are some services/web apps that DO NOT respond to CURL despite serving a valid webpage. These services will show UNRESPONSIVE due to their inability to respond to PHP Curl, however the service will show OFFLINE when offline. Please see the troubleshooting page for more information._
 
