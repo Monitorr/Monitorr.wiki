@@ -1,4 +1,4 @@
-Last edit: 10 MAY 17 by @seanvree
+Last edit: 10 MAY 18 by @seanvree
 
 **The following guide will explain how to integrate Monitorr into the homepage of Organizr**
 
@@ -42,8 +42,8 @@ Screenshot:
  
 _NOTE1:  This will not "zoom" the contents of your monitor page.  This setting will only display that many PX from your Monitorr page top to bottom, ie, "crop"._
 
-_NOTE2:  If you want to apply custom CSS styling to the Monitorr UI, please see the WIKI section "Monitorr Settings": https://github.com/Monitorr/Monitorr/wiki/03-Monitorr-Settings#2-user-preferences ._
+_NOTE2:  If you want to apply custom CSS styling to the Monitorr UI, please see the WIKI section "Monitorr Settings":_ https://github.com/Monitorr/Monitorr/wiki/03-Monitorr-Settings#2-user-preferences
 
 
 
--**If you need help, please join uson DISCORD**:  [![Discord](https://img.shields.io/discord/102860784329052160.svg)](https://discord.gg/YKbRXtt)
+-**If you need help, please join us on DISCORD**:  [![Discord](https://img.shields.io/discord/102860784329052160.svg)](https://discord.gg/YKbRXtt)
