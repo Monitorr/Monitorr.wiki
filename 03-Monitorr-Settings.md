@@ -1,4 +1,4 @@
-Last updated: 21 APR 18 by @seanvree
+Last updated: 10 May 18 by @seanvree
 
 
 ## Monitorr Settings:
@@ -29,10 +29,10 @@ Last updated: 21 APR 18 by @seanvree
 
 <localhost\domain>/monitorr/assets/php/monitorr-user_preferences.php
 
-<img src="https://i.imgur.com/0uy8VZI.png" width="50%">
+<img src="https://i.imgur.com/kroUeZB.png" width="50%">
 
 
-- **Site Title**: Text that will be displayed in the header of the UI.
+- **Site Title**: Text that will be displayed in the header of the UI (15 characters maximum).
 
 - **Site URL:**  URL where Monitorr is hosted (If you expose your Monitorr page to the WAN, ensure this value is accessible via WAN. i.e. yourdomain.com/monitorr (Do not use "localhost")
 
@@ -43,6 +43,34 @@ Last updated: 21 APR 18 by @seanvree
 - **Time Standard**:  12 or 24 hour format.  // True (12hr), False (24hr)
 
 - **Language**:  Not in use (beta)
+
+- **Custom CSS**:  Apply user-defined custom style to Monitorr. (_NEW - added 11 May 2018 | v1.5.9_)
+
+ 1.  The custom CSS editor allows the user to add/override CSS style properties in order to customize the Monitorr UI.
+ 2.  The custom CSS file is located at: "_[monitorr install path]/assets/data/css/custom.css_".  Do NOT remove this file. 
+ If custom CSS is unwanted, simply remove the contents of the file.
+ 3.  Some examples are as follows:
+
+```
+body {
+    background-color: green !important;
+    color: blue !important;
+}
+
+#servicetitle {
+    color: blue !important;
+}
+
+```
+4.  The above custom CSS would render the Monitorr UI like so:
+
+
+<img src="https://i.imgur.com/TGLfwtP.png" width="50%">
+
+
+_NOTE1:  Ensure to add "!important" to all CSS properties like the examples above. This ensures the custom CSS properties override all default values._
+
+_NOTE2:  **After applying custom CSS, clearing browser cache and reloading the Monitorr UI may be necessary**._
 
 
 
@@ -58,7 +86,7 @@ Last updated: 21 APR 18 by @seanvree
 
 - **Service & system refresh interval:** Service & system info refresh interval in milliseconds.
 
-_NOTE1_: The more services that are enabled, the higher this value should be. General rule is 3 seconds per service, ie 10 services = 30000ms (30 seconds).
+_NOTE1_: The more services that are enabled, the higher this value should be. A general rule is 3 seconds per service, ie 10 services = 30000ms (30 seconds).
 
 _NOTE2_: The auto refresh disable toggle switch pauses service checking and system info updating. However, the toggle switch does NOT pause time refresh for the analog or digital clocks.
 
@@ -69,7 +97,7 @@ _NOTE_: The clock display is the server's time as defined in the "User Preferenc
 
 - **Ping Host:**  URL or IP to ping for RT latency check. It is suggested to use whatever IP you are using for your WAN DNS. 
 
-- **Ping host port:** Ping host port to use for latency check. (If using 8.8.8.8, value should be '53')
+- **Ping host port:** Ping host port to use for latency check. (If using 8.8.8.8, the value should be '53')
 
 **Color values for system info tile:**
 
@@ -95,7 +123,9 @@ _Example:  If CPU OK value is "75" and warning is "90" the CPU badge will show R
 
 <img src="https://i.imgur.com/xT1acvD.png" width="50%">
 
-- **Service Title:** Title of service that will be displayed in the UI. 
+- **Service Title:** Title of service that will be displayed in the UI.
+
+_NOTE: For optimal appearance, ‘Service Title’ should be no more than 20 characters in length, and no more than 10 consecutive characters without a space._
 
 - **Enabled:** Enable or disable checking of the service. If disabled, service will NOT be checked or displayed in the UI.
 
@@ -108,13 +138,13 @@ _NOTE2: Users can/should place their custom images in the _/assets/data/usrimg_ 
 
 - **Check Type:** Method to use when checking service.
 
-**-Standard**: cURL as primary check, fsockopen as secondary check. Select this when monitorring a service that serves a webpage.
+**-Standard**: cURL as a primary check, fsockopen as a secondary check. Select this when monitorring a service that serves a webpage.
 
 **-Ping Only**: Use fsockopen only when checking service. Select this method when monitorring a service that does NOT serve a webpage. 
 
 _NOTE: **Services which serve a webpage (NGINX, IIS, PLEX, Netdata, etc) should be configured for "Standard" and all others (Db applications, IoT devices, PCs, etc) should be set to "Ping Only".** Please see the wiki "Methodology" for further explanation: https://github.com/Monitorr/Monitorr/wiki/00-Methodology_
 
-- **Link Enabled:** Attaches 'Link URL' to service tile in the UI. If you do NOT want the service to be accessible via the UI, select "NO". This will still show the servcie status, but will NOT provide a hotlink to the browser.
+- **Link Enabled:** Attaches 'Link URL' to service tile in the UI. If you do NOT want the service to be accessible via the UI, select "NO". This will still show the service status, but will NOT provide a hotlink to the browser.
 
 - **Check URL:** Address of service to check for status.
 
@@ -135,7 +165,7 @@ _NOTE4: If you are monitorring an application which you do not host and do not k
 https://www.shodan.io/host/8.8.8.8
 
 
-- **Link URL** Address of service that will exposed via link in the UI. 
+- **Link URL** Address of service that will be exposed via link in the UI. 
 Can be any format however, reverse proxy addresses are suggested. "Link Enabled" option to the left must be set to "YES" in order for the "Link URL" field to appear. 
 
 ## HELP!
