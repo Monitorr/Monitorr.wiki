@@ -165,7 +165,7 @@ _NOTE4: If you are monitorring an application which you do not host and do not k
 https://www.shodan.io/host/8.8.8.8
 
 
-- **Link URL** Address of service that will be exposed via link in the UI. 
+- **Service URL** Address of service that will be exposed via link in the UI. 
 Can be any format however, reverse proxy addresses are suggested. "Link Enabled" option to the left must be set to "YES" in order for the "Link URL" field to appear. 
 
 ## HELP!
