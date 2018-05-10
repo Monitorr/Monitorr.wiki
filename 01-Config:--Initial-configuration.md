@@ -105,7 +105,7 @@ _- Value must be an absolute path on the server's filesystem with the exception 
 
 _Examples:_
 
-_Good: c:\datadir\, /var/datadir/_
+_Good: c:\datadir\ , /var/datadir/_
 
 _Bad: wwwroot\datadir, ../datadir_
 
