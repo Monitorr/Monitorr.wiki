@@ -1,4 +1,4 @@
-Last updated: 23 APR 2018 by @seanvree
+Last updated: 10 MAY 2018 by @seanvree
 
 
 ## Troubleshooting:
@@ -8,9 +8,6 @@ Last updated: 23 APR 2018 by @seanvree
 ### 1.  **Limitations**:
 
 Current bugs:
-
-1.  **FIXED** in version 1.3.0d:  When re-ordering services in Services Configuration the "check type" radio button will unselect. If this occurs, simply re-order the services to your liking then select the "check type" _after_ re-ordering: https://github.com/Monitorr/Monitorr/issues/133
-
 
 a.  Webserver Authentication.  Monitorr uses CURL to check if services are accessible via anonymous requests. Depending on your webserver's configuration relating to return codes for auth...this will affect how CURL reports back to the Monitorr UI for the status. We are adding an option for authentication soon. Projected roll-out: _March 2018._
 
@@ -104,7 +101,6 @@ _NOTE: this process will NOT overwrite your current settings, however will creat
 
 a.  If you have edited the base code in any way and then update via the UI, GitHub or DockerHub, you MAY need to backup that custom file and replace with the updated file from the remote repo, then apply your changes to the updated file.
 
-b.  You can add any custom images you want to the /assets/img directory and refresh the settings page to add the path of that image to any service via the "Service Image" input field. After editing the Service Image input field, a preview will automatically appear to confirm the image appearance.  
 
 ### 6.  **Alert offline banner is persistent:**
 
