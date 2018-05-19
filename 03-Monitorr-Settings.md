@@ -14,7 +14,7 @@ Last updated: 10 May 18 by @seanvree
 
 ## 1. Info:
 
-(no json file)
+(no .json file)
 
 <localhost\domain>/monitorr/assets/php/monitorr-info.php
 
@@ -84,9 +84,9 @@ _NOTE2:  **After applying custom CSS, clearing browser cache and reloading the M
 
 
 
-- **Service & system refresh interval:** Service & system info refresh interval in milliseconds.
+- **Service & system refresh interval:** Service & system info refresh interval in milliseconds. This value defines how frequently Monitorr checks the status of the services you have enabled, as well as the webserver's system resources. 
 
-_NOTE1_: The more services that are enabled, the higher this value should be. A general rule is 3 seconds per service, ie 10 services = 30000ms (30 seconds).
+_NOTE1_: **The more services that are enabled in the "Services Configuration" settings page, the higher this value should be.** A general rule is 3 seconds per service, ie if you have 10 services enabled you should set the "Service & system refresh interval" to "30000" ms (30 seconds).  This is a rough estimate, however, if this value is set too low, it will cause PHP to overload your webserver and crash. 
 
 _NOTE2_: The auto refresh disable toggle switch pauses service checking and system info updating. However, the toggle switch does NOT pause time refresh for the analog or digital clocks.
 
@@ -131,7 +131,7 @@ _NOTE: For optimal appearance, ‘Service Title’ should be no more than 20 cha
 
 - **Service Image:** Icon/image that will be displayed in the UI. 
 
-_NOTE1:  Click on the "images" button at the top to display all images in the /img/ directory. You can then double-click on the image to copy it's path, then paste in to the "Service Image" field._
+_NOTE1:  Click on the "images" button at the top to display all images in the /img/ directory. You can then double-click on the image to copy it's path, then paste into the "Service Image" field._
 
 _NOTE2: Users can/should place their custom images in the _/assets/data/usrimg_ directory. If using docker: _/app/images_. This is especially important for Docker users as that directory will NOT be erased when re-building the container._
 
@@ -166,7 +166,7 @@ https://www.shodan.io/host/8.8.8.8
 
 
 - **Service URL** Address of service that will be exposed via link in the UI. 
-Can be any format however, reverse proxy addresses are suggested. "Link Enabled" option to the left must be set to "YES" in order for the "Link URL" field to appear. 
+Can be any format, however, reverse proxy addresses are suggested. "Link Enabled" option to the left must be set to "YES" in order for the "Link URL" field to appear. 
 
 ## HELP!
 
