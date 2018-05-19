@@ -30,4 +30,19 @@ Lasted edited: 03 APR 18 by @jonfinley
 
 -e PUID=1001 - Your User ID
 
+**Docker / NGINX webserver config:**
+
+- If using NGINX as your webserver here is an example of the config file for your NGINX Monitorr block:
+
+```
+location /monitorr
+{
+		proxy_pass http://10.0.0.11:4078/monitorr;
+		add_header X-Frame-Options SAMEORIGIN;
+		proxy_set_header Host $host;
+		proxy_set_header X-Real-IP $remote_addr;
+		proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+}
+```
+
 **Please refer to the "Initial Configuration" wiki page for further configuration instructions** after the Docker container is installed.  https://github.com/Monitorr/Monitorr/wiki/01-Config:--Initial-configuration
