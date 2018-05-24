@@ -32,7 +32,7 @@ Lasted edited: 03 APR 18 by @jonfinley
 
 **Docker / NGINX webserver config:**
 
-- If using NGINX as your webserver here is an example of the config file for your NGINX Monitorr block:
+- If using NGINX as your webserver, below is an example of the config file for your NGINX Monitorr block:
 
 ```
 location /monitorr
@@ -45,6 +45,6 @@ location /monitorr
 }
 ```
 
-**Please refer to the "Initial Configuration" wiki page for further configuration instructions** after the Docker container is installed.  https://github.com/Monitorr/Monitorr/wiki/01-Config:--Initial-configuration
+**Please refer to the "Initial Configuration" wiki page for further configuration instructions** after the Docker container is installed:  https://github.com/Monitorr/Monitorr/wiki/01-Config:--Initial-configuration
 
 **If you need help, please join us on DISCORD here**:  [![Discord](https://img.shields.io/discord/102860784329052160.svg)](https://discord.gg/YKbRXtt)
