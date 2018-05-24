@@ -39,3 +39,5 @@ Your browser output should look like this:
 
 Reference:  http://nginxlibrary.com/resolving-no-input-file-specified-error/
 
+**If you need help, please join us on DISCORD here**:  [![Discord](https://img.shields.io/discord/102860784329052160.svg)](https://discord.gg/YKbRXtt)
+
