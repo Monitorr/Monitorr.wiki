@@ -42,9 +42,7 @@ location /monitorr
 - You cloned/downloaded the Monitorr repo to c:\nginx\www\Monitorr\
 (so the main Monitorr index file should reside at c:\nginx\www\Monitorr\index.php)
 
-### CONFIG:
-
-Your NGINX Block will look like this:
+- Your NGINX Block will look like this:
 
 ```
         location /monitorr { 
