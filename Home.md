@@ -12,6 +12,8 @@ Welcome to the Monitorr wiki!
 
 * [04 GUIDE: NGINX & Windows](https://github.com/Monitorr/Monitorr/wiki/04-Guide:--NGINX-&-Windows)
 
+* [04 GUIDE: Webserver Configuration](https://github.com/Monitorr/Monitorr/wiki/04-Webserver-Configuration)
+
 * [05 Integration: Organizr](https://github.com/Monitorr/Monitorr/wiki/05-Integration:--Organizr)
 
 * [06 Troubleshooting](https://github.com/Monitorr/Monitorr/wiki/06-Troubleshooting)
