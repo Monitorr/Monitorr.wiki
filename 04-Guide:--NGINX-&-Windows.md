@@ -29,10 +29,10 @@ Your NGINX Block will look like this:
 ```
 
 ### Testing:  
-Browse to yourhost.com/www/monitorr/assets/php/phpinfo.php
-Your browser output should look like this:
+- Browse to "_[monitorr repo]/assets/php/phpinfo.php_"
+- Your browser output should look like this:
 
-![PHP_NGIX](https://i.imgur.com/PhMIuPz.png)
+<img src="https://i.imgur.com/4uhvw0W.png">
 
 
 
