@@ -38,7 +38,7 @@ Last updated: 23 May 18 by @seanvree
 
 - **Update Branch**:  Branch to use when updating Monitorr //  "master" or "develop".
  
-_NOTE: After changing this value, you must go to the Info settings page and click 'check for upate'._
+_NOTE: After changing this value, you must go to the Info settings page and click 'check for update'._
 
 - **Timezone**: Timezone to use for the UI Clock (This is designed to display the server's time, NOT the browser's time)
 
@@ -133,7 +133,7 @@ _NOTE: For optimal appearance, ‘Service Title’ should be no more than 20 cha
 
 - **Service Image:** Icon/image that will be displayed in the UI. 
 
-_NOTE1:  Click on the "images" button at the top to display all images in the /img/ directory. You can then double-click on the image to copy it's path, then paste into the "Service Image" field._
+_NOTE1:  Click on the "images" button at the top to display all images in the /img/ directory. You can then double-click on the image to copy its path, then paste into the "Service Image" field._
 
 _NOTE2: Users can/should place their custom images in the _/assets/data/usrimg_ directory. If using docker: _/app/images_. This is especially important for Docker users as that directory will NOT be erased when re-building the container._
 
