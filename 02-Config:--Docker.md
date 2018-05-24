@@ -20,7 +20,7 @@ Lasted edited: 03 APR 18 by @jonfinley
 
 --name - The name of the container - Call it whatever you want.
 
---restart=on-failure Container restart mode - Docker attempts to restarts the container if the container returns a non-zero exit code. More info HERE on container restart policies.
+--restart=on-failure Container restart mode - Docker attempts to restarts the container if the container returns a non-zero exit code.
 
 -v /home/monitorr/app:/app - Your preferred app data config path, IE: where you're storing the Monitorr config files.
 
@@ -46,3 +46,5 @@ location /monitorr
 ```
 
 **Please refer to the "Initial Configuration" wiki page for further configuration instructions** after the Docker container is installed.  https://github.com/Monitorr/Monitorr/wiki/01-Config:--Initial-configuration
+
+**If you need help, please join us on DISCORD here**:  [![Discord](https://img.shields.io/discord/102860784329052160.svg)](https://discord.gg/YKbRXtt)
