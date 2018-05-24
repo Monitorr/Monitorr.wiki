@@ -1,4 +1,4 @@
-Last updated: 10 May 18 by @seanvree
+Last updated: 23 May 18 by @seanvree
 
 
 ## Monitorr Settings:
@@ -36,7 +36,9 @@ Last updated: 10 May 18 by @seanvree
 
 - **Site URL:**  URL where Monitorr is hosted (If you expose your Monitorr page to the WAN, ensure this value is accessible via WAN. i.e. yourdomain.com/monitorr (Do not use "localhost")
 
-- **Update Branch**:  Branch to use when updating Monitorr //  "master" or "develop"
+- **Update Branch**:  Branch to use when updating Monitorr //  "master" or "develop".
+ 
+_NOTE: After changing this value, you must go to the Info settings page and click 'check for upate'._
 
 - **Timezone**: Timezone to use for the UI Clock (This is designed to display the server's time, NOT the browser's time)
 
@@ -172,4 +174,4 @@ Can be any format, however, reverse proxy addresses are suggested. "Link Enabled
 
 - If you have issues, please see the T-shooting wiki: https://github.com/Monitorr/Monitorr/wiki/06-Troubleshooting
 
-- **If you need help, please join us here on DISCORD**:  [![Discord](https://img.shields.io/discord/102860784329052160.svg)](https://discord.gg/YKbRXtt)
+- **If you need help, please join us on DISCORD here**:  [![Discord](https://img.shields.io/discord/102860784329052160.svg)](https://discord.gg/YKbRXtt)
