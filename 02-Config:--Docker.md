@@ -18,17 +18,17 @@ Lasted edited: 03 APR 18 by @jonfinley
 
 **Parameters**:
 
---name - The name of the container - Call it whatever you want.
+* --name - The name of the container - Call it whatever you want.
 
---restart=on-failure Container restart mode - Docker attempts to restarts the container if the container returns a non-zero exit code.
+* --restart=on-failure Container restart mode - Docker attempts to restarts the container if the container returns a non-zero exit code.
 
--v /home/monitorr/app:/app - Your preferred app data config path, IE: where you're storing the Monitorr config files.
+* -v /home/monitorr/app:/app - Your preferred app data config path, IE: where you're storing the Monitorr config files.
 
--e TZ - Your timezone, IE: America/New_York.
+* -e TZ - Your timezone, IE: America/New_York.
 
--e PGID=1001 - Your User group ID
+* -e PGID=1001 - Your User group ID
 
--e PUID=1001 - Your User ID
+* -e PUID=1001 - Your User ID
 
 **Docker / NGINX webserver config:**
 
