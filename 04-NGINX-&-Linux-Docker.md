@@ -1,9 +1,9 @@
 Last edited 26 MAY 2018
-By:  @jonfinley
+By:  @Logvin
 
 ### Below are a few examples of webserver configurations to use when hosting the Monitorr application:
 
-## LINUX & NGINX:
+## NGINX & Linux:
 
 - NOTE:  "alias" should be set to the path where the Monitorr repo is cloned on the webserver's filesystem.
 - NOTE: If you are running php7.1, make sure you update the version in the fastcgi_pass section below.
@@ -20,7 +20,7 @@ location /monitorr {
 }
 
 ```
-## Docker & NGINX:
+## NGINX & Docker:
 
 ```
 location /monitorr
