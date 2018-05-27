@@ -49,7 +49,7 @@ C:\Users\user>cut -d. -f1 /proc/uptime
 ## Configuration:
 
 ### **1. Clone/download repository to your webserver** 
-(Suggested Sub DIR, ie - root\www\monitorr)
+(Suggested Sub DIR, ie - root\www\apps\monitorr)
 
 _NOTE: Make sure the user account that runs your webserver and the PHP process has R/W access to the monitorr folder (eg. for Linux it's usually www-data:www-data) - this is for updates to work properly._
 
