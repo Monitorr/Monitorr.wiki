@@ -6,7 +6,7 @@ By:  @Logvin
 ## NGINX & Linux:
 
 - NOTE:  "alias" should be set to the path where the Monitorr repo is cloned on the webserver's filesystem.
-- NOTE: If you are running php7.1, make sure you update the version in the fastcgi_pass section below.
+- NOTE: The example below is set for **PHP 7.0**, If you are running **7.1** or **7.2**, make sure you update the version in the fastcgi_pass section below.
 
 ```
 location /monitorr {
