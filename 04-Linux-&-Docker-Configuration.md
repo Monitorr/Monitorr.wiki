@@ -33,32 +33,6 @@ location /monitorr
 }
 ```
 
-## Windows & NGINX:
-
-### Assumptions:
-
-- Your PHP installation is installed to C:\nginx\php\
-- PHP daemon is listening on 127.0.0.1:9000
-- You cloned/downloaded the Monitorr repo to c:\nginx\www\Monitorr\
-(so the main Monitorr index file should reside at c:\nginx\www\Monitorr\index.php)
-
-- Your NGINX Block will look like this:
-
-```
-        location /monitorr { 
-            root c:/nginx/www;
-            autoindex on;
-            index index.php;
-            location ~ .php$ {
-                include        fastcgi_params;
-                fastcgi_param  SCRIPT_FILENAME  $document_root$fastcgi_script_name;
-                fastcgi_pass   127.0.0.1:9000;
-                fastcgi_index  index.php;
-                }
-            }
-```
-Reference:  http://nginxlibrary.com/resolving-no-input-file-specified-error/
-
 
 
 ## Testing:  
