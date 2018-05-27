@@ -4,7 +4,7 @@ Last updated: 20 APR 18 by @seanvree
 
 ## Prerequisites:
 
-1) [PHP](https://secure.php.net/downloads.php) (7.1+ recommended)
+1) [PHP](https://secure.php.net/downloads.php) (7.0+ recommended)
 2) [PHP PDO](http://php.net/manual/en/book.pdo.php)
 3) [PHP cURL](https://secure.php.net/manual/en/book.curl.php)
 4) [PHP ZipArchive](http://www.php.net/manual/en/zip.installation.php)
