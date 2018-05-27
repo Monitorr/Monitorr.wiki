@@ -1,5 +1,5 @@
-Last edited 24 MAY 2018
-By:  @seanvree
+Last edited 26 MAY 2018
+By:  @jonfinley
 
 ### Below are a few examples of webserver configurations to use when hosting the Monitorr application:
 
@@ -9,7 +9,6 @@ By:  @seanvree
 
 ```
 location /monitorr {
-        auth_request /auth-4;
         alias /var/www/apps/monitorr/;
         location ~ \.php$ {
         fastcgi_pass unix:/run/php/php7.0-fpm.sock;
