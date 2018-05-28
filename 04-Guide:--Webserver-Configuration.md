@@ -1,7 +1,8 @@
 Last edited 26 MAY 2018
 By:  @Logvin
 
-### Below are a few examples of webserver configurations to use when hosting the Monitorr application:
+
+### Below are a few examples of webserver configurations to use when hosting Monitorr:
 
 ***
 
