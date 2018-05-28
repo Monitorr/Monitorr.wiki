@@ -86,7 +86,7 @@ display_errors = On
 
 ### 4.  **Data directory / user database troubleshooting:**
 
-- If the Monitorr settings files in your data directory have been corrupted or lost, rename the file "datadir.json" in your local Monitorr installation directory at: /monitorr repo location/assets/data/datadir.json.  Once this file has been renamed, you can then browse to the settings page and perform the registration process again.  This will regenerate the three JSON files which contain your settings.
+- If the Monitorr settings files in your data directory have been corrupted or lost, rename the file "datadir.json" in your local Monitorr installation directory at: _/[monitorr repo location]/assets/data/datadir.json_.  Once this file has been renamed, you can then browse to the settings page and perform the registration process again.  This will regenerate the three JSON files which contain your settings and a new user database file.
 
 - If the settings page is not accessible, you can also attempt to browse to: "/monitorr repo location/assets/config/_installation/_register.php"
 
@@ -95,7 +95,7 @@ display_errors = On
 1.  Rename the file in your data directory users.db to 'users.old'.
 2.  Browse to the Monitorr settings page again to establish a new user database.  This will NOT overwrite your settings UNLESS you choose to establish a new "data directory".  
 
-_NOTE: this process will NOT overwrite your current settings, however will create an additional data directory with the default values.  If you want to establish a new user database but keep your old settings, simply create a new data directory, establish user credentials, then copy the 3 .json files from the OLD data directory to the new data directory.  Once this is completed, you can remove the old data directory._
+_NOTE: Establishing a new user database will NOT overwrite your settings, the process is only needed when you need to reset the settings page login credentials.  However, if for some reason you want to reset ALL Monitorr settings, you can either use the registration tool and "Establish a new data directory", or rename the file: _/[monitorr repo location]/assets/data/datadir.json_ and then browse to the settings page where you'll be prompted to establish a new data directory and user database._
 
 ### 5.  **Customizations**:
 
