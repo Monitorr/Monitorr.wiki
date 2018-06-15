@@ -1,9 +1,10 @@
-Lasted edited: 03 APR 18 by @jonfinley
-
-**Monitorr is available in the "docker" branch and/or on DockerHub here:  https://hub.docker.com/r/monitorr/monitorr/**
+# Docker Configuration:
 
 
-**Usage**:
+- **Monitorr is available in the "docker" branch and/or on DockerHub here:  https://hub.docker.com/r/monitorr/monitorr/**
+- **Please refer to the "Initial Configuration" wiki page for further configuration instructions** after the Docker container is installed:  https://github.com/Monitorr/Monitorr/wiki/01-Config:--Initial-configuration
+
+## **Usage**:
 
     docker create \
         --name=monitorr \
@@ -16,7 +17,7 @@ Lasted edited: 03 APR 18 by @jonfinley
         monitorr/docker-monitorr
 
 
-**Parameters**:
+## **Parameters**:
 
 * --name - The name of the container - Call it whatever you want.
 
@@ -30,7 +31,7 @@ Lasted edited: 03 APR 18 by @jonfinley
 
 * -e PUID=1001 - Your User ID
 
-**Docker / NGINX webserver config:**
+## **Docker / NGINX webserver config:**
 
 - If using NGINX as your webserver, below is an example of the config file for your NGINX Monitorr block:
 
@@ -45,6 +46,11 @@ location /monitorr
 }
 ```
 
-**Please refer to the "Initial Configuration" wiki page for further configuration instructions** after the Docker container is installed:  https://github.com/Monitorr/Monitorr/wiki/01-Config:--Initial-configuration
+
+
+
+***
 
 **If you need help, please join us on DISCORD here**:  [![Discord](https://img.shields.io/discord/102860784329052160.svg)](https://discord.gg/YKbRXtt)
+
+_Lasted edited by @seanvree: 14 JUN 2018_
