@@ -4,7 +4,7 @@ last edited 23 JUN 18 by @seanvree
 ***
 
 
-- ## Update ALERT 1 (23 JUN 2018):
+- ## Update ALERT 1 _(23 JUN 2018)_:
 
 **BUG Discovered:** 
 
@@ -22,7 +22,7 @@ Cheers - @Seanvree
 
 
 
-- ## Update ALERT 2 (09 APR 2018):
+- ## Update ALERT 2 _(09 APR 2018)_:
 
 **Configuration change:** 
 
