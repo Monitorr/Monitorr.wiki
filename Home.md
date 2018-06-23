@@ -1,6 +1,6 @@
 ## **Welcome to the Monitorr wiki!**
 
-* [**NOTICE** (15 MAR 2018)](https://github.com/Monitorr/Monitorr/wiki/NOTICE:-Updating-Monitorr)
+* [**NOTICE** (23 JUN 2018)](https://github.com/Monitorr/Monitorr/wiki/NOTICE:-Updating-Monitorr)
 
 * [00 Methodology](https://github.com/Monitorr/Monitorr/wiki/00-Methodology)
 
