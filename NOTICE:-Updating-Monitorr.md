@@ -10,7 +10,7 @@ last edited 23 JUN 18 by @seanvree
 
 **BLUF**:  Please back-up your custom.css file located at:  _[Monitorr install path]/assets/data/css/custom.css_
 
-**Issue**:  Monitorr version 1.7 will soon be released in the late June 2018 timeframe.  Due to a code bug, when updating to this version from ANY previous version, the update process will overwrite your custom.css file.  
+**Issue**:  Monitorr version 1.7 will soon be released on/around 26 Jun 18.  Due to a code bug, when updating to this version from ANY previous version, the update process will overwrite your custom.css file.  
 
 **Resolution**:  Please copy the file _[Monitorr install path]/assets/data/css/custom.css_ BEFORE updating to version 1.7.x.  After the update is complete, simply restore that file to the same location overwriting the custom.css file that was updated.  This bug has been resolved in version 1.7 and this process will no longer be needed in future updates. 
 
