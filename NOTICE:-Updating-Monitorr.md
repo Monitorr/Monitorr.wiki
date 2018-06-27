@@ -22,7 +22,7 @@ Cheers - @Seanvree
 
 **Configuration changes:**
 
-The following configuration changes need to be made AFTER updating to version 1.7.0 from ANY previous version. See the [WiKi Update Notice](https://github.com/Monitorr/Monitorr/wiki/NOTICE:-Updating-Monitorr) for more information.
+The following configuration changes need to be made AFTER updating to version 1.7.0 from ANY previous version.
 
 a.   **User Preferences:**
 
@@ -36,4 +36,4 @@ b. **Monitorr Settings:**  [screenshot](https://user-images.githubusercontent.co
 
 c. **Services Configuration:**
 
-- Ping RT: Enables PING RT time output in the UI for each service. [screenshot](https://user-images.githubusercontent.com/8906637/41945612-dda1df8a-7962-11e8-8a59-82f31f0dc2b8.PNG)
+- Ping RT: Enables PING RT time output in the UI for each service and adheres to the color pattern set forth by the "Ping color values" as explained above. _NOTE: There is limited use for this feature if it is enabled for a service that is hosted on the same server as the webserver which Monitorr is hosted on.  This feature should be enabled sparingly as it can add up to 2 seconds of additional loading time per service when enabled._  [screenshot](https://user-images.githubusercontent.com/8906637/41945612-dda1df8a-7962-11e8-8a59-82f31f0dc2b8.PNG)
