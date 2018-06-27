@@ -26,7 +26,11 @@ The following configuration changes are required AFTER updating to version 1.7.0
 
 a.   **User Preferences:**
 
--  Registration: Enable or disable access to the Registration tool. _NOTE: **This value should be changed to "Disable"** AFTER updating for security purposes._  
+-  Registration: Enable or disable access to the Registration tool. When this value is set to "Disable" Monitorr will deny ALL access to the registration page to prevent the very unlikely scenario where a nefarious attempt is made to establish a new user database and/or data directory. 
+
+_NOTE 1: **This value should be changed to "Disable"** AFTER updating/initial installation for security purposes._  
+
+_NOTE 2:   IF new user credentials need to be created or a new data directory needs to be established this value must be enabled. If this value is “Disabled” and the user credentials are unknown, simply rename the file users.db in the data directory which is defined by the file in your Monitorr installation directory:  (web root path)/assets/data/datadir.json_
 
 ![screenshot](https://user-images.githubusercontent.com/8906637/41943907-573ca978-795a-11e8-8f01-019c8b9eb9a4.PNG)
 
