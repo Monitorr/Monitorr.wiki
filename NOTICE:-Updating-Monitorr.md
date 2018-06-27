@@ -1,10 +1,8 @@
 last edited 23 JUN 18 by @seanvree
 
-
 ***
 
-
-- ## Update ALERT 1 _(23 JUN 2018)_:
+- ## Update ALERT _(23 JUN 2018)_:
 
 **BUG Discovered:** 
 
@@ -20,18 +18,22 @@ Cheers - @Seanvree
 
 ***
 
+- ## Update Notice: _(26 JUN 2018)_:
 
+**Configuration changes:**
 
-- ## Update ALERT 2 _(09 APR 2018)_:
+The following configuration changes need to be made AFTER updating to version 1.7.0 from ANY previous version. See the [WiKi Update Notice](https://github.com/Monitorr/Monitorr/wiki/NOTICE:-Updating-Monitorr) for more information.
 
-**Configuration change:** 
+a.   **User Preferences:**
 
-Starting with version 1.5.2 we added the feature to enable hot-links on the main Monitorr page for both "Standard" and "Ping only" check types:
+-  Registration: Enable or disable access to the Registration tool. _NOTE: **This value should be changed to "Disable"** AFTER updating._  [screenshot](https://user-images.githubusercontent.com/8906637/41943907-573ca978-795a-11e8-8f01-019c8b9eb9a4.PNG)
 
-<img src="https://i.imgur.com/sZzL95G.png" width="50%">
+b. **Monitorr Settings:**  [screenshot](https://user-images.githubusercontent.com/8906637/41945529-8df0cbd6-7962-11e8-87cf-2a92ca7e3374.PNG)
 
+- Time sync interval:  Specifies how frequently (in milliseconds) the UI clock will synchronize time with the hosting webserver. 
+- HD display: Monitorr now has the much-anticipated feature of disabling or displaying multiple volumes (up to 3)  in the system resources area of the UI. 
+-  Ping color values:  These values will determine the color of the ping indicators in the system resources are of the UI as well as individual service response times when enabled in "Services Configuration".
 
-**If you are updating from any version prior to version 1.5.2, you will need to make a small change in your Monitorr settings.** After updating proceed to the Monitorr Settings page "Services Configuration", you will notice that the new "Link Enabled" drop-down menu will be enabled for all your services.  However, there will be no input field for your link to the right.  Simply change the "Link Enabled" option to "No", then immediately to "Yes" again.  If you previously had a link associated with that services it will appear in the input field. **Do this with ALL your services FIRST before clicking "submit".** IF you do NOT want a link associated with that service, change the option to NO.  
+c. **Services Configuration:**
 
-<img src="https://i.imgur.com/zySxVbe.gif" width="50%">
-
+- Ping RT: Enables PING RT time output in the UI for each service. [screenshot](https://user-images.githubusercontent.com/8906637/41945612-dda1df8a-7962-11e8-8a59-82f31f0dc2b8.PNG)
