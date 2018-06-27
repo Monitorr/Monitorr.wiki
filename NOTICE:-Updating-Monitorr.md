@@ -34,15 +34,21 @@ b. **Monitorr Settings:**
 
 - Time sync interval:  Specifies how frequently (in milliseconds) the UI clock will synchronize time with the hosting webserver. 
 
-_NOTE: Previously the digital and analog clocks would update only when an ajax call was made at the interval defined by this value. Monitorr version later than 1.7 will now use browser time after initial page load, however, will "synchronize" the UI clock with the server's time at the interval defined by this value. This update drastically improves performance as ajax calls are not needed as frequently. Time deviation from the client browser to the server hosting Monitorr should be minimal, therefore suggested value is ~ 180000 ms (3 min)._
-- HD display: Monitorr now has the much-anticipated feature of disabling or displaying multiple volumes (up to 3)  in the system resources area of the UI. 
+_NOTE: Previously the digital and analog clocks would update only when an ajax call was made at the interval defined by this value. Monitorr version later than 1.7 will now use browser time after initial page load, however, will "synchronize" the UI clock with the server's time at the interval defined by this value. This update drastically improves performance as ajax calls are not needed as frequently. Time deviation from the client browser to the server hosting Monitorr should be minimal, **therefore suggested value is ~ 180000 ms (3 min)**._
+- HD display: Monitorr now has the much-anticipated feature of disabling or displaying multiple volumes (up to 3) in the system resources area of the UI. 
+The “HD display” value will enable the display in the UI. When this value is enabled, the “HD volume” field defines which HD volume on the server to display.  
+
+_NOTE 1: “HD Volume” format for Windows: 'C:', Linux: '/mnt/hdd'._
+
+_NOTE 2: The PHP process must have read access to chosen volume._
+
 -  Ping color values:  These values will determine the color of the ping indicators in the system resources are of the UI as well as individual service response times when enabled in "Services Configuration".
 
 ![screenshot](https://user-images.githubusercontent.com/8906637/41945529-8df0cbd6-7962-11e8-87cf-2a92ca7e3374.PNG)
 
 c. **Services Configuration:**
 
-- Ping RT: Enables PING RT time output in the UI for each service and adheres to the color pattern set forth by the "Ping color values" as explained above. _NOTE: There is limited use for this feature if it is enabled for a service that is hosted on the same server as the webserver which Monitorr is hosted on.  This feature should be enabled sparingly as it can add up to 2 seconds of additional loading time per service when enabled._  
+- Ping RT: Enables PING RT time output in the UI for each service and adheres to the color pattern set forth by the "Ping color values" as explained above. _NOTE: There is limited use for this feature if it is enabled for a service that is running on the same server as the webserver which Monitorr is hosted on.  This feature should be enabled sparingly as it can add up to 2 seconds of additional loading time per service when enabled._  
 
 ![screenshot](https://user-images.githubusercontent.com/8906637/41945612-dda1df8a-7962-11e8-8a59-82f31f0dc2b8.PNG)
 
