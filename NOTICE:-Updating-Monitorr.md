@@ -26,13 +26,15 @@ The following configuration changes are required AFTER updating to version 1.7.0
 
 a.   **User Preferences:**
 
--  Registration: Enable or disable access to the Registration tool. _NOTE: **This value should be changed to "Disable"** AFTER updating._  
+-  Registration: Enable or disable access to the Registration tool. _NOTE: **This value should be changed to "Disable"** AFTER updating for security purposes._  
 
 ![screenshot](https://user-images.githubusercontent.com/8906637/41943907-573ca978-795a-11e8-8f01-019c8b9eb9a4.PNG)
 
 b. **Monitorr Settings:**  
 
 - Time sync interval:  Specifies how frequently (in milliseconds) the UI clock will synchronize time with the hosting webserver. 
+
+_NOTE: Previously the digital and analog clocks would update only when an ajax call was made at the interval defined by this value. Monitorr version later than 1.7 will now use browser time after initial page load, however, will "synchronize" the UI clock with the server's time at the interval defined by this value. This update drastically improves performance as ajax calls are not needed as frequently. Time deviation from the client browser to the server hosting Monitorr should be minimal, therefore suggested value is ~ 180000 ms (3 min)._
 - HD display: Monitorr now has the much-anticipated feature of disabling or displaying multiple volumes (up to 3)  in the system resources area of the UI. 
 -  Ping color values:  These values will determine the color of the ping indicators in the system resources are of the UI as well as individual service response times when enabled in "Services Configuration".
 
