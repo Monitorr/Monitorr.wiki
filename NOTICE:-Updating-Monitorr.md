@@ -26,14 +26,24 @@ The following configuration changes are required AFTER updating to version 1.7.0
 
 a.   **User Preferences:**
 
--  Registration: Enable or disable access to the Registration tool. _NOTE: **This value should be changed to "Disable"** AFTER updating._  [screenshot](https://user-images.githubusercontent.com/8906637/41943907-573ca978-795a-11e8-8f01-019c8b9eb9a4.PNG)
+-  Registration: Enable or disable access to the Registration tool. _NOTE: **This value should be changed to "Disable"** AFTER updating._  
 
-b. **Monitorr Settings:**  [screenshot](https://user-images.githubusercontent.com/8906637/41945529-8df0cbd6-7962-11e8-87cf-2a92ca7e3374.PNG)
+![screenshot](https://user-images.githubusercontent.com/8906637/41943907-573ca978-795a-11e8-8f01-019c8b9eb9a4.PNG)
+
+b. **Monitorr Settings:**  
 
 - Time sync interval:  Specifies how frequently (in milliseconds) the UI clock will synchronize time with the hosting webserver. 
 - HD display: Monitorr now has the much-anticipated feature of disabling or displaying multiple volumes (up to 3)  in the system resources area of the UI. 
 -  Ping color values:  These values will determine the color of the ping indicators in the system resources are of the UI as well as individual service response times when enabled in "Services Configuration".
 
+![screenshot](https://user-images.githubusercontent.com/8906637/41945529-8df0cbd6-7962-11e8-87cf-2a92ca7e3374.PNG)
+
 c. **Services Configuration:**
 
-- Ping RT: Enables PING RT time output in the UI for each service and adheres to the color pattern set forth by the "Ping color values" as explained above. _NOTE: There is limited use for this feature if it is enabled for a service that is hosted on the same server as the webserver which Monitorr is hosted on.  This feature should be enabled sparingly as it can add up to 2 seconds of additional loading time per service when enabled._  [screenshot](https://user-images.githubusercontent.com/8906637/41945612-dda1df8a-7962-11e8-8a59-82f31f0dc2b8.PNG)
+- Ping RT: Enables PING RT time output in the UI for each service and adheres to the color pattern set forth by the "Ping color values" as explained above. _NOTE: There is limited use for this feature if it is enabled for a service that is hosted on the same server as the webserver which Monitorr is hosted on.  This feature should be enabled sparingly as it can add up to 2 seconds of additional loading time per service when enabled._  
+
+![screenshot](https://user-images.githubusercontent.com/8906637/41945612-dda1df8a-7962-11e8-8a59-82f31f0dc2b8.PNG)
+
+***
+
+**If you need help, please join us on DISCORD here**:  [![Discord](https://img.shields.io/discord/102860784329052160.svg)](https://discord.gg/YKbRXtt)
