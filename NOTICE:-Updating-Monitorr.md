@@ -22,7 +22,7 @@ Cheers - @Seanvree
 
 **Configuration changes:**
 
-The following configuration changes need to be made AFTER updating to version 1.7.0 from ANY previous version.
+The following configuration changes are required AFTER updating to version 1.7.0 from ANY previous version.
 
 a.   **User Preferences:**
 
