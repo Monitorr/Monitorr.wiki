@@ -30,7 +30,7 @@ a.   **User Preferences:**
 
 _NOTE 1: **This value should be changed to "Disable"** AFTER updating/initial installation for security purposes._  
 
-_NOTE 2:   IF new user credentials need to be created or a new data directory needs to be established this value must be enabled. If this value is “Disabled” and the user credentials are unknown, simply rename the file users.db in the data directory which is defined by the file in your Monitorr installation directory:  (monitorr root dir)/assets/data/datadir.json_ and browse to the settings.php page where you will be promoted to establish a NEW user database and user credentials. 
+_NOTE 2:   IF new user credentials need to be created or a new data directory needs to be established this value must be enabled. If this value is “Disabled” and the user credentials are unknown (meaning you are locked out of the settings UI and cannot change this value), simply rename the file users.db in the data directory which is defined by the file in your Monitorr installation directory:  (monitorr root dir)/assets/data/datadir.json_ and browse to the settings.php page where you will be promoted to establish a NEW user database and user credentials. 
 
 ![screenshot](https://user-images.githubusercontent.com/8906637/41943907-573ca978-795a-11e8-8f01-019c8b9eb9a4.PNG)
 
@@ -46,7 +46,7 @@ _NOTE 1: “HD Volume” format for Windows: 'C:', Linux: '/mnt/hdd'._
 
 _NOTE 2: The PHP process must have read access to chosen volume._
 
--  Ping color values:  These values will determine the color of the ping indicators in the system resources are of the UI as well as individual service response times when enabled in "Services Configuration".
+-  Ping color values:  These values will determine the color of the ping indicators in the system resources area of the UI as well as individual service response times when enabled in "Services Configuration".
 
 ![screenshot](https://user-images.githubusercontent.com/8906637/41945529-8df0cbd6-7962-11e8-87cf-2a92ca7e3374.PNG)
 
