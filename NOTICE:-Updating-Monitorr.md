@@ -42,7 +42,7 @@ _NOTE: Previously the digital and analog clocks would update only when an ajax c
 - HD display: Monitorr now has the much-anticipated feature of disabling or displaying multiple volumes (up to 3) in the system resources area of the UI. 
 The “HD display” value will enable the display in the UI. When this value is enabled, the “HD volume” field defines which HD volume on the server to display.  
 
-_NOTE 1: “HD Volume” format for Windows: `'C:'`, Linux: `'/mnt/hdd'`._
+_NOTE 1: “HD Volume” format for Windows: '`C:`', Linux: '`/mnt/hdd`' ._
 
 _NOTE 2: The PHP process must have read access to chosen volume._
 
