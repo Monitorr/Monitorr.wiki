@@ -6,11 +6,11 @@ last edited 27 JUN 18 by @seanvree
 
 **BUG Discovered:** 
 
-**BLUF**:  Please back-up your custom.css file located at:  _[Monitorr install path]/assets/data/css/custom.css_
+**BLUF**:  Please back-up your custom.css file located at:  `[Monitorr install path]/assets/data/css/custom.css`
 
 **Issue**:  Monitorr version 1.7 will soon be released on/around 29 Jun 18.  Due to a code bug, when updating to this version from ANY previous version, the update process will overwrite your custom.css file.  
 
-**Resolution**:  Please copy the file _[Monitorr install path]/assets/data/css/custom.css_ BEFORE updating to version 1.7.x.  After the update is complete, simply restore that file to the same location overwriting the custom.css file that was updated.  This bug has been resolved in version 1.7 and this process will no longer be needed in future updates. 
+**Resolution**:  Please copy the file `[Monitorr install path]/assets/data/css/custom.css` BEFORE updating to version 1.7.x.  After the update is complete, simply restore that file to the same location overwriting the custom.css file that was updated.  This bug has been resolved in version 1.7 and this process will no longer be needed in future updates. 
 
 We sincerely apologize for this mistake.  
 
@@ -30,7 +30,7 @@ a.   **User Preferences:**
 
 _NOTE 1: **This value should be changed to "Disable"** AFTER updating/initial installation for security purposes._  
 
-_NOTE 2:   IF new user credentials need to be created or a new data directory needs to be established this value must be enabled. If this value is “Disabled” and the user credentials are unknown (meaning you are locked out of the settings UI and cannot change this value), simply rename the file users.db in the data directory which is defined by the file in your Monitorr installation directory:  (monitorr root dir)/assets/data/datadir.json_ and browse to the settings.php page where you will be promoted to establish a NEW user database and user credentials. 
+_NOTE 2:   IF new user credentials need to be created or a new data directory needs to be established this value must be enabled. If this value is “Disabled” and the user credentials are unknown (meaning you are locked out of the settings UI and cannot change this value), simply rename the file users.db in the data directory which is defined by the file in your Monitorr installation directory:  `(monitorr root dir)/assets/data/datadir.json` and browse to the settings.php page where you will be promoted to establish a NEW user database and user credentials._
 
 ![screenshot](https://user-images.githubusercontent.com/8906637/41943907-573ca978-795a-11e8-8f01-019c8b9eb9a4.PNG)
 
@@ -42,7 +42,7 @@ _NOTE: Previously the digital and analog clocks would update only when an ajax c
 - HD display: Monitorr now has the much-anticipated feature of disabling or displaying multiple volumes (up to 3) in the system resources area of the UI. 
 The “HD display” value will enable the display in the UI. When this value is enabled, the “HD volume” field defines which HD volume on the server to display.  
 
-_NOTE 1: “HD Volume” format for Windows: 'C:', Linux: '/mnt/hdd'._
+_NOTE 1: “HD Volume” format for Windows: `'C:'`, Linux: `'/mnt/hdd'`._
 
 _NOTE 2: The PHP process must have read access to chosen volume._
 
@@ -52,7 +52,9 @@ _NOTE 2: The PHP process must have read access to chosen volume._
 
 c. **Services Configuration:**
 
-- Ping RT: Enables PING RT time output in the UI for each service and adheres to the color pattern set forth by the "Ping color values" as explained above. _NOTE: There is limited use for this feature if it is enabled for a service that is running on the same server as the webserver which Monitorr is hosted on.  This feature should be enabled sparingly as it can add up to 2 seconds of additional loading time per service when enabled._  
+- Ping RT: Enables PING RT time output in the UI for each service and adheres to the color pattern set forth by the "Ping color values" as explained above. 
+
+_NOTE: There is limited use for this feature if it is enabled for a service that is running on the same server as the webserver which Monitorr is hosted on.  This feature should be enabled sparingly as it can add up to 2 seconds of additional loading time per service when enabled._  
 
 ![screenshot](https://user-images.githubusercontent.com/8906637/41945612-dda1df8a-7962-11e8-8a59-82f31f0dc2b8.PNG)
 
