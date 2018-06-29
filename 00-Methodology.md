@@ -1,5 +1,10 @@
 Last updated: 27 APR 2018 by @seanvree
 
+## Mission:  
+
+### Monitorr will provide a self-hosted, OS-independent, minimal PHP-based web application to the user which monitors the status and health of other servers, web-applications, and network nodes.
+
+
 ## Methodology:
 
 - Monitorr is compatible with any service that is assigned a static IP address/host AND is listening on user-defined static port.  This also includes, but is NOT limited to, web applications that are served from a "base-URL" and/or "sub-path" ie, _http://mydomain.com:80/application_ or _http://application.mydomain.com:80_ .
@@ -10,9 +15,9 @@ Last updated: 27 APR 2018 by @seanvree
 
  ONLINE:  Curl valid response code received.
 
- UNRESPONSIVE: Curl Invalid/absent http code received, PING response received.
+ UNRESPONSIVE: Curl Invalid/absent HTTP code received, PING response received.
 
- OFFLINE: Curl Invalid/absent http code received, PING response NOT received.
+ OFFLINE: Curl Invalid/absent HTTP code received, PING response NOT received.
 
 - If a service is configured for “PING ONLY”, Monitorr will NOT use Curl to check status and revert to the fallback fsockopen method automatically.  Below are the Monitorr status responses if the given service is configured for “PING ONLY”:
 
