@@ -16,17 +16,17 @@ Last updated: 29 JUN 2018 by @seanvree
 
 - If a service is configured with the default settings of “standard” Monitorr will use Curl as the primary check and automatically fallback to fsockopen if Curl fails. Below are the Monitorr status responses if the given service is configured for “standard”: 
 
- ONLINE:  Curl valid response code received.
+ `ONLINE`:  Curl valid response code received.
 
- UNRESPONSIVE: Curl Invalid/absent HTTP code received, PING response received.
+ `UNRESPONSIVE`: Curl Invalid/absent HTTP code received, PING response received.
 
- OFFLINE: Curl Invalid/absent HTTP code received, PING response NOT received.
+ `OFFLINE`: Curl Invalid/absent HTTP code received, PING response NOT received.
 
 - If a service is configured for “PING ONLY”, Monitorr will NOT use Curl to check status and revert to the fallback fsockopen method automatically.  Below are the Monitorr status responses if the given service is configured for “PING ONLY”:
 
- ONLINE:  Valid PING response received.
+ `ONLINE`:  Valid PING response received.
 
- OFFLINE: PING response NOT received.
+ `OFFLINE`: PING response NOT received.
 
 
 **Note:** _There are some services/web apps that DO NOT respond to CURL despite serving a valid webpage. These services will show UNRESPONSIVE due to their inability to respond to PHP Curl, however, the service will show OFFLINE when offline. Please see the troubleshooting page for more information._
