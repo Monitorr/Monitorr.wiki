@@ -10,7 +10,7 @@ Last updated: 29 JUN 2018 by @seanvree
 
 ## Monitorr Methodology:
 
-- Monitorr is compatible with any service that is assigned a static IP address/host AND is listening on user-defined static port.  This also includes, but is NOT limited to, web applications that are served from a "base-URL" and/or "sub-path" ie, _http://mydomain.com:80/application_ or _http://application.mydomain.com:80_ .
+- Monitorr is compatible with any service that is assigned a static IP address/host AND is listening on user-defined static port.  This also includes, but is NOT limited to, web applications that are served from a "base-URL" and/or "sub-path" ie, `http://mydomain.com:80/application` or `http://application.mydomain.com:80` .
 
 - Monitorr uses CURL to receive HTTP status codes from a specified service in order to determine UP/DOWN status.  Monitorr also uses a fallback method similar to a PING function (fsockopen) to check if any response is received on the given port. CURL is a bit more advanced than a simple ping as Curl actually checks to see if the service is serving a valid webpage whereas fsockopen simply checks to see if there is ANY response at the given address.  However, Monitorr can be configured to monitor a service which does not serve a webpage, but only listens on a given port.  **Services which serve a webpage (NGINX, IIS, PLEX, Netdata, etc) should be configured for "Standard" and all others (Db applications, IoT devices, PCs, etc) should be set to "Ping Only".** Please see the "Monitorr Settings" section of this Wiki for further explanation:  https://github.com/Monitorr/Monitorr/wiki/03-Monitorr-Settings
 
