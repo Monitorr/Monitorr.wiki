@@ -5,10 +5,10 @@ Last updated: 29 JUN 2018 by @seanvree
 
 ## The Monitorr Mission:  
 
-### _Monitorr provides a self-hosted, OS-independent, minimal and low-maintanance PHP-based web application which monitors the status and health of other LAN and/or WAN-based servers, web-applications, and network nodes._
+### _Monitorr provides a self-hosted, OS-independent, minimal and low-maintenance PHP-based web application which monitors the status and health of other LAN and/or WAN-based servers, web-applications, and network nodes._
 
 
-## Methodology:
+## Monitorr Methodology:
 
 - Monitorr is compatible with any service that is assigned a static IP address/host AND is listening on user-defined static port.  This also includes, but is NOT limited to, web applications that are served from a "base-URL" and/or "sub-path" ie, _http://mydomain.com:80/application_ or _http://application.mydomain.com:80_ .
 
