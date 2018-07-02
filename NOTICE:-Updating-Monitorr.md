@@ -1,14 +1,14 @@
-last edited 27 JUN 18 by @seanvree
+last edited 01 JUL 18 by @seanvree
 
 ***
 
-- ## Update ALERT _(23 JUN 2018)_:
+- ## Update ALERT _(01 JUL 2018)_:
 
 **BUG Discovered:** 
 
 **BLUF**:  Please back-up your custom.css file located at:  `[Monitorr install path]/assets/data/css/custom.css`
 
-**Issue**:  Monitorr version 1.7 will soon be released on/around **01 July 18** (It has already been released in the DEVELOP branch:  [![GitHub (pre-)release](https://img.shields.io/github/release/monitorr/monitorr/all.svg)](https://github.com/monitorr/monitorr/releases)).   Due to a code bug, when updating to this version from ANY previous version, the update process will overwrite your custom.css file.  
+**Issue**:  Monitorr version 1.7.x will soon be released on/around **01 July 18** (It has already been released in the DEVELOP branch:  [![GitHub (pre-)release](https://img.shields.io/github/release/monitorr/monitorr/all.svg)](https://github.com/monitorr/monitorr/releases)).   Due to a code bug, when updating to this version from ANY previous version, the update process will overwrite your custom.css file.  
 
 **Resolution**:  **Please copy the file `[Monitorr install path]/assets/data/css/custom.css` BEFORE updating to version 1.7.x.** After the update is complete, simply restore that file to the same location overwriting the custom.css file that was updated.  This bug has been resolved in version 1.7 and this process will no longer be needed in future updates. 
 
@@ -22,7 +22,7 @@ Cheers - @Seanvree
 
 **Configuration changes:**
 
-The following configuration changes are required AFTER updating to version 1.7.0 from ANY previous version.
+The following configuration changes are required AFTER updating to version 1.7.x from ANY previous version.
 
 a.   **User Preferences:**
 
@@ -44,7 +44,7 @@ The “HD display” value will enable the display in the UI. When this value is
 
 _NOTE 1: “HD Volume” format for Windows: '`C:`', Linux: '`/mnt/hdd`' ._
 
-_NOTE 2: The PHP process must have read access to chosen volume._
+_NOTE 2: The PHP process must have read access to the chosen volume._
 
 -  Ping color values:  These values will determine the color of the ping indicators in the system resources area of the UI as well as individual service response times when enabled in "Services Configuration".
 
