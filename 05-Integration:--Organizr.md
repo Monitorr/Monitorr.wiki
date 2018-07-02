@@ -11,7 +11,7 @@ The Organizr REPO can be found here:  https://github.com/causefx/Organizr
 
 **NOTES**:
 
-a.  Your Monitorr UI MUST be publically accessible via WAN (_yourdomain.com/monitorr/index.min.php_). If you cannot / or are unwilling to do this. Stop here, this will NOT work for you. 
+a.  Your Monitorr UI MUST be publically accessible via WAN `yourdomain.com/monitorr/index.min.php` . If you cannot / or are unwilling to do this. Stop here, this will NOT work for you. 
 
 b.  If you have authentication enabled on Organizr AND Monitorr (ie, you have Organizr auth in place, AND you have Monitorr behind a webserver that requires AUTH), depending on your webserver, you MIGHT be prompted to authenticate twice.
 
