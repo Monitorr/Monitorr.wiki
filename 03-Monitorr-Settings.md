@@ -1,4 +1,4 @@
-Last updated: 22 June 18 by @seanvree
+Last updated: 03 JUL 18 by @seanvree
 
 
 ## Monitorr Settings:
@@ -45,8 +45,11 @@ _NOTE: After changing this value, you must go to the Info settings page and clic
 
 - **Time Standard**:  12 or 24 hour format.  // True (12hr), False (24hr)
 
-- **Language**:  Not in use (beta)
+-  **Registration**: Enable or disable access to the Registration tool. When this value is set to "Disable" Monitorr will deny ALL access to the registration page to prevent the very unlikely scenario where a nefarious attempt is made to establish a new user database and/or data directory. 
 
+_NOTE 1: **This value should be changed to "Disable"** AFTER updating/initial installation for security purposes._  
+
+_NOTE 2:   IF new user credentials need to be created or a new data directory needs to be established this value must be enabled. If this value is “Disabled” and the user credentials are unknown (meaning you are locked out of the settings UI and cannot change this value), simply rename the file users.db in the data directory which is defined by the file in your Monitorr installation directory:  `(monitorr root dir)/assets/data/datadir.json` and browse to the settings.php page where you will be promoted to establish a NEW user database and user credentials._
 - **Custom CSS**:  Apply user-defined custom style to Monitorr. (_NEW - added 11 May 2018 | v1.5.9_)
 
  1.  The custom CSS editor allows the user to add/override CSS style properties in order to customize the Monitorr UI.
@@ -89,18 +92,29 @@ _NOTE2:  **After applying custom CSS, clearing browser cache and reloading the M
 
 - **Service & system refresh interval:** Service & system info refresh interval in milliseconds. This value defines how frequently Monitorr checks the status of the services you have enabled, as well as the webserver's system resources. 
 
-_NOTE1_: **The more services that are enabled in the "Services Configuration" settings page, the higher this value should be.** A general rule is 3 seconds per service, ie if you have 10 services enabled you should set the "Service & system refresh interval" to "30000" ms (30 seconds).  This is a rough estimate, however, if this value is set too low, it will cause PHP to overload your webserver and crash. 
+_NOTE1: **The more services that are enabled in the "Services Configuration" settings page, the higher this value should be.** A general rule is 3 seconds per service, ie if you have 10 services enabled you should set the "Service & system refresh interval" to "30000" ms (30 seconds).  This is a rough estimate, however, if this value is set too low, it will cause PHP to overload your webserver and crash._
 
-_NOTE2_: The auto refresh disable toggle switch pauses service checking and system info updating. However, the toggle switch does NOT pause time refresh for the analog or digital clocks.
+_NOTE2: The auto refresh disable toggle switch pauses service checking and system info updating._
 
 
-- **Time refresh interval**: UI clock display refresh interval in milliseconds. 
+- **Time sync interval**:  Specifies how frequently (in milliseconds) the UI clock will synchronize time with the hosting webserver. 
 
-_NOTE_: The clock display is the server's time as defined in the "User Preferences" section. This time is NOT browser time. 
+_NOTE1: Previously the digital and analog clocks would update only when an ajax call was made at the interval defined by this value. Monitorr version later than 1.7 will now use browser time after initial page load, however, will "synchronize" the UI clock with the server's time at the interval defined by this value. This update drastically improves performance as ajax calls are not needed as frequently. Time deviation from the client browser to the server hosting Monitorr should be minimal, **therefore suggested value is ~ 180000 ms (3 min)**._
+
+_NOTE2: The clock display is the server's time as defined in the "User Preferences" section. This time is NOT browser time._ 
 
 - **Ping Host:**  URL or IP to ping for RT latency check. It is suggested to use whatever IP you are using for your WAN DNS. 
 
 - **Ping host port:** Ping host port to use for latency check. (If using 8.8.8.8, the value should be '53')
+
+
+- **HD display:** Monitorr now has the much-anticipated feature of disabling or displaying multiple volumes (up to 3) in the system resources area of the UI. 
+The “HD display” value will enable the display in the UI. When this value is enabled, the “HD volume” field defines which HD volume on the server to display.  
+
+_NOTE 1: “HD Volume” format for Windows: '`C:`', Linux: '`/mnt/hdd`' ._
+
+_NOTE 2: The PHP process must have read access to the chosen volume._
+
 
 **Color values for system info tile:**
 
@@ -117,6 +131,8 @@ _NOTE_: The clock display is the server's time as defined in the "User Preferenc
 - **HD warning color value:** HD free % less than this will be yellow.
 
 _Example:  If CPU OK value is "75" and warning is "90" the CPU badge will show RED when above 90% utilization, YELLOW when 76%-89%, and GREEN when below 75%._
+
+-  **Ping color values:**  These values will determine the color of the ping indicators in the system resources area of the UI as well as individual service response times when enabled in "Services Configuration".
 
 ## 4. Services Configuration: 
 
@@ -146,6 +162,11 @@ _NOTE2: Users can/should place their custom images in the _/assets/data/usrimg_ 
 **-Ping Only**: Use fsockopen only when checking service. Select this method when monitorring a service that does NOT serve a webpage. 
 
 _NOTE: **Services which serve a webpage (NGINX, IIS, PLEX, Netdata, etc) should be configured for "Standard" and all others (Db applications, IoT devices, PCs, etc) should be set to "Ping Only".** Please see the wiki "Methodology" for further explanation: https://github.com/Monitorr/Monitorr/wiki/00-Methodology_
+
+- **Ping RT**: Enables PING RT time output in the UI for each service and adheres to the color pattern set forth by the "Ping color values" as explained above. 
+
+_NOTE: There is limited use for this feature if it is enabled for a service that is running on the same server as the webserver which Monitorr is hosted on.  This feature should be enabled sparingly as it can add up to 2 seconds of additional loading time per service when enabled._  
+
 
 - **Link Enabled:** Attaches 'Link URL' to service tile in the UI. If you do NOT want the service to be accessible via the UI, select "NO". This will still show the service status, but will NOT provide a hotlink to the browser.
 
