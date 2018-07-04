@@ -132,9 +132,9 @@ _NOTE 2: The PHP process must have read access to the chosen volume._
 
 - **HD warning color value:** HD free % less than this will be yellow.
 
-_Example:  If CPU OK value is "75" and warning is "90" the CPU badge will show RED when above 90% utilization, YELLOW when 76%-89%, and GREEN when below 75%._
+_Example:  If CPU OK value is "75" and CPU warning is "90" the CPU badge will show RED when above 90% utilization, YELLOW when 76%-89%, and GREEN when below 75%._
 
--  **Ping color values:**  These values will determine the color of the ping indicators in the system resources area of the UI as well as individual service response times when enabled in "Services Configuration".
+-  **Ping color values:**  These values will determine the color of the ping indicators in the system resources area of the UI as well as individual service response times in the form of a colored circle to the top left of the service image when enabled in "Services Configuration" 
 
 ## 4. Services Configuration: 
 
