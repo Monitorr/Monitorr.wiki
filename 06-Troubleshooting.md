@@ -56,7 +56,7 @@ g.  Ensure ALL Monitorr services are in the following format:
 ```
 <protocol>://<domain/IP>:<port>/<baseURL(if required)>
 ```
-Example:  https://google.com:443 
+Example:  `https://google.com:443` 
 
 _NOTE1:  If you see the error below in the UI, this means that an improperly formatted URL exists in the "Services Configuration" page._  
 
