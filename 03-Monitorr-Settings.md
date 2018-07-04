@@ -4,10 +4,10 @@ Last updated: 03 JUL 18 by @seanvree
 ## Monitorr Settings:
 
 
-- The Monitorr settings page can be accessed by clicking on the "Monitorr Settings" link in the footer of the main UI, or by browsing directly to "_[monitorr install path]/settings.php_"
+- The Monitorr settings page can be accessed by clicking on the "Monitorr Settings" link in the footer of the main UI, or by browsing directly to "`[monitorr install path]/settings.php`"
 - Monitorr settings are divided into three main categories in addition to an "Info" page.
 - All Monitorr settings are stored in three .json files located in the user data directory which is established during the registration process. 
-- The data directory is defined by the file in the local Monitorr installation directory at "_/assets/data/datadir.json_"
+- The data directory is defined by the file in the local Monitorr installation directory at "`[monitorr install path]/assets/data/datadir.json`"
 - In order to access the main settings page OR the settings pages directly, authentication is enforced.
 - NOTE:  The Monitorr settings page is NOT designed for mobile. Depending on your device it may or may not work.  See issue:  https://github.com/Monitorr/Monitorr/issues/175
 
