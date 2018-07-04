@@ -99,7 +99,9 @@ display_errors = On
 1.  Rename the file in your data directory users.db to 'users.old'.
 2.  Browse to the Monitorr settings page again to establish a new user database.  This will NOT overwrite your settings UNLESS you choose to establish a new "data directory".  
 
-_NOTE: Establishing a new user database will NOT overwrite your settings, the process is only needed when you need to reset the settings page login credentials.  However, if for some reason you want to reset ALL Monitorr settings, you can either use the registration tool and "Establish a new data directory", or rename the file: _/[monitorr repo location]/assets/data/datadir.json_ and then browse to the settings page where you'll be prompted to establish a new data directory and user database._
+_NOTE1: Establishing a new user database will NOT overwrite your settings, the process is only needed when you need to reset the settings page login credentials._
+
+_NOTE2: If for some reason you want to reset ALL Monitorr settings, you can either use the registration tool and "Establish a new data directory", or rename the file: `[monitorr repo location]/assets/data/datadir.json` and then browse to the settings page where you'll be prompted to establish a new data directory and user database._
 
 ### 5.  **Customizations**:
 
@@ -241,5 +243,5 @@ Date: Thu, 04 Jan 2018 18:55:15 GMT
 ***
 
 
-- **If you need help, please join us on DISCORD here**:  [![Discord](https://img.shields.io/discord/102860784329052160.svg)](https://discord.gg/YKbRXtt)
+### - **If you need help, please join us on DISCORD here**:  [![Discord](https://img.shields.io/discord/102860784329052160.svg)](https://discord.gg/YKbRXtt)
   
