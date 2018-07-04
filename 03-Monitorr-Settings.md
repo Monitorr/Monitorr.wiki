@@ -1,7 +1,9 @@
 Last updated: 03 JUL 18 by @seanvree
 
 
-## Monitorr Settings:
+***
+
+# Monitorr Settings:
 
 
 - The Monitorr settings page can be accessed by clicking on the "Monitorr Settings" link in the footer of the main UI, or by browsing directly to "`[monitorr install path]/settings.php`"
