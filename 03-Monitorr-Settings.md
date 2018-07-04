@@ -21,7 +21,8 @@ Last updated: 03 JUL 18 by @seanvree
 
 <localhost\domain>/monitorr/assets/php/monitorr-info.php
 
-<img src="https://i.imgur.com/8efXHL2.png" width="50%">
+<img src="https://i.imgur.com/ZUmJGwH.png" width="75%">
+
 
 - The info page shows information about the local server environment, tools, resources, and the update utility. 
 - _Note: This is the only location within the Monitorr UI to update Monitorr._ 
