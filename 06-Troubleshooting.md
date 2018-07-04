@@ -1,19 +1,21 @@
-Last updated: 10 MAY 2018 by @seanvree
+Last updated: 03 JUL 2018 by @seanvree
+
+***
 
 
-## Troubleshooting:
+# Troubleshooting:
 
 **Please read the [Methodology Wiki](https://github.com/Monitorr/Monitorr/wiki/00-Methodology) before proceeding**
 
 ### 1.  **Limitations**:
 
-Current bugs:
-
-a.  Webserver Authentication.  Monitorr uses CURL to check if services are accessible via anonymous requests. Depending on your webserver's configuration relating to return codes for auth...this will affect how CURL reports back to the Monitorr UI for the status. We are adding an option for authentication soon. Projected roll-out: _TBD_
+a.  Browser compatibility:  The only known issues with any browsers while viewing the main UI (index.php or index.min.php) is IE/Edge. Some CSS properties are not compatible in IE/Edge, therefore some elements may be disoriented.  All other browsers are compatible. 
 
 b.  The Monitorr settings page is NOT designed for mobile. Depending on your device it may or may not work. See issue: https://github.com/Monitorr/Monitorr/issues/175
 
-c.  Windows & system stats.  There are few options to parse system stats on windows via PHP.  Some work natively, some do not.  We use several UNIX based commands to retrieve system stats.  Because of this, it is highly recommended to install GIT.  Please see the Initial Configuration section for further instructions.  In addition, despite having GIT installed, you might see the following "warnings" in your PHP logs.  They are just that, a "warning" and can be safely ignored. 
+c.  Webserver Authentication.  Monitorr uses CURL to check if services are accessible via anonymous requests. Depending on your webserver's configuration relating to return codes for auth...this will affect how CURL reports back to the Monitorr UI for the status. We are adding an option for authentication soon. Projected roll-out: _TBD_
+
+d.  Windows & system stats.  There are few options to parse system stats on windows via PHP.  Some work natively, some do not.  We use several UNIX based commands to retrieve system stats.  Because of this, it is highly recommended to install GIT.  Please see the Initial Configuration section for further instructions.  In addition, despite having GIT installed, you might see the following "warnings" in your PHP logs.  They are just that, a "warning" and can be safely ignored. 
 
 ```
 Notice: A non well formed numeric value encountered in C:\inetpub\wwwroot\monitorr\assets\php\functions.php on line 219 Notice:
@@ -40,7 +42,7 @@ sudo systemctl restart nginx
 ```
 
 
-b.  Ensure you have the latest version. The version number installed is at the bottom of the UI in the footer area, or in the file at /assets/js/version/version.txt
+b.  Ensure you have the latest version. The version number installed is at the bottom of the UI in the footer area, or in the file at `[Monitorr install path]/assets/js/version/version.txt`
 
 c. **If you recently updated versions, clear your browser cache.**
 
@@ -67,11 +69,11 @@ _NOTE2_: If you are monitoring a service which is reverse proxied via your webse
 
 a.  PHP 7.1+ is highly recommended, although Monitorr should work on PHP 5x (excluding macOS). 
 
-b.  If you cannot access the Monitorr UI at all (which are _normally_ 500 errors), check to see if your webserver is running PHP correctly.  To do this, browse to yourdomain.com/monitorr/assets/php/phpinfo.php  .  If this page fails to load, it is likely there are underlying PHP issues, which will prevent Monitorr from loading.
+b.  If you cannot access the Monitorr UI at all (which are _normally_ 500 errors), check to see if your webserver is running PHP correctly.  To do this, browse to `yourdomain.com/monitorr/assets/php/phpinfo.php`  .  If this page fails to load, it is likely there are underlying PHP issues, which will prevent Monitorr from loading.
 
 c.  Enabling PHP error display:  
 
-- Editing your php.ini file to output errors to the browser is also VERY helpful to troubleshoot problems.  You can do this by editing the php.ini file in your PHP installation directory.  In the php.ini file you will see the line below.  
+- Editing your php.ini file to output errors to the browser is also VERY helpful to troubleshoot problems.  You can do this by editing the php.ini file in your PHP installation directory.  In the php.ini file, you will see the line below.  
 ```
 display_errors = Off
 ```
@@ -88,9 +90,9 @@ display_errors = On
 
 ### 4.  **Data directory / user database troubleshooting:**
 
-- If the Monitorr settings files in your data directory have been corrupted or lost, rename the file "datadir.json" in your local Monitorr installation directory at: _/[monitorr repo location]/assets/data/datadir.json_.  Once this file has been renamed, you can then browse to the settings page and perform the registration process again.  This will regenerate the three JSON files which contain your settings and a new user database file.
+- If the Monitorr settings files in your data directory have been corrupted or lost, rename the file "datadir.json" in your local Monitorr installation directory at: `/[monitorr repo location]/assets/data/datadir.json` .  Once this file has been renamed, you can then browse to the settings page and perform the registration process again.  This will regenerate the three JSON files which contain your settings and a new user database file.
 
-- If the settings page is not accessible, you can also attempt to browse to: "/monitorr repo location/assets/config/_installation/_register.php"
+- If the settings page is not accessible, you can also attempt to browse to: `/monitorr repo location/assets/config/_installation/_register.php`
 
 - If the credentials to the settings page need to be changed or reset do the following:
 
@@ -129,7 +131,7 @@ c. Webserver Authentication - disable authentication for the problematic applica
 
 d. Add a public site as a service such as https://google.com:443 to see if curl is working properly.
 
-e.  Disable all services except for Google, and test to see if your web-server is executing CURL properly.  If it is, re-enable your services individually to isolate the problematic service. If you are able to access the Monitorr UI, but ALL services you add show OFFLINE, this is usually an indication that you DO NOT have CURL installed, and/or PHP is not configured properly.  In rare cases A/V and firewall software can cause complications.  
+e.  Disable all services except for Google, and test to see if your web-server is executing CURL properly.  If it is, re-enable your services individually to isolate the problematic service. If you are able to access the Monitorr UI, but ALL services you add show OFFLINE, this is usually an indication that you DO NOT have CURL installed, and/or PHP is not configured properly.  In rare cases, A/V and firewall software can cause complications.  
 
 f.  Base URLs: Depending on the service/app, you may need to add a base path to the URL after PORT (Example: (PlexPY): 127.0.0.1:32500 will report as DOWN, 127.0.0.1:32500/PLEXPY will report as UP). In addition, a trailing slash MAY have an effect on CURL depending on redirection, URL rewrite, etc. 
 
@@ -163,7 +165,7 @@ a. To test a single service without using the Monitorr UI, edit the file in /ass
 
      // INSERT URL TO CHECK ABOVE: //
 ```
-b. After you have edited the checkmanual.php file, browse to that file in your browser, eg:  http://yourdomain/monitorr/assets/php/checkmanual.php.  The browser output will provide further details why a particular service may be failing.
+b. After you have edited the checkmanual.php file, browse to that file in your browser, eg:  http://yourdomain/monitorr/assets/php/checkmanual.php.  The browser output will provide further details about why a particular service may be failing.
 
 _note1_:  **Checking a service using this method CAN take up to 180 seconds.**  Let the script finish and/or time-out, there will be an error either in the browser, in the browser console, or the script will return an error.
 
