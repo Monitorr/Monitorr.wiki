@@ -1,4 +1,4 @@
-last edited 01 JUL 18 by @seanvree
+last edited 03 JUL 18 by @seanvree
 
 ***
 
@@ -52,7 +52,7 @@ _NOTE 2: The PHP process must have read access to the chosen volume._
 
 c. **Services Configuration:**
 
-- Ping RT: Enables PING RT time output in the UI for each service and adheres to the color pattern set forth by the "Ping color values" as explained above. 
+- Ping RT: Enables PING RT (response time) output in the UI for each service in the form of a colored circle to the top left of the service image and adheres to the color pattern set forth by the "Ping color values" as explained above. Exact Ping RT values can be seen by hovering the cursor of the Ping RT indicator. 
 
 _NOTE: There is limited use for this feature if it is enabled for a service that is running on the same server as the webserver which Monitorr is hosted on.  This feature should be enabled sparingly as it can add up to 2 seconds of additional loading time per service when enabled._  
 
