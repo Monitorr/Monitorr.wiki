@@ -24,7 +24,7 @@ Last updated: 03 JUL 18 by @seanvree
 <img src="https://i.imgur.com/8efXHL2.png" width="50%">
 
 - The info page shows information about the local server environment, tools, resources, and the update utility. 
-- Note that this is the only location within in the Monitorr UI to update Monitorr. 
+- _Note: This is the only location within the Monitorr UI to update Monitorr._ 
 
 ## 2. User Preferences:
 
