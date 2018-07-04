@@ -33,7 +33,7 @@ Last updated: 03 JUL 18 by @seanvree
 
 <localhost\domain>/monitorr/assets/php/monitorr-user_preferences.php
 
-<img src="https://i.imgur.com/kroUeZB.png" width="50%">
+<img src="https://i.imgur.com/Wp2NlnE.png" width="75%">
 
 
 - **Site Title**: Text that will be displayed in the header of the UI (15 characters maximum).
@@ -74,7 +74,7 @@ body {
 4.  The above custom CSS would render the Monitorr UI like so:
 
 
-<img src="https://i.imgur.com/TGLfwtP.png" width="50%">
+<img src="https://i.imgur.com/TGLfwtP.png" width="75%">
 
 
 _NOTE1:  Ensure to add "!important" to all CSS properties like the examples above. This ensures the custom CSS properties override all default values._
@@ -89,8 +89,7 @@ _NOTE2:  **After applying custom CSS, clearing browser cache and reloading the M
 
 <localhost\domain>/monitorr/assets/php/monitorr-site_settings.php
 
-<img src="https://i.imgur.com/iAdyE5J.png" width="50%">
-
+<img src="https://i.imgur.com/PVNfa4A.png" width="75%">
 
 
 - **Service & system refresh interval:** Service & system info refresh interval in milliseconds. This value defines how frequently Monitorr checks the status of the services you have enabled, as well as the webserver's system resources. 
@@ -143,7 +142,8 @@ _Example:  If CPU OK value is "75" and CPU warning is "90" the CPU badge will sh
 
 <localhost\domain>/monitorr/assets/php/monitorr-services_settings.php
 
-<img src="https://i.imgur.com/xT1acvD.png" width="50%">
+<img src="https://i.imgur.com/ypIrVOE.png" width="75%">
+
 
 - **Service Title:** Title of service that will be displayed in the UI.
 
@@ -185,7 +185,7 @@ Format:
 <protocol>://<domain/IP>:<port>/<baseURL>(if required)
 ```
 Example:
-https://mydomain.com:443/application
+`https://mydomain.com:443/application`
 
 _NOTE3: It is recommended to use the internal server address as the check URL "localhost" and use the reverse proxy address as the "link URL". If you use your reverse proxy URL as the check URL, in most cases your webserver is actually being monitorred, NOT the actual service._
 
