@@ -52,7 +52,8 @@ _NOTE: After changing this value, you must go to the Info settings page and clic
 
 _NOTE 1: **This value should be changed to "Disable"** AFTER updating/initial installation for security purposes._  
 
-_NOTE 2:   IF new user credentials need to be created or a new data directory needs to be established this value must be enabled. If this value is “Disabled” and the user credentials are unknown (meaning you are locked out of the settings UI and cannot change this value), simply rename the file users.db in the data directory which is defined by the file in your Monitorr installation directory:  `(monitorr root dir)/assets/data/datadir.json` and browse to the settings.php page where you will be promted to establish a NEW user database and user credentials._
+_NOTE 2:   IF new user credentials need to be created or a new data directory needs to be established this value must be enabled. If this value is “Disabled” and the user credentials are unknown (meaning you are locked out of the settings UI and cannot change this value), simply rename the file users.db in the data directory which is defined by the file in your Monitorr installation directory:  `(monitorr root dir)/assets/data/datadir.json` and browse to the settings.php page where you will be prompted to establish a NEW user database and user credentials. This will NOT reset your Monitorr user settings._
+
 - **Custom CSS**:  Apply user-defined custom style to Monitorr.
 
  1.  The custom CSS editor allows the user to add/override CSS style properties in order to customize the Monitorr UI.
