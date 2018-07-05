@@ -100,7 +100,7 @@ _NOTE1: **The more services that are enabled in the "Services Configuration" set
 _NOTE2: The auto refresh disable toggle switch pauses service checking and system info updating._
 
 
-- **Time sync interval** (_NEW - added 03 July 2018 | v1.7.6_):  Specifies how frequently (in milliseconds) the UI clock will synchronize time with the hosting webserver. 
+- **Time sync interval** (_CHANGE - added 03 July 2018 | v1.7.6_):  Specifies how frequently (in milliseconds) the UI clock will synchronize time with the hosting webserver. 
 
 _NOTE1: Previously the digital and analog clocks would update only when an ajax call was made at the interval defined by this value. Monitorr version later than 1.7 will now use browser time after initial page load, however, will "synchronize" the UI clock with the server's time at the interval defined by this value. This update drastically improves performance as ajax calls are not needed as frequently. Time deviation from the client browser to the server hosting Monitorr should be minimal, **therefore suggested value is ~ 180000 ms (3 min)**._
 
