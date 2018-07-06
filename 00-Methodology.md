@@ -3,7 +3,7 @@ Last updated: 30 JUN 2018 by @seanvree
 
 ***
 
-## The Monitorr Mission:  
+## Monitorr Mission:  
 
 ### _Monitorr provides a self-hosted, OS-independent, minimal and low-maintenance PHP-based web application which monitors the status and health of other LAN and/or WAN-based servers, web-applications, and network nodes._
 
@@ -31,3 +31,5 @@ Last updated: 30 JUN 2018 by @seanvree
 
 **Note:** _There are some services/web apps that DO NOT respond to CURL despite serving a valid webpage. These services will show UNRESPONSIVE due to their inability to respond to PHP Curl, however, the service will show OFFLINE when offline. In these scenarios, it is suggested to change the service "Check Type" in the Monitorr "Services Configuration" settings page to "Ping Only".  It's also a good idea to investigate why the service does not respond to cURL responses. Please see the troubleshooting wiki page for more information and the process used to possibly determine the cause: https://github.com/Monitorr/Monitorr/wiki/06-Troubleshooting._
 
+
+***
