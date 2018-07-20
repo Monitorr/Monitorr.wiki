@@ -9,8 +9,8 @@ By:  @Logvin
 
 ## NGINX & Linux:
 
-- NOTE: "alias" should be set to the path where the Monitorr repo is cloned to on the webserver's filesystem.
-- NOTE: The example below is set for **PHP 7.0**, If you are running **7.1** or **7.2**, make sure you update the version in the fastcgi_pass section below.
+- NOTE: "`alias`" should be set to the path where the Monitorr repo is cloned to on the webserver's filesystem.
+- NOTE: The example below is set for **PHP 7.0**, If you are running **7.1** or **7.2**, make sure you update the version in the `fastcgi_pass` section below.
 
 ```
 location /monitorr {
@@ -41,10 +41,10 @@ location /monitorr
 
 ### Assumptions:
 
-- Your PHP installation is installed to C:\nginx\php\
+- Your PHP installation is installed to `C:\nginx\php\`
 - PHP daemon is listening on 127.0.0.1:9000
-- You cloned/downloaded the Monitorr repo to c:\nginx\www\Monitorr\
-(The main Monitorr index file should reside at c:\nginx\www\Monitorr\index.php)
+- You cloned/downloaded the Monitorr repo to: `c:\nginx\www\Monitorr\`
+(The main Monitorr index file should reside at: `c:\nginx\www\Monitorr\index.php`)
 
 - Your NGINX Block will look like this:
 
@@ -63,7 +63,7 @@ location /monitorr
 ```
 
 ## Testing:  
-- Browse to "_[monitorr repo]/assets/php/phpinfo.php_"
+- Browse to `[monitorr repo]/assets/php/phpinfo.php`
 - Your browser output should look like this:
 
 <img src="https://i.imgur.com/4uhvw0W.png">
