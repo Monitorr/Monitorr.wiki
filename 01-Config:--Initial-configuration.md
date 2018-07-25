@@ -4,7 +4,7 @@ Last updated: 20 APR 18 by @seanvree
 
 ## Prerequisites:
 
-1) A webserver (NGINX/Apache/IIS) with PHP installed. If you do NOT have a webserver configued with PHP running please see the [Webserver Configuration Wiki](http://www.php.net/manual/en/zip.installation.php) for instructions.
+1) A webserver (NGINX/Apache/IIS) with PHP installed. If you do NOT have a webserver configued with PHP running please see the [Webserver Configuration Wiki](https://github.com/Monitorr/Monitorr/wiki/04-Guide:--Webserver-Configuration) for instructions.
 2) [PHP](https://secure.php.net/downloads.php) (7.0+ recommended)
 3) [PHP PDO](http://php.net/manual/en/book.pdo.php)
 4) [PHP cURL](https://secure.php.net/manual/en/book.curl.php)
