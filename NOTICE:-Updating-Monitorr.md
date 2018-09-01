@@ -30,7 +30,7 @@ a.   **User Preferences:**
 
 _NOTE 1: **This value should be changed to "Disable"** AFTER updating/initial installation for security purposes._  
 
-_NOTE 2:   IF new user credentials need to be created or a new data directory needs to be established this value must be enabled. If this value is “Disabled” and the user credentials are unknown (meaning you are locked out of the settings UI and cannot change this value), simply rename the file users.db in the data directory which is defined by the file in your Monitorr installation directory:  `(monitorr root dir)/assets/data/datadir.json` and browse to the settings.php page where you will be promoted to establish a NEW user database and user credentials._
+_NOTE 2:   IF new user credentials need to be created or a new data directory needs to be established this value must be enabled. If this value is “Disabled” and the user credentials are unknown (meaning you are locked out of the settings UI and cannot change this value), simply rename the file users.db in the data directory which is defined by the file in your Monitorr installation directory:  `(monitorr root dir)/assets/data/datadir.json` and browse to the settings.php page where you will be prompted to establish a NEW user database and user credentials. **Establishing a new user database does NOT reset your settings** unless you choose to establish a new data directory._
 
 ![screenshot](https://user-images.githubusercontent.com/8906637/41943907-573ca978-795a-11e8-8f01-019c8b9eb9a4.PNG)
 
