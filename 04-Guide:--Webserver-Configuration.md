@@ -27,8 +27,7 @@ location /monitorr {
 ## NGINX & Docker:
 
 ```
-location /monitorr
-{
+location /monitorr {
 		proxy_pass http://10.0.0.11:4078/monitorr;
 		add_header X-Frame-Options SAMEORIGIN;
 		proxy_set_header Host $host;
