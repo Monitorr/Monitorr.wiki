@@ -61,8 +61,8 @@ https://github.com/causefx/Organizr/wiki/Windows-Installation:--Nginx-%7C-PHP-%7
                 fastcgi_param  SCRIPT_FILENAME  $document_root$fastcgi_script_name;
                 fastcgi_pass   127.0.0.1:9000;
                 fastcgi_index  index.php;
-                }
             }
+        }
 ```
 
 ## Testing:  
