@@ -21,7 +21,7 @@ d.  Windows & system stats.  There are few options to parse system stats on wind
 Notice: A non well formed numeric value encountered in C:\inetpub\wwwroot\monitorr\assets\php\functions.php on line 219 Notice:
 ```
 
-e.  Docker on unRaid will NOT display the correct RAM usage.  We are working on fix for this.
+e.  RAM usage:  macOS (Mojave) and Docker running on unRaid will NOT display the correct RAM usage.  We are working on fix for this.
 
 
 ### 2.  **Common fixes:**
