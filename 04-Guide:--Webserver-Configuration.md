@@ -65,6 +65,18 @@ https://github.com/causefx/Organizr/wiki/Windows-Installation:--Nginx-%7C-PHP-%7
         }
 ```
 
+## Caddy:
+
+- Add the following to your caddyfile:
+```
+templates {
+   ext .php
+ }
+
+```
+- Reference:  https://github.com/Monitorr/Monitorr/issues/198
+
+
 ## Testing:  
 - Browse to `[monitorr repo]/assets/php/phpinfo.php`
 - Your browser output should look like this:
