@@ -71,7 +71,6 @@ https://github.com/causefx/Organizr/wiki/Windows-Installation:--Nginx-%7C-PHP-%7
 templates {
    ext .php
  }
-
 ```
 - Reference:  https://github.com/Monitorr/Monitorr/issues/198
 
