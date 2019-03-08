@@ -1,5 +1,4 @@
-Last edited 26 MAY 2018
-By:  @Logvin
+Last edited 08 March 2019 by @seanvree
 
 
 ### Below are a few examples of webserver configurations to use when hosting Monitorr:
