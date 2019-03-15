@@ -14,7 +14,7 @@
         -e PGID=<groupid> \
         -e PUID=<userid> \
         -p 80:80 \
-        monitorr/docker-monitorr
+        monitorr/monitorr
 
 
 ## **Parameters**:
@@ -53,4 +53,4 @@ location /monitorr
 
 **If you need help, please join us on DISCORD here**:  [![Discord](https://img.shields.io/discord/102860784329052160.svg)](https://discord.gg/YKbRXtt)
 
-_Lasted edited by @seanvree: 14 JUN 2018_
+_Lasted edited by @seanvree: 15 MAR 2019_
