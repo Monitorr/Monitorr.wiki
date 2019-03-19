@@ -1,4 +1,4 @@
-Last edited 08 March 2019 by @seanvree
+Last edited 18 March 2019 by @seanvree
 
 
 ### Below are a few examples of webserver configurations to use when hosting Monitorr:
@@ -73,6 +73,12 @@ templates {
  }
 ```
 - Reference:  https://github.com/Monitorr/Monitorr/issues/198
+
+## Other webservers:  
+The following webservers have been tested and require no unique configuration:
+
+- **IIS**
+- **Traefik**
 
 
 ## Testing:  
