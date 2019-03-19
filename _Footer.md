@@ -1,0 +1,1 @@
+![Monitorr](https://raw.githubusercontent.com/Monitorr/Logos/master/monitorr_white_text_glow-bg-footer.png)
