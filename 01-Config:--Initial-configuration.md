@@ -77,7 +77,7 @@ c.  Click on "Monitorr Registration" which will direct you to the registration p
 
 d.  The registration process will perform the following actions: 
 
-- **Establish a data directory** which will contain three json files with your custom settings, and a user database file  which provides authentication for changing settings via the UI.
+- **Establish a data directory** which will contain three json files with your custom settings, and a user database file which provides authentication for changing settings via the UI.
 
 - **Create a data directory definition file** in the Monitorr installation directory which defines where your data directory is established on the webserver (<monitorrinstallpath>\assets\data\datadir.json). 
 
@@ -127,9 +127,11 @@ c.  Once the user is successfully created, you will get a notification like so:
 
 <img src="https://i.imgur.com/wpI9uoK.png" width="50%">
 
-d.  You can then proceed to the settings page and log in.  
+d.  You can then proceed to the settings page and log in.
 
-_NOTE: It is NOT possible to change a user's credentials after creation. If credentials need to be changed or reset, rename the file in your data directory users.db to 'users.old'. Once that file is renamed, browse to this page again to recreate desired credentials._
+_NOTE1: Usernames and Passwords are case sensitive._
+
+_NOTE2: It is NOT possible to change a user's credentials after creation. If credentials need to be changed or reset, rename the file in your data directory users.db to 'users.old'. Once that file is renamed, browse to this page again to recreate desired credentials._
 
 
 ### **4. Configure Monitorr with preferred values.**
