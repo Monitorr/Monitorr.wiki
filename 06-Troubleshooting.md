@@ -103,6 +103,8 @@ display_errors = On
 
 _NOTE1: Establishing a new user database will NOT overwrite your settings, the process is only needed when you need to reset the settings page login credentials._
 
+_NOTE1: The Username and Password are case sensitive._
+
 _NOTE2: If for some reason you want to reset ALL Monitorr settings, you can either use the registration tool and "Establish a new data directory", or rename the file: `[monitorr repo location]/assets/data/datadir.json` and then browse to the settings page where you'll be prompted to establish a new data directory and user database._
 
 ### 5.  **Customizations**:
