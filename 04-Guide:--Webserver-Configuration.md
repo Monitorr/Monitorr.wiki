@@ -1,4 +1,4 @@
-Last edited 18 March 2019 by @seanvree
+Last edited 31 DEC 2019 by @seanvree
 
 
 ### Below are a few examples of webserver configurations to use when hosting Monitorr:
@@ -41,7 +41,7 @@ location /monitorr {
 
 - NGINX and PHP are already and installed on the webserver. If not, follow the below guide to install NGINX and/or PHP:
 
-https://github.com/causefx/Organizr/wiki/Windows-Installation:--Nginx-%7C-PHP-%7C-Organizr#manual-install-installing-nginx--running-it-as-a-service
+https://docs.organizr.app/books/installation/page/windows#bkmrk-manual-install
 
 - Your PHP installation is installed to `C:\nginx\php\`
 - PHP daemon is listening on 127.0.0.1:9000
